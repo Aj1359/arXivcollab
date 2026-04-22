@@ -1,0 +1,1413 @@
+author,community
+Chia-Yu Lee,0
+Huang-Cheng Chou,0
+Tzu-Quan Lin,0
+Yuanchao Li,0
+Ya-Tse Wu,0
+Shrikanth Narayanan,0
+Chi-Chun Lee,0
+Zhongweiyang Xu,1
+Ashutosh Pandey,1
+Juan Azcarreta,1
+Zhaoheng Ni,1
+Sanjeel Parekh,1
+Buye Xu,1
+Romit Roy Choudhury,1
+Di Cao,2
+Dongjie Fu,2
+Hai Yu,2
+Siqi Zheng,2
+Xu Tan,2
+Tao Jin,2
+Hasindri Watawana,3
+Sergio Burdisso,3
+Diego A. Moreno-Galván,3
+Fernando Sánchez-Vega,3
+A. Pastor López-Monroy,3
+Petr Motlicek,3
+Esaú Villatoro-Tello,3
+Abner Hernandez,4
+Eunjung Yeo,4
+Kwanghee Choi,4
+Chin-Jou Li,4
+Zhengjun Yue,4
+Rohan Kumar Das,4
+Jan Rusz,4
+Mathew Magimai Doss,4
+Juan Rafael Orozco-Arroyave,4
+Tomás Arias-Vergara,4
+Andreas Maier,4
+Elmar Nöth,4
+David R. Mortensen,4
+David Harwath,4
+Paula Andrea Perez-Toro,4
+Chunbo Hao,5
+Junjie Zheng,5
+Guobin Ma,5
+Yuepeng Jiang,5
+Huakang Chen,5
+Wenjie Tian,5
+Gongyu Chen,5
+Zihao Chen,5
+Lei Xie,5
+Teodora Răgman,6
+Adrian Bogdan Stânea,6
+Horia Cucu,6
+Adriana Stan,6
+Ludovic Pirard,7
+Lorenzo Picinali,7
+Katarina C. Poole,7
+Yadong Niu,8
+Tianzi Wang,8
+Heinrich Dinkel,8
+Xingwei Sun,8
+Jiahao Zhou,8
+Gang Li,8
+Jizhong Liu,8
+Junbo Zhang,8
+Jian Luan,8
+Daisuke Niizumi,9
+Daiki Takeuchi,9
+Masahiro Yasuda,9
+Binh Thien Nguyen,9
+Noboru Harada,9
+Nobutaka Ono,9
+Jakob Kienegger,10
+Timo Gerkmann,10
+Lucas H. Ueda,11
+João G. T. Lima,11
+Paula D. P. Costa,11
+Kangxiang Xia,5
+Bingshen Mu,5
+Xian Shi,5
+Jin Xu,5
+Octavian Pascu,6
+Dan Oneata,6
+Nicolas M. Muller,6
+Saurabh Kataria,12
+Xiao Hu,12
+Anders Rolighed Larsen,13
+Sneha Das,13
+Line Clemmensen,13
+Luz Martinez-Lucas,14
+Pravin Mote,14
+Abinay Reddy Naini,14
+Mohammed Abdelwahab,14
+Carlos Busso,14
+Guanbo Wang,8
+Yufeng Hao,8
+Ying Liu,8
+Ke Li,8
+Wenwu Wang,8
+Zhiyong Wu,8
+Naohiro Tawara,15
+Samuele Cornell,15
+Alexander Polok,15
+Marc Delcroix,15
+Lukáš Burget,15
+Shinji Watanabe,15
+Matías Pizarro,16
+Raghavan Narasimhan,16
+Asja Fischer,16
+Yoshiki Masuyama,17
+Francois G. Germain,17
+Gordon Wichern,17
+Chiori Hori,17
+Jonathan Le Roux,17
+Pedro R. Corrêa,11
+Flávio O. Simões,11
+Mário U. Neto,11
+Jessica Sanson,18
+Rahul C. Shah,18
+Yazhou Zhu,18
+Rafael Rosales,18
+Valerio Frascolla,18
+Xin Guo,19
+Chunrui Zhao,19
+Hong Jia,19
+Ting Dang,19
+Gongping Huang,19
+Xianrui Zheng,19
+Yan Gao,19
+Xi Xuan,20
+Wenxin Zhang,20
+Zhiyu Li,20
+Jennifer Williams,20
+Ville Hautamäki,20
+Tomi H. Kinnunen,20
+Tianyu Cao,21
+Helin Wang,21
+Ari Frummer,21
+Yuval Sieradzki,21
+Adi Arbel,21
+Laureano Moro Velazquez,21
+Jesus Villalba,21
+Oren Gal,21
+Thomas Thebaud,21
+Najim Dehak,21
+Jianyi Chen,22
+Rongxiu Zhong,22
+Shilei Zhang,22
+Kun Qian,22
+Jinglei Liu,22
+Yike Guo,22
+Wei Xue,22
+Jingbin Hu,5
+Haoyu Zhang,5
+Dake Guo,5
+Qirui Zhan,5
+Wenhao Li,5
+Hanke Xie,5
+Chengyou Wang,5
+Pengyuan Xie,5
+Chuan Xie,5
+Qiang Zhang,5
+Philippe Gonzalez,23
+Vera Margrethe Frederiksen,23
+Torsten Dau,23
+Tobias May,23
+Kai-Wei Chang,0
+Wei-Chih Chen,0
+En-Pei Hu,0
+Hung-yi Lee,0
+James Glass,0
+Abhisha Garg,24
+Suraj Srivastava,24
+Varsha Dubey,24
+Aditya Jagannatham,24
+Lajos Hanzo,24
+Yi-Cheng Lin,0
+Wenze Ren,0
+Yu-Han Huang,0
+Yun-Shao Tsai,0
+Chien-Cheng Chen,0
+Yu Tsao,0
+Yuan-Fu Liao,0
+Khushiyant,25
+Param Thakkar,25
+Yen-Ting Piao,26
+Jay Chiehen Liao,26
+Wei-Tang Chien,26
+Toshiki Ogimoto,26
+Shang-Tse Chen,26
+Yun-Nung Chen,26
+Chun-Yi Lee,26
+Shao-Yuan Lo,26
+Abdul Aziz Snoubara,27
+Baraa Al_Maradni,27
+Haya Al_Naal,27
+Malek Al_Madrmani,27
+Roaa Jdini,27
+Seedra Zarzour,27
+Khloud Al Jallad,27
+Jingyi Li,28
+Luca Della Libera,28
+Mirco Ravanelli,28
+Cem Subakan,28
+Yuanbo Hou,8
+Vanja Zdravkovic,8
+Marianne Sinka,8
+Yunpeng Li,8
+Mark D. Plumbley,8
+Kathy Willis,8
+Stephen Roberts,8
+Lokesh Kumar,29
+Nirmesh Shah,29
+Ashishkumar P. Gudmalwar,29
+Pankaj Wasnik,29
+Doyeop Kwak,30
+Suyeon Lee,30
+Joon Son Chung,30
+Xingchen Song,8
+Di Wu,8
+Dinghao Zhou,8
+Pengyu Cheng,8
+Hongwu Ding,8
+Yunchao He,8
+Jie Wang,8
+Shengfan Shen,8
+Sixiang Lv,8
+Lichun Fan,8
+Hang Su,8
+Yifeng Wang,8
+Shuai Wang,8
+Meng Meng,8
+Jihoon Jeong,28
+Pooneh Mousavi,28
+Abdullah Hamdi,31
+Changchun Yang,31
+Xin Gao,31
+Zihao Qi,32
+Chen Feng,32
+Fan Zhang,32
+Xiaozhong Xu,32
+Shan Liu,32
+David Bull,32
+Omar Elezabi,33
+Eduard Zamfir,33
+Zongwei Wu,33
+Radu Timofte,33
+Chia-Hsiang Lin,34
+Si-Sheng Young,34
+Ziqi Gao,35
+Nicha Dvornek,35
+Xiaoran Zhang,35
+Gigi Galiana,35
+Hemant Tagare,35
+Todd Constable,35
+Leonard Nürnberg,36
+Simon Bernatz,36
+Borek Foldyna,36
+Michael T. Lu,36
+Andrey Fedorov,36
+Hugo JWL Aerts,36
+Koldo Basterretxea,37
+Jon Gutiérrez-Zaballa,37
+Javier Echanobe,37
+Selim Gilon,38
+Emily Y. Miller,38
+Scott D. Uhlrich,38
+Wanying Qu,39
+Jianxiong Gao,39
+Wei Wang,39
+Yanwei Fu,39
+Iris Dumeur,40
+Jérémy Anger,40
+Gabriele Facciolo,40
+Tian Guo,41
+Hui Yuan,41
+Chang Sun,41
+Wei Zhang,41
+Raouf Hamzaoui,41
+Sam Kwong,41
+Boyuan Li,42
+Shuoyao Wang,42
+Suzhi Bi,42
+Liping Qian,42
+Yunlong Cai,42
+Mohammadreza Narimani,43
+Alireza Pourreza,43
+Ali Moghimi,43
+Parastoo Farajpoor,43
+Imran Mehmood,44
+Imad Ali Shah,44
+Ming Ronnier Luo,44
+Brian Deegan,44
+Shantanu Rahman,45
+Nayeb Hasin,45
+Mainul Islam,45
+Md. Zubair Alom Rony,45
+Golam Sarowar,45
+Kwang Eun Jang,46
+Dwight G. Nishimura,46
+Muhao Guo,47
+Lihao Mai,47
+Erik Blasch,47
+Jafarali Parol,47
+Turki Rakan,47
+Yang Weng,47
+Shuting Sun,48
+Lin Mu,48
+Lizhe Wang,48
+Peng Liu,48
+Jingwei Liao,49
+Bo Chen,49
+Klara Nahrstedt,49
+Zhisheng Yan,49
+Heejong Kim,50
+Abhishek Thanki,50
+Roel van Herten,50
+Daniel Margolis,50
+Mert R Sabuncu,50
+Zeshan Khan,51
+Muhammad Atif Tahir,51
+Kaiyuan Yang,52
+Xupeng Chen,52
+Jiangpeng He,52
+Xinyu Liu,53
+Zhen Chen,53
+Wuyang Li,53
+Chenxin Li,53
+Yixuan Yuan,53
+Ezgi Ozyilkan,54
+Zhiqi Chen,54
+Oren Rippel,54
+Jona Ballé,54
+Kedar Tatwawadi,54
+Nikunj Khetan,55
+Jerome Mertz,55
+Jiaqi Shang,56
+Haojin Wu,56
+Yinyi Lai,56
+Zongyu Li,56
+Chenghao Zhang,56
+Jia Guo,56
+Jiahui Song,57
+Sagar Shrestha,57
+Xiao Fu,57
+Derya Akkaynak,58
+Michael S. Brown,58
+Yong Wang,59
+Qifan Shen,59
+Bao Zhang,59
+Zijun Huang,59
+Chengbo Zhu,59
+Shuai Yao,59
+Qisong Wu,59
+Hinrich Rahlfs,60
+Markus Hüllebrand,60
+Sebastian Schmitter,60
+Jonathan Andrae,60
+Christoph Strecker,60
+Andreas Harloff,60
+Anja Hennemuth,60
+Behnood Rasti,61
+Bikram Koirala,61
+Paul Scheunders,61
+Chedly Ben Azizi,62
+Claire Guilloteau,62
+Gilles Roussel,62
+Matthieu Puigt,62
+Chen Tasker,63
+Roy Betser,63
+Eyal Gofer,63
+Meir Yossef Levi,63
+Guy Gilboa,63
+Aizierjiang Aiersilan,64
+Zhangfei Yang,64
+M. Kerem Aydin,65
+Vishwanath Saragadam,65
+Emma Alexander,65
+Preeti Meena,66
+Himanshu Kumar,66
+Sandeep Yadav,66
+Qihao Lin,67
+Borui Chen,67
+Yuping Zhou,67
+Jianing Wu,67
+Yulan Guo,67
+Weishi Zheng,67
+Chongkun Xia,67
+Runze Wang,68
+Yuxuan Song,68
+Youcheng Cai,68
+Ligang Liu,68
+Jan Emily Mangulabnan,69
+Akshat Chauhan,69
+Laura Fleig,69
+Lalithkumar Seenivasan,69
+Roger D. Soberanis-Mukul,69
+S. Swaroop Vedula,69
+Russell H. Taylor,69
+Masaru Ishii,69
+Gregory D. Hager,69
+Mathias Unberath,69
+Yujie Xu,70
+Shutong Chen,70
+Nan Li,70
+Yansha Deng,70
+Jinhong Yuan,70
+Robert Schober,70
+Lubin Gan,72
+Jing Zhang,72
+Heng Zhang,72
+Xin Di,72
+Zhifeng Wang,72
+Wenke Huang,72
+Xiaoyan Sun,72
+Robin Spanier,73
+Thorsten Hoeser,73
+John Truckenbrodt,73
+Felix Bachofer,73
+Claudia Kuenzer,73
+Atharva Rege,74
+Adinath Madhavrao Dukre,74
+Numan Balci,74
+Dwarikanath Mahapatra,74
+Imran Razzak,74
+Lewis Howell,75
+Manisha Waterston,75
+Tze Min Wah,75
+James H. Chandler,75
+James R. McLaughlan,75
+John Turnbull,76
+Shivam Grover,76
+Amin Jalali,76
+Ali Etemad,76
+Nicolò Cenni,77
+Marina Barbiroli,77
+Vittorio Degli-Esposti,77
+Enrico M. Vitucci,77
+Carla Amatetti,77
+Franco Fuschini,77
+Yutian Shen,39
+Jinyoung Lee,78
+Stefano Tomasin,78
+Dong-Hyun Jung,78
+Hyeonsik Yeom,78
+Yiyang Peng,79
+Binggui Zhou,79
+Yutong Zheng,79
+Danilo Mandic,79
+Bruno Clerckx,79
+Guoqian Sun,80
+Xinze Lyu,80
+Bruno Clerk,80
+Imen Tounsi,81
+Fadi Karkafi,81
+Mohammed El Badaoui,81
+François Guillet,81
+Jiapeng Li,70
+Changsheng You,70
+Guoliang Cheng,70
+Haobin Sun,70
+Chao Zhou,70
+Linglong Dai,70
+Ruopeng Xu,70
+Songling Zhang,70
+Zhaohui Yang,82
+Yixuan Chen,70
+Mingzhe Chen,70
+Zhaoyang Zhang,70
+Kai-Kit Wong,70
+Matteo Nerini,79
+Xuekang Liu,79
+Jens U. Brandt,83
+Noah C. Puetz,83
+Jobel Jose George,83
+Niharika Vinay Kumar,83
+Elena Raponi,83
+Marc Hilbert,83
+Thomas Bäck,83
+Thomas Bartz-Beielstein,83
+Wandemberg Gibaut,84
+Alexandre Osorio,84
+Amparo Munoz,84
+Sildolfo F. G. Neto,84
+Fabio Grassiotto,84
+Hetong Wang,85
+Yashuai Cao,85
+Tiejun Lv,85
+Beixiong Zheng,70
+Qingjie Wu,70
+Xue Xiong,70
+Yanhua Tan,70
+Weihua Zhu,70
+Tiantian Ma,70
+Xiaodan Shao,70
+Lipeng Zhu,70
+Jie Tang,70
+Rui Zhang,70
+Chenjie Xie,86
+Li You,86
+Ruirong Chen,86
+Gaoning He,86
+Xiqi Gao,86
+Ziqi Chen,70
+Yi Ren,70
+Yixuan Huang,70
+Qi Sun,70
+Yuhong Huang,70
+Chih-Lin I,70
+Yifan Li,70
+Liang Xia,70
+Jingyi Tian,87
+Lin Cai,87
+Zhiming Zhu,88
+Shu Xu,88
+Chunguo Li,88
+Yongming Huang,88
+Luxi Yang,88
+Jérémy Guichemerre,89
+Robert Reutemann,89
+Thomas Burger,89
+Christoph Studer,89
+Ping Zhang,82
+Rui Meng,82
+Xiaodong Xu,82
+Yaheng Wang,82
+Zixuan Huang,82
+Yiming Liu,82
+Ruichen Zhang,82
+Yinqiu Liu,82
+Haonan Tong,82
+Huishi Song,82
+Gang Wu,82
+Zhaoming Lu,82
+Jiawen Kang,82
+Geng Sun,82
+Qinghe Du,82
+Jingxuan Zhang,82
+Han Meng,82
+Lexi Xu,82
+Haitao Zhao,82
+Zesong Fei,82
+Yiqing Zhou,82
+Pei Xiao,82
+Meixia Tao,82
+Qinyu Zhang,82
+Shuguang Cui,82
+Rahim Tafazolli,82
+Julie Liu,90
+Irshad A. Meer,90
+Cicek Cavdar,90
+Mustafa Ozger,90
+Yaya Bello,91
+Yahia Medjahdi,91
+Laurent Clavier,91
+Arthur Louchart,91
+Abidemi Orimogunje,92
+Vukan Ninkovic,92
+Ognjen Kundacina,92
+Hyunwoo Park,92
+Sunwoo Kim,92
+Dejan Vukobratovic,92
+Evariste Twahirwa,92
+Gaspard Gashema,92
+Yisu Yan,93
+Jifeng Guo,93
+Yike Xie,94
+Weidong Mei,94
+Dong Wang,94
+Yingqi Wen,94
+Zhi Chen,94
+Jun Fang,94
+Wei Guo,94
+Boyu Ning,94
+Jorge R. Colon-Berrios,95
+Derek Luzano,95
+Daniel Chen,95
+Jeffrey A. Nanzer,95
+Mohamed Nennouche,96
+Mohammad-Ali Khalighi,96
+Alexis Alfredo Dowhuszko,96
+Djamal Merad,96
+Ranga Kulathunga,97
+Diluka Galappaththige,97
+Gayan Aruma Baduge,97
+Chintha Tellambura,97
+Akshay Vayal Parambath,98
+Jose Flordelis,98
+Venkatesh Tentu,98
+Charitha Madapatha,98
+Fredrik Rusek,98
+Erik Bengtsson,98
+Tommy Svensson,98
+Hector Blondel,99
+Lucas Drumetz,99
+Thierry Chonavel,99
+Shicong Liu,70
+Xianghao Yu,70
+Maoxin Ji,100
+Qiong Wu,100
+Pingyi Fan,100
+Kezhi Wang,100
+Wen Chen,100
+Khaled B. Letaief,100
+Emi Zeger,101
+Mert Pilanci,101
+Ran Greidi,102
+Kobi Cohen,102
+Ruifeng Zheng,103
+Zhihan Xu,103
+Veronika Volkova,103
+Pengjie Zhou,103
+Martín Schottlender,103
+Juan A. Cabrera,103
+Frank H. P. Fitzek,103
+Pit Hofmann,103
+Kailun Tian,104
+Kaili Jiang,104
+Dechang Wang,104
+Hancong Feng,104
+Yuxin Zhao,104
+Ying Xiong,104
+Bin Tang,104
+Zongyao Zhao,105
+Zhaolin Wang,105
+Lincong Han,105
+Jing Jin,105
+Yuanwei Liu,105
+Kaibin Huang,105
+Yoon Huh,106
+Jeongho Kang,106
+Wan Choi,106
+Mattia Merluzzi,107
+Miltiadis C. Filippou,107
+Paolo Di Lorenzo,107
+George C. Alexandropoulos,107
+Amna Irshad,90
+Emil Björnson,90
+Alva Kosasih,90
+Vitaly Petrov,90
+Bastian Heinlein,70
+Nuria Zurita Jiménez,70
+Kaikai Zhu,70
+Sümeyye Carkit-Yilmaz,70
+Vahid Jamali,70
+Maximilian Schäfer,70
+Paul Bezner,108
+Erdem Eray Cil,108
+Jannis Clausius,108
+Oliver Griebel,108
+Tim Janz,108
+Lucas Johannsen,108
+Claus Kestel,108
+Felix Krieg,108
+Haizheng Li,108
+Jonathan Mandelbaum,108
+Sisi Miao,108
+Marvin Rübenacke,108
+Daniel Tandler,108
+Andreas Zunker,108
+Laurent Schmalen,108
+Norbert Wehn,108
+Stephan ten Brink,108
+Shida Jiang,109
+Jaewoong Lee,109
+Shengyu Tao,109
+Scott Moura,109
+Chen Shang,110
+Dinh Thai Hoang,110
+Diep N. Nguyen,110
+Jiadong Yu,110
+Tanvir Ahmed,111
+Yixuan Gao,111
+Adnan Armouti,111
+Rajalakshmi Nandakumar,111
+Xiqi Cheng,82
+Haixiao Gao,82
+Dusit Niyato,82
+Hamid Reza Hashempour,112
+Le-Nam Tran,112
+Duy H. N. Nguyen,112
+Hien Quoc Ngo,112
+Gianluca Fontanesi,113
+Luca Barbieri,113
+Lorenzo Galati Giordano,113
+Alfonso Fernandez Duran,113
+Thorsten Wild,113
+Wangye Jiang,114
+Haoming Yang,114
+Jingya Zhang,114
+Lanqing Zhi,94
+Hongwei Wang,94
+Lingxiang Li,94
+Seunghyun Lee,115
+Jungmin Yoon,115
+Sangwon Jung,115
+Young-Han Nam,115
+Gary Xu,115
+Chan-Byoung Chae,115
+Juho Lee,115
+Jianzhong,115
+Zhang,115
+Jeongju Park,116
+Kyungkak Kim,116
+Seungho Geum,116
+Junhyung Lee,116
+Hyeongyu Son,116
+Sekyung Han,116
+Limin Liao,117
+Jun Sun,117
+Junzhi Wang,117
+Chao Deng,117
+Jizhao Wang,117
+Fangsen Li,117
+Yingzhuang Liu,117
+Yi Tao,118
+Zhen Gao,118
+Zhiao Zhu,118
+De Mi,118
+Zhonghuai Wu,118
+Zijian Zhang,118
+Fusang Zhang,118
+Dezhi Zheng,118
+Sheng Chen,118
+Ziqi Liu,119
+Wei Yu,119
+Sean Victor Hum,119
+Haihan Nan,120
+Emmanuel Obeng Frimpong,120
+Zhi Tian,120
+Yue Wang,120
+Lingjia Liu,120
+Didem Aydoğan,121
+Korkut Kaan Tokgöz,121
+Sotiris Skaperas,122
+Arsenia Chorti,122
+Zeyang Sun,105
+Shuai Han,105
+Chenyu Wu,105
+Sai Xu,105
+Akash Kumar,24
+Nimish Yadav,24
+Wenjing Cao,123
+Yafei Wang,123
+Jinshuo Zhang,123
+Xiaofan Xu,123
+Wenjin Wang,123
+Symeon Chatzinotas,123
+Björn Ottersten,123
+Tuo Wu,124
+Jianchao Zheng,124
+Jinbing Jiang,53
+Feng Shu,53
+Minghao Chen,53
+Jiatong Bai,53
+Maolin Li,53
+Yan Wang,53
+Jiangzhou Wang,53
+Kuan-Yu Chen,0
+Po-Chung Hsieh,0
+Chih-Fan Hsu,0
+Jeng-Lin Li,0
+Jian-Jiun Ding,0
+Linuka Ratnayake,125
+Danidu Dabare,125
+Sanuja Rupasinghe,125
+Warren Jayakumar,125
+Dileepa Marasinghe,125
+Chamira U. S. Edussooriya,125
+Arjuna Madanayake,125
+Jiayang Wan,123
+Hongwei Hou,123
+Jiawei Zhuang,123
+Shi Jin,123
+Shogo Shimada,126
+Akira Saito,126
+Yongqiang Li,53
+Shaofan Chen,53
+Yuanyuan Wu,53
+Hao Jiang,53
+Tolga Girici,127
+Meng Hua,127
+Deniz Gündüz,127
+Yalemzerf Getnet,128
+Abiy Tasissa,128
+Waltenegus Dargie,128
+Talha Akyildiz,129
+Hessam Mahdavifar,129
+Arao Zau Macaia,130
+Niraj Narayan,130
+Rajeev Shukla,130
+Aniruddha Chandra,130
+Ondrej Zeleny,130
+Radek Zavorka,130
+Jiri Blumenstein,130
+Ales Prokes,130
+Jaroslaw Wojtun,130
+Jan M. Kelner,130
+Cezary Ziolkowski,130
+Marek Zylinski,131
+Bartosz Tomasz Smigielski,131
+Gerard Cybulski,131
+Mohammad Moulaeifard,132
+Philip J. Aston,132
+Peter H. Charlton,132
+Nils Strodthoff,132
+Zijun Qin,82
+Jingxuan Huang,82
+Haichuan Ding,82
+Yulin Shao,82
+Xianhao Chen,82
+Diego F. Vasquez Plaza,133
+Vidya Manian,133
+Jingwen Tong,134
+Fang Liu,134
+Linkai Xv,134
+Shiliang Lu,134
+Kangqi Li,134
+Yiqian Zhang,134
+Yijie Song,134
+Zeyang Xue,134
+Jun Zhang,134
+M. Cherifi,135
+Aude Sportisse,135
+Xujia Zhu,135
+Mohammed Nabil El Korso,135
+A. Mesloub,135
+Rabeetha Velsamy,136
+Radha Ramakrishnan,136
+Wing-Chau Ng,137
+Scott Yam,137
+Melissa Adrian,138
+Daniel Sanz-Alonso,138
+Rebecca Willett,138
+Leonardo Pedroso,139
+W. P. M. H. Heemels,139
+Pedro Batista,139
+Rémi Gribonval,140
+Mila Nikolova,140
+Salmane Naoumi,141
+Mehdi Bennis,141
+Marwa Chafii,141
+Hong-Bae Jeon,115
+Özlem Tuğfe Demir,90
+Ozan Alp Topal,90
+Yuchen Wu,142
+Shinya Sugiura,142
+Anant Jain,143
+Ayush Tripathi,143
+Maximiliano Rivera Figueroa,144
+Jannis Held,144
+Pradyumna Kumar Bishoyi,144
+Marina Petrova,144
+Friedemann Laue,70
+Sebastian Lotter,70
+Nikita Shani,70
+Atharva Verma,130
+Domenico Ciuonzo,130
+Tomas Fryza,130
+Yuan Ma,129
+Mike Ballou,129
+Kyle Richard,129
+Najme Ebrahimi,129
+Qi Liu,145
+Marc Fernandez-Temprado,145
+Antoni Reus-Bergas,145
+Gonzalo Seco-Granados,145
+Jose A. Lopez-Salcedo,145
+Annika Tjabben,146
+Lea Bergkemper,146
+Carolin Conrad,146
+Michael Gundall,146
+Hans D. Schotten,146
+Unnikrishnan Kunnath Ganesan,147
+Sai Subramanyam Thoota,147
+Erik G. Larsson,147
+Zhan Gao,148
+Bishwadeep Das,148
+Elvin Isufi,148
+Mohammad Eini,149
+Abdullah Karaaslanli,149
+Vassilis Kalantzis,149
+Panagiotis A. Traganitis,149
+Toshiaki Koike-Akino,150
+Jing Liu,150
+Ye Wang,150
+Fabian Schneider,151
+Christian Wölfel,151
+Daniele Ravasio,152
+Claudia Sbardi,152
+Marcello Farina,152
+Andrea Ballarino,152
+Jinshui Zhang,153
+Zane Mannings,153
+Chris Dittmer,153
+Angel V Peterchev,153
+Stefan M Goetz,153
+Mina Khadem,112
+Eduard A. Jorswieck,112
+Bingfang Li,154
+Songhao Yang,154
+Guosong Wang,154
+Yiwen Hu,154
+Xu Zhang,154
+Zhiguo Hao,154
+Dongxu Chang,154
+Baohui Zhang,154
+Georg Kordowich,4
+Julian Oelhaf,4
+Siming Bayer,4
+Matthias Kereit,4
+Johann Jaeger,4
+Jurrien Keulen,155
+Bayu Jayawardhana,155
+Arjan van der Schaft,155
+Qinglan Wang,154
+Huan Xie,154
+Chuan Qin,154
+Tianqi Zhao,154
+Shumpei Nishida,156
+Kunihisa Okano,156
+Behrad Samari,158
+Henrik Sandberg,158
+Karl H. Johansson,158
+Abolfazl Lavaei,158
+Ebonye Smith,159
+Sampada Deglurkar,159
+Jingqi Li,159
+Gechen Qu,159
+Claire J. Tomlin,159
+Pawan Kumar,160
+Hokeun Kim,160
+Paolo Guida,161
+Didier Barradas-Bautista,161
+Iasson Karafyllis,162
+Dionysios Theodosis,162
+Miroslav Krstic,162
+Davide Tebaldi,163
+Niccolò Paradisi,163
+Fabio Pini,163
+Luigi Biagiotti,163
+Haruki Kawase,164
+Taiga Sugawara,164
+A. Daniel Carnerero,164
+Hiroyuki Tetsuka,165
+Minoru Hirano,165
+Jared Miller,166
+Carsten Scherer,166
+Fabian Jakob,166
+Andrea Iannelli,166
+Sounak Dutta,167
+Fin Amin,167
+Sushil Panda,167
+Jonathan Rabe,167
+Yuejiang Wen,167
+Paul Franzon,167
+Melwin Xavier,168
+Melveena Jolly,168
+Vaisakh M A,168
+Midhun Xavier,168
+Abdullah Bahamdan,169
+Emma Pajak,169
+John D. Hedengren,169
+Antonio del Rio Chanona,169
+Anton Ponomarev,170
+Lutz Gröll,170
+Veit Hagenmeyer,170
+Qijun Liao,171
+Jue Yang,171
+Adam K. Kiss,172
+Ersin Das,172
+Tamas G. Molnar,172
+Aaron D. Ames,172
+Kevin Jamsahar,173
+Adrian Wiltz,173
+Maria Charitidou,173
+Dimos V. Dimarogonas,173
+Ingyu Jang,174
+Leila J. Bridgeman,174
+Tao Tan,175
+Rui Xie,175
+Meng Yang,175
+Yue Chen,175
+Liuxun Xue,176
+Shu Sun,176
+Ruifeng Gao,176
+Xiaoqian Yi,176
+Guihlerme Daubt,177
+Adrian Redder,177
+Riwa Karam,178
+Alexander A. Nguyen,178
+Ruoyu Lin,178
+David R. Martin,178
+Diana Morales,178
+Brooks A. Butler,178
+Magnus Egerstedt,178
+Gustave Bainier,179
+Antoine Chaillet,179
+Rodolphe Sepulchre,179
+Alessio Franci,179
+Bon Choe,180
+Minhee Kang,180
+Heejin Ahn,180
+Xinyi Yi,181
+Ioannis Lestas,181
+Praveen Kumar Ranjan,182
+Abhinav Sinha,182
+Yongcan Cao,182
+Sungjoo Chung,183
+Ying Zhang,183
+Mihaela-Larisa Clement,184
+Mónika Farsang,184
+Agnes Poks,184
+Johannes Edelmann,184
+Manfred Plöchl,184
+Radu Grosu,184
+Ezio Bartocci,184
+Mahyar Fazlyab,185
+Sina Sharifi,185
+Jiarui Wang,185
+Samuel Filgueira da Silva,186
+Mehmet Fatih Ozkan,186
+Faissal El Idrissi,186
+Marcello Canova,186
+Martina Alutto,158
+Lorenzo Zino,158
+Angela Fontan,158
+Dogan Urgun,187
+Gokhan Gungor,187
+Lukas Theiner,188
+Maik Pfefferkorn,188
+Yongpeng Zhao,188
+Sebastian Hirt,188
+Rolf Findeisen,188
+Chungeng Tian,189
+Fenghua He,189
+Ning Hao,189
+J.J.H. van Gemert,190
+V. Breschi,190
+D.R. Yntema,190
+K.J. Keesman,190
+M. Lazar,190
+Hanbyel Cho,191
+Sang-Hun Kim,191
+Jeonguk Kang,191
+Donghan Koo,191
+Harun Tolasa,192
+Volkan Patoglu,192
+Moon Hwan Lee,193
+Mohd. Afzal Khan,193
+Akm Ashiquzzaman,193
+Eunbin Lee,193
+Jonghun Lee,193
+Euiheon Chung,193
+Hyuk-Sang Kwon,193
+Jae Youn Hwang,193
+Anne Somalwar,194
+Bruce D. Lee,194
+George J. Pappas,194
+Nikolai Matni,194
+Sumukha Udupa,195
+Jie Fu,195
+Antoine Martinez,196
+Balthazar Donon,196
+Louis Wehenkel,196
+a Efthymios Karangelos,196
+Ann Mary Toms,197
+Xingpeng Li,197
+Arbel Yaniv,198
+Kilian Golinski,198
+Christoph Goebel,198
+Hernan Haimovich,199
+Jose L. Mancilla-Aguilar,199
+Federico Rosato,200
+Lorenzo Nespoli,200
+Vasco Medici,200
+Quang Manh Hoang,201
+Guilherme Vieira Hollweg,201
+Bang Nguyen,201
+Akhtar Hussain,201
+Wencong Su,201
+Van-Hai Bui,201
+Antonio Spallone,202
+Davide Fiore,202
+Fabrizio Cartenì,202
+Mario di Bernardo,202
+Xiao Zhang,203
+Min Meng,203
+Changxi Li,203
+Ka-Fai Cedric Yiu,203
+Juan A. Martinez-Velasco,204
+Pau Casals-Torrens,204
+Ricard Bosch-Tous,204
+Alexandre Serrano-Fontova,204
+Milad Banitalebi Dehkordi,205
+Manas Mejari,205
+Dario Piga,205
+Haozhen Cheng,170
+Hüseyin K. Çakmak,170
+E. D. Gomez Anccas,206
+E. A. MacPherson,206
+J. Tegeler,206
+K. Röbert,206
+M. Fischer,206
+C. A. Hans,206
+D. Schulz,206
+Evagoras Makridis,207
+Themistoklis Charalambous,207
+Fengyu Lin,208
+Miaomiao Wang,208
+Housheng Su,208
+Abdelhamid Tayebi,208
+Bo Wang,162
+Yingjie Mi,209
+Zihao Ren,209
+Lei Wang,209
+Daniel E. Quevedo,209
+Guodong Shi,209
+Anna Stuhlmacher,210
+Panupong Srisuthankul,210
+Johanna L. Mathieu,210
+Peter Seiler,210
+Zhiyi Zhou,211
+Ján Drgoňa,211
+Yury Dvorkin,211
+Danilo Saccani,212
+Luca Furieri,212
+Giancarlo Ferrari-Trecate,212
+Chi Wang,213
+David Angeli,213
+Anni Li,214
+Yingqing Chen,214
+Christos G. Cassandras,214
+Wei Xiao,214
+Subhankar Banerjee,215
+Stavros Mitrolaris,215
+Sennur Ulukus,215
+Chuhao Qin,216
+Lukas Esterle,216
+Evangelos Pournaras,216
+Álvaro Belmonte-Baeza,217
+José Luis Ramón,217
+Leonard Felicetti,217
+Miguel Cazorla,217
+Jorge Pomares,217
+David Ohlin,218
+Anders Rantzer,218
+Emma Tegling,218
+Jiachen Li,219
+Shihao Li,219
+Jian Chu,219
+Wei Li,219
+Dongmei Chen,219
+Guangpu Wu,220
+Shibei Xue,220
+Yuting Zhu,220
+Guofeng Zhang,220
+Ian R. Petersen,220
+Yihui Mao,221
+Tian Tan,221
+Xuehui Shen,221
+Warren E. Dixon,221
+Rushikesh Kamalapurkar,221
+Seyed Amir Mansouri,222
+Kenneth Bruninx,222
+Shridhar Velhal,223
+Avijit Banerjee,223
+George Nikolakopoulos,223
+Prashant Solanki,224
+Jasper Van Beers,224
+Coen De Visser,224
+Afsoon Alidadi Shamsabadi,225
+Cosmas Mwaba,225
+Thomas Nugent,225
+Jie Gao,225
+Pablo Madoery,225
+Halim Yanikomeroglu,225
+Subhadeep Pal,225
+Isabelle Krauss,226
+Victor G. Lopez,226
+Matthias A. Müller,226
+Kaipeng Xu,227
+Zhuo Zhi,227
+Ruixuan Zhao,227
+Keyue Jiang,227
+Ying Shuai Quan,228
+Paolo Falcone,228
+Jonas Sjöberg,228
+German Svistunov,229
+Matteo Bernabe,229
+David Lopez-Perez,229
+Turki Bin Mohaya,210
+Longyu Zhou,230
+Supeng Leng,230
+Tianhao Liang,230
+Jianping Yao,230
+Daniyaer Paizulamu,231
+Lin Cheng,231
+Ning Qi,231
+Zhengmao Li,231
+Nikos D. Hatziargyriou,231
+Soovadeep Bakshi,219
+Jiamin Xu,219
+Qirui Zheng,232
+Dan Wu,232
+Franz-Erich Wolter,232
+Sijia Geng,232
+Junyi Ji,233
+Derek Gloudemans,233
+Gergely Zachár,233
+William Barbour,233
+Jonathan Sprinkle,233
+Benedetto Piccoli,233
+Daniel B. Work,233
+Zongqi Hu,234
+Weiqi Meng,234
+Bai Cui,234
+Régulo E. Ávila-Martínez,235
+Luis Rouco,235
+Javier Renedo,235
+Lukas Sigrist,235
+Aurelio Garcia-Cerrada,235
+Prasannaa Kumar D.,236
+Gulshan Kumar,236
+Jay Dhariwal,236
+Seshan Srirangarajan,236
+Flemming Holtorf,237
+Sungho Shin,237
+M.Hossein Abedinzadeh,238
+Emrah Akyol,238
+Shuo Liu,239
+Liang Wu,239
+Dawei Zhang,239
+Jan Drgona,239
+Calin. A. Belta,239
+Birva Sevak,201
+Shrenik Jadhav,201
+P Sangeerth,158
+Pushpak Jagtap,158
+Yanyong Mao,210
+Vladimir Dvorkin,210
+Mustafa Mohammed Hasan Alkalsh,240
+Adam Samorzewski,240
+Adrian Kliks,240
+Bowen Li,241
+Edwin K. P. Chong,241
+Ali Pezeshki,241
+Jose A. Solano-Castellanos,242
+Hassan Haes Alhelou,242
+Ali T. Al- Awami,242
+Mohannad Alkhraijah,242
+Anuradha M. Annaswamy,242
+Le Fang,243
+Wangkun Xu,243
+Fei Teng,243
+Islam M. Tanash,244
+Nuria Gonzalez-Prelcic,244
+Risto Wichman,244
+Hannah Berin-Costain,245
+Harry Wang,245
+Kirsten Morris,245
+Jun Liu,245
+Saba Rafiei,246
+Samuel Chevalier,246
+Chiran Cherian,247
+Simone Servadio,247
+Yanxin Si,155
+J. Nathan Kutz,155
+Yunpeng Zhu,155
+Liangliang Cheng,155
+Liangshun Wu,248
+Jianbo Du,248
+Junsuo Qu,248
+Ehimare Okoyomon,198
+Seungyeop Lee,249
+Jong-Han Kim,249
+Jesper B. Christensen,250
+Ciaran Bench,250
+Spencer A. Thomas,250
+Hüsnü Aslan,250
+David Balslev-Harder,250
+Nadia A. S. Smith,250
+Alessandra Manzin,250
+Evanns Morales-Cuadrado,251
+Long Kiu Chung,251
+Shreyas Kousik,251
+Samuel Coogan,251
+Che Chen,82
+Lanhua Li,82
+Shimin Gong,82
+Yu Zhao,82
+Yuming Fang,82
+Koki Hirano,252
+Hiroyasu Tsukamoto,252
+Arno Strouwen,253
+Bart M. Nicolaï,253
+Peter Goos,253
+Hongyu Yi,254
+Chenbei Lu,254
+Jing Yu,254
+Sibasish Mishra,255
+Aritra Sarkar,255
+Sebastian Feld,255
+James R. Baxter,256
+Bogdan I. Epureanu,256
+Paramsothy Jayakumar,256
+Tulga Ersal,256
+Ata Poyraz Turna,257
+Asrin Efe Yorulmaz,257
+Tamer Başar,257
+Lila Perkins,258
+Baosen Zhang,258
+Islam Guven,259
+Mehmet Parlak,259
+Tianshu Zhang,260
+Huan Sun,260
+Mandana Mohammadi Looey,261
+Amrita Basak,261
+Satadru Dey,261
+Marc Seidel,262
+Martina Maggio,262
+Frank Allgöwer,262
+Guitao Yang,227
+James Fleming,227
+Boli Chen,227
+Ravish Gupta,263
+Saket Kumar,263
+Shreeya Sharma,263
+Maulik Dang,263
+Abhishek Aggarwal,263
+Ipek Kuvvetli,264
+Christofer Sundström,264
+Sogol Kharrazi,264
+Erik Frisk,264
+Andreas Katsanikakis,265
+Nikolaos Bekiaris-Liberis,265
+Delphine Bresch-Pietri,265
+Patrick Malcolm,266
+Klaus Bogenberger,266
+Ondrej Straka,267
+Felipe Giraldo-Grueso,267
+Renato Zanetti,267
+Nikolas Sofos,268
+Federico Milano,268
+Inkyu Jang,159
+Chams E. Mballo,159
+H. Jin Kim,159
+Franek Stark,269
+Jakob Middelberg,269
+Shubham Vyas,269
+Qiping Lai,270
+Yi Shen,270
+Chen Shen,270
+Haoling Li,129
+Gun Suer,129
+Kin Chung Fong,129
+Leonardo Ranzani,129
+Arthur C. B. de Oliveira,271
+Ruigang Wang,271
+Ian R. Manchester,271
+Eduardo D. Sontag,271
+Tanmay Dokania,272
+Yashwanth Kumar Nakka,272
+Jihoon Suh,273
+Yeongjun Jang,273
+Junsoo Kim,273
+Takashi Tanaka,273
+Lucas Souza e Silva,274
+Luis Rodrigues,274
+Haoming Shen,212
+Anqi Dong,158
+Yongxin Chen,158
+Johan Karlsson,158
+H. Sinan Bank,275
+Daniel R. Herber,275
+Thomas H. Bradley,275
+Rudra Prakash,276
+S. Janardhanan,276
+Shaunak Sen,276
+Joshua Pickard,277
+Xin Mao,277
+Can Chen,277
+Henrik Krauss,278
+Johann Licher,278
+Naoya Takeishi,278
+Annika Raatz,278
+Takehisa Yairi,278
+Siddharth Chandak,279
+Anuj Yadav,279
+Ayfer Ozgur,279
+Nicholas Bambos,279
+Ken Nakamura,280
+Masahiko Ueda,280
+Vrushabh Zinage,157
+Narek Harutyunyan,157
+Eric Verheyden,157
+Fred Y. Hadaegh,157
+Soon-Jo Chung,157
+Xingyu Feng,41
+Yuzhu Wang,41
+Zhangbing Zhou,41
+Chengwen Luo,41
+Zhuangzhuang Chen,41
+Xiaomin Ouyang,41
+Huanqi Yang,41
+Richard Schubert,71
+Marvin Loba,71
+Alexander Blödel,71
+David Klüner,71
+Alexandru Kampmann,71
+Steven Peters,71

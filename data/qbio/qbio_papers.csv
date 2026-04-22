@@ -1,0 +1,92 @@
+paper_title,authors,category,subject,paper_id
+Interfacial Potential Transduction for Diagnostics,"['Hyun-June Jang', 'Peuli Nath', 'Yuqin Wang', 'Mingoo Kim', 'Rohit Sai Kodam', 'Soobin Han', 'Sangmin Lee', 'Wookjin Na', 'Jihoon Kim', 'Xiaoao Shi', 'Jeff J. H. Kim', 'HyunKeun Joo', 'Byunghoon Ryu', 'Kiang-Teck Jerry Yeo', 'Seung-Jung Kee', 'Howard E. Katz', 'Junhong Chen', 'Youngung Seok', 'Yun Suk Huh', 'Dino Di Carlo', 'Hyou-Arm Joung']",q-bio.BM,qbio,0
+ZeroFold: Protein-RNA Binding Affinity Predictions from Pre-Structural Embeddings,"['Josef Hanke', 'Sebastian Pujalte Ojeda', 'Shengyu Zhang', 'Werngard Czechtizky', 'Leonardo De Maria', 'Michele Vendruscolo']",q-bio.BM,qbio,1
+Fair splits flip the leaderboard: CHANRG reveals limited generalization in RNA secondary-structure prediction,"['Zhiyuan Chen', 'Zhenfeng Deng', 'Pan Deng', 'Yue Liao', 'Xiu Su', 'Peng Ye', 'Xihui Liu']",q-bio.BM,qbio,2
+Latent Style-based Quantum Wasserstein GAN for Drug Design,"['Julien Baglio', 'Yacine Haddad', 'Richard Polifka']",q-bio.BM,qbio,3
+Computational modeling of RNA-protein binding interactions under an external force,"['Danielle Wampler', 'Ralf Bundschuh']",q-bio.BM,qbio,4
+Persistent local Laplacian prediction of protein-ligand binding affinities,"['Jian Liu', 'Hongsong Feng']",q-bio.BM,qbio,5
+Entropy and Information is Transferred from Peripherical Sites to the Catalytic Sites of Enzymes,"['German Mino Galaz', 'Juan Pablo Pena', 'Javier Patino Baez', 'Nicolas Mino Berdu', 'Jose Gonzalez Suarez']",q-bio.BM,qbio,6
+Deciphering Scientific Reasoning Steps from Outcome Data for Molecule Optimization,"['Zequn Liu', 'Kehan Wu', 'Shufang Xie', 'Zekun Guo', 'Wei Zhang', 'Tao Qin', 'Renhe Liu', 'Yingce Xia']",q-bio.BM,qbio,7
+Reinforcement-guided generative protein language models enable de novo design of highly diverse AAV capsids,"['Lucas Ferraz', 'Ana F. Rodrigues', 'Pedro Giesteira Cotovio', 'Mafalda Ventura', 'Gabriela Silva', 'Ana Sofia Coroadinha', 'Miguel Machuqueiro', 'Catia Pesquita']",q-bio.BM,qbio,8
+Conditioning Protein Generation via Hopfield Pattern Multiplicity,['Jeffrey D. Varner'],q-bio.BM,qbio,9
+Dynamics and stochastic resonance in a mathematical model of bistable phosphorylation and nuclear size control,"['Xuesong Bai', 'Jonathan Touboul', 'Thomas G. Fai']",q-bio.CB,qbio,10
+Fast Iteration of Spaced k-mers,['Lucas Czech'],q-bio.GN,qbio,11
+A Large-Scale Comparative Analysis of Imputation Methods for Single-Cell RNA Sequencing Data,"['Yuichiro Iwashita', 'Ahtisham Fazeel Abbasi', 'Muhammad Nabeel Asim', 'Andreas Dengel']",q-bio.GN,qbio,12
+Modeling the mutational dynamics of very short tandem repeats,"['Amos Onn', 'Tzipy Marx', 'Liming Tao', 'Tamir Biezuner', 'Ehud Shapiro', 'Christoph A. Klein', 'Peter F. Stadler']",q-bio.GN,qbio,13
+Causal Discovery on Dependent Mixed Data with Applications to Gene Regulatory Network Inference,"['Alex Chen', 'Qing Zhou']",q-bio.GN,qbio,14
+SynLeaF: A Dual-Stage Multimodal Fusion Framework for Synthetic Lethality Prediction Across Pan- and Single-Cancer Contexts,"['Zheming Xing', 'Siyuan Zhou', 'Ruinan Wang', 'Rui Han', 'Shiming Zhang', 'Shiqu Chen', 'Yurui Huang', 'Jiahao Ma', 'Yifan Chen', 'Xuan Wang', 'Yadong Wang', 'Junyi Li']",q-bio.GN,qbio,15
+"Central Dogma Transformer III: Interpretable AI Across DNA, RNA, and Protein",['Nobuyuki Ota'],q-bio.GN,qbio,16
+A harmonized benchmarking framework for implementation-aware evaluation of 46 polygenic risk score tools across binary and continuous phenotypes,"['Muhammad Muneeb', 'David B. Ascher']",q-bio.GN,qbio,17
+CERN: Correcting Errors in Raw Nanopore Signals Using Hidden Markov Models,"['Simon Ambrozak', 'Ulysse McConnell', 'Bhargav Srinivasan', 'Burak Ozkan', 'Can Firtina']",q-bio.GN,qbio,18
+G2DR: A Genotype-First Framework for Genetics-Informed Target Prioritization and Drug Repurposing,"['Muhammad Muneeb', 'David B. Ascher']",q-bio.GN,qbio,19
+GIP-RAG: An Evidence-Grounded Retrieval-Augmented Framework for Interpretable Gene Interaction and Pathway Impact Analysis,"['Fujian Jia', 'Jiwen Gu', 'Cheng Lu', 'Dezhi Zhao', 'Mengjiang Huang', 'Yuanzhi Lu', 'Xin Liu', 'Kang Liu']",q-bio.MN,qbio,20
+Compiling molecular ultrastructure into neural dynamics,"['Konrad P. Kording', 'Anton Arkhipov', 'Davy Deng', 'Sean Escola', 'Seth G.N. Grant', 'Gal Haspel', 'Michał Januszewski', 'Narayanan Kasthuri', 'Nina Khera', 'Richie E. Kohman', 'Grace Lindsay', 'Jeantine Lunshof', 'Adam Marblestone', 'David A. Markowitz', 'Jordan Matelsky', 'Brett Mensh', 'Patrick Mineault', 'Andrew Payne', 'Joanne Peng', 'Xaq Pitkow', 'Philip Shiu', 'Gregor Schuhknecht', 'Sven Truckenbrodt', 'Joshua T. Vogelstein', 'Edward S. Boyden']",q-bio.NC,qbio,21
+The Reward Function and the Least Cost Principle for Gravitation and other Laws of Physics,['Rubén Moreno-Bote'],q-bio.NC,qbio,22
+Quantifying plasticity: a network-based framework linking structure to dynamical regimes,['Igor Branchi'],q-bio.NC,qbio,23
+Fusion Learning from Dynamic Functional Connectivity: Combining the Amplitude and Phase of fMRI Signals to Identify Brain Disorders,"['Jinlong Hu', 'Jiatong Huang', 'Zijian Cai']",q-bio.NC,qbio,24
+A Metric for Three-Dimensional Color Discrimination Derived from V1 Population Fisher Information,['Michael Menke'],q-bio.NC,qbio,25
+Emergence of unique hues from sparse coding of color in natural scenes,"['Alexander Belsten', 'E. Paxon Frady', 'Bruno A. Olshausen']",q-bio.NC,qbio,26
+Modeling Spatiotemporal Neural Frames for High Resolution Brain Dynamic,"['Wanying Qu', 'Jianxiong Gao', 'Wei Wang', 'Yanwei Fu']",q-bio.NC,qbio,27
+A Synchronous EEG-fNIRS BCI: A Proof-of-Concept for Multimodal Avalanche Analysis of Motor Cognition in Older Adults,"['Eva Guttmann-Flury', 'Yun-Hsuan Chen', 'Qiaoyuan Xiang', 'Hao Zhang', 'Mohamad Sawan']",q-bio.NC,qbio,28
+Modeling the Disjunction Effect within Classical Probability: A New Decision Process Model and Comparison with Quantum-like Models,"['Ryo Nasu', 'Yoshihiro Maruyama']",q-bio.NC,qbio,29
+Spatial navigation in preclinical Alzheimer's disease: A review,"['Syrine Salouhou', 'Victor Gilles', 'Remi Vallée', 'Gillian T. Coughlan', 'Romain Bachelet', 'Michael Hornberger', 'Hugo Spiers', 'Antoine Coutrot', 'Antoine Garnier-Crussard']",q-bio.NC,qbio,30
+"An Open-Access Multi-modal Dataset for Cognitive, Motor, and Cognitive-Motor Tasks","['Zaineb Ajra', 'Grégoire Vergotte', 'Stéphane Perrey', 'Lilian Evra', 'Simon Pla', 'Gérard Dray', 'Jacky Montmain', 'Binbin Xu']",q-bio.NC,qbio,31
+Detecting outliers of pursuit eye movements: a preliminary analysis of autism spectrum disorder,"['Emiko Shishido', 'Seiko Miyata', 'Tetsuya Yamamoto', 'Masaki Fukunaga', 'Ryota Hashimoto', 'Kenichiro Miura', 'Norio Ozaki']",q-bio.NC,qbio,32
+"Bridging neuroscience and AI: adaptive, culturally sensitive technologies transforming aphasia rehabilitation","['Andreea I. Niculescu', 'Jochen Ehnes', 'Minghui Dong']",q-bio.NC,qbio,33
+Ca2+ transient detection and segmentation with the Astronomically motivated algorithm for Background Estimation And Transient Segmentation (Astro-BEATS),"['Bolin Fan', 'Anthony Bilodeau', 'Frederic Beaupre', 'Theresa Wiesner', 'Christian Gagne', 'Flavie Lavoie-Cardinal', 'Renee Hlozek']",q-bio.NC,qbio,34
+Black Hole-Inspired Horizon Model for Neural Signal Dynamics,['E. Canessa'],q-bio.NC,qbio,35
+Sketching a Space of Brain States,"['Maria Mannone', 'Patrizia Ribino', 'Peppino Fazio', 'Norbert Marwan']",q-bio.NC,qbio,36
+The Coordinate System Problem in Persistent Structural Memory for Neural Architectures,['Abhinaba Basu'],q-bio.NC,qbio,37
+Brain Learning Principles Utilizing Non-Ideal Factors in Neural Circuits,"['Da-Zheng Feng', 'Hao-Xuan Du']",q-bio.NC,qbio,38
+A sub-Riemannian model of the motor cortex with Wasserstein distance,"['Jawad Ali', 'Giovanna Citti', 'Alessandro Sarti']",q-bio.NC,qbio,39
+Hierarchical Multiscale Structure-Function Coupling for Brain Connectome Integration,"['Jianwei Chen', 'Zhengyang Miao', 'Wenjie Cai', 'Jiaxue Tang', 'Boxing Liu', 'Yunfan Zhang', 'Yuhang Yang', 'Hao Tang', 'Carola-Bibiane Schönlieb', 'Zaixu Cui', 'Du Lei', 'Shouliang Qi', 'Chao Li']",q-bio.NC,qbio,40
+Transcranial Alternating Current Stimulation (tACS) for patients with Post-Stroke Anomia: Preliminary Data on Picture Naming Performance,"['Maria Martzoukou', 'Nefeli K. Dimitriou', 'Binbin Xu', ""Malo Renaud-D'Ambra"", 'Anastasia Nousia', 'Anne Beuter', 'Grigorios Nasios']",q-bio.NC,qbio,41
+Can we automatize scientific discovery in the cognitive sciences?,"['Akshay K. Jagadish', 'Milena Rmus', 'Kristin Witte', 'Marvin Mathony', 'Marcel Binz', 'Eric Schulz']",q-bio.NC,qbio,42
+Decoding the decoder: Contextual sequence-to-sequence modeling for intracortical speech decoding,"['Michal Olak', 'Tommaso Boccato', 'Matteo Ferrante']",q-bio.NC,qbio,43
+Problem difficulty and waiting time shape the level of detail and temporal organization of visual strategies in human planning,"['Mattia Eluchans', 'Giovanni Pezzulo']",q-bio.NC,qbio,44
+A Unified Phase-native Computational Principle Governs Hippocampal Spike Timing and Neural Coding,"['Reza Ahmadvand', 'Sara Safura Sharif', 'Yaser Mike Banad']",q-bio.NC,qbio,45
+Curvature Sensitive Cells in the Modular Structures of The Visual Cortex,"['Giovanna Citti', 'Vasiliki Liontou']",q-bio.NC,qbio,46
+Analytically tractable model of synaptic crowding explains emergent small-world structure and network dynamics,['Makoto Fukushima'],q-bio.NC,qbio,47
+Multimodal branched transport infers anatomically aligned brain reaction maps,['Cristian Mendico'],q-bio.NC,qbio,48
+Branched Optimal Transport for Stimulus to Reaction Brain Mapping,['Cristian Mendico'],q-bio.NC,qbio,49
+Resolving the Blow-Up: A Time-Dilated Numerical Framework for Multiple Firing Events in Mean-Field Neuronal Networks,"[""Xu'an Dou"", 'Louis Tao', 'Zhe Xue', 'Zhennan Zhou']",q-bio.NC,qbio,50
+Electrokinetic sensing in cartilage: a porous-material perspective on joint mechanics,['Arturo Tozzi'],q-bio.OT,qbio,51
+Modeling the mutational dynamics of very short tandem repeats,"['Amos Onn', 'Tzipy Marx', 'Liming Tao', 'Tamir Biezuner', 'Ehud Shapiro', 'Christoph A. Klein', 'Peter F. Stadler']",q-bio.PE,qbio,52
+The Self-Replication Phase Diagram: Mapping Where Life Becomes Possible in Cellular Automata Rule Space,['Don Yin'],q-bio.PE,qbio,53
+Global Stability Analysis of the Age-Structured Chemostat With Substrate Dynamics,"['Iasson Karafyllis', 'Dionysios Theodosis', 'Miroslav Krstic']",q-bio.PE,qbio,54
+Self-organized pattern synchronization modulated by stochasticity in coupled plankton ecosystems,"['Ju Kang', 'Yiyuan Niu', 'Yuanzhi Li', 'Quan-Xing Liu', 'Chengjin Chu']",q-bio.PE,qbio,55
+"Balancing training load, rest and musculoskeletal injury risk: a mathematical modelling study in Thoroughbred racehorses","['Md Nurul Anwar', 'Michael Pan', 'Ashleigh V. Morrice-West', 'Fatemeh Malekipour', 'Peter Pivonka', 'Jennifer A. Flegg', 'R Chris Whitton', 'Peta L. Hitchens']",q-bio.PE,qbio,56
+Modelling SARS-CoV-2 epidemics via compartmental and cellular automaton SEIRS model with temporal immunity and vaccination,"['J. Ilnytskyi', 'T. Patsahan']",q-bio.PE,qbio,57
+Detecting outliers of pursuit eye movements: a preliminary analysis of autism spectrum disorder,"['Emiko Shishido', 'Seiko Miyata', 'Tetsuya Yamamoto', 'Masaki Fukunaga', 'Ryota Hashimoto', 'Kenichiro Miura', 'Norio Ozaki']",q-bio.PE,qbio,58
+Epidemic reproduction numbers in spatial networks,"['Zahra Ghadiri', 'Jari Saramäki', 'Takayuki Hiraoka']",q-bio.PE,qbio,59
+Pattern Formation in a Spatial Public Goods Dilemma due to Diffusive or Directed Motion,"['Yuxuan Zhao', 'Kaisheng Zhu', 'Yefei Zhang', 'Daniel B. Cooney']",q-bio.PE,qbio,60
+Spectral Geometry and Heat Kernels on Phylogenetic Trees,['Ángel Alfredo Morán Ledezma'],q-bio.PE,qbio,61
+Coexistence coalitions in propagule disperser quasi-communities,"['Leonardo Aguirre', 'José A. Capitán', 'David Alonso']",q-bio.PE,qbio,62
+"Broad presence of ferromagnetism in bees and relationship to phylogeny, natural history, and sociality","['Laura Russo', 'Caleb Allen', 'Cameron S. Jorgensen', 'Lizabeth Quigley', 'C. Charlotte Buchanan', 'Michael Winklhofer', 'Seán G. Brady', 'Laurence Packer', 'Anne Murray', 'Dustin A. Gilbert']",q-bio.PE,qbio,63
+"Individual-based stochastic model with unbounded growth, birth and death rates: a tightness result",['Virgile Brodu'],q-bio.PE,qbio,64
+The survival of the weakest in a biased donation game,"['Chaoqian Wang', 'Jingyang Li', 'Xinwei Wang', 'Wenqiang Zhu', 'Attila Szolnoki']",q-bio.PE,qbio,65
+"Coevolutionary dynamics of cooperation, risk, and cost in collective risk games","['Lichen Wang', 'Shijia Hua', 'Yuyuan Liu', 'Liang Zhang', 'Linjie Liu', 'Attila Szolnoki']",q-bio.PE,qbio,66
+Stability analysis and long-time convergence of a partial differential equation model of two-phase ageing,['Luce Breuil'],q-bio.PE,qbio,67
+Lingshu-Cell: A generative cellular world model for transcriptome modeling toward virtual cells,"['Han Zhang', 'Guo-Hua Yuan', 'Chaohao Yuan', 'Tingyang Xu', 'Tian Bian', 'Hong Cheng', 'Wenbing Huang', 'Deli Zhao', 'Yu Rong']",q-bio.QM,qbio,68
+Learning relationships in epidemiological data using graph neural networks,"['Anthony J Wood', 'Aeron R Sanchez', 'Rowland R Kao']",q-bio.QM,qbio,69
+Compiling molecular ultrastructure into neural dynamics,"['Konrad P. Kording', 'Anton Arkhipov', 'Davy Deng', 'Sean Escola', 'Seth G.N. Grant', 'Gal Haspel', 'Michał Januszewski', 'Narayanan Kasthuri', 'Nina Khera', 'Richie E. Kohman', 'Grace Lindsay', 'Jeantine Lunshof', 'Adam Marblestone', 'David A. Markowitz', 'Jordan Matelsky', 'Brett Mensh', 'Patrick Mineault', 'Andrew Payne', 'Joanne Peng', 'Xaq Pitkow', 'Philip Shiu', 'Gregor Schuhknecht', 'Sven Truckenbrodt', 'Joshua T. Vogelstein', 'Edward S. Boyden']",q-bio.QM,qbio,70
+A Bayesian Gamma-power-mixture survival regression model: predicting the recurrence of prostate cancer post-prostatectomy,"['Tommy Walker Mackay', 'Mingtong Xu', 'Shahrokh F. Shariat', 'Roger Sewell']",q-bio.QM,qbio,71
+A Gait Foundation Model Predicts Multi-System Health Phenotypes from 3D Skeletal Motion,"['Adam Gabet', 'Sarah Kohn', 'Guy Lutsker', 'Shira Gelman', 'Anastasia Godneva', 'Gil Sasson', 'Arad Zulti', 'David Krongauz', 'Rotem Shaulitch', 'Assaf Rotem', 'Ohad Doron', 'Yuval Brodsky', 'Adina Weinberger', 'Eran Segal']",q-bio.QM,qbio,72
+OpenCap Monocular: 3D Human Kinematics and Musculoskeletal Dynamics from a Single Smartphone Video,"['Selim Gilon', 'Emily Y. Miller', 'Scott D. Uhlrich']",q-bio.QM,qbio,73
+Analyzing animal movement using deep learning,"['Thibault Fronville', 'Maximilian Pichler', 'Johannes Signer', 'Marius Grabow', 'Stephanie Kramer-Schadt', 'Viktoriia Radchuk', 'Florian Hartig']",q-bio.QM,qbio,74
+"Subspace Tensor Orthogonal Rotation Model (STORM) for Batch Alignment, Cell Type Deconvolution, and Gene Imputation in Spatial Transcriptomic Data","['Sean Cottrell', 'Guo-Wei Wei', 'Longxiu Huang']",q-bio.QM,qbio,75
+"Characterizing Long-Range Dependencies in Knee Joint Contact Mechanics: A Comparison of Topology Diffusion, Global Routing, and Hybrid Graph Neural Networks","['Zhengye Pan', 'Jianwei Zuo', 'Jiajia Luo']",q-bio.QM,qbio,76
+Towards Improved Short-term Hypoglycemia Prediction and Diabetes Management based on Refined Heart Rate Data,"['Vaibhav Gupta', 'Florian Grensing', 'Beyza Cinar', 'Louisa van den Boom', 'Maria Maleshkova']",q-bio.QM,qbio,77
+CellFluxRL: Biologically-Constrained Virtual Cell Modeling via Reinforcement Learning,"['Dongxia Wu', 'Shiye Su', 'Yuhui Zhang', 'Elaine Sui', 'Emma Lundberg', 'Emily B. Fox', 'Serena Yeung-Levy']",q-bio.QM,qbio,78
+CERN: Correcting Errors in Raw Nanopore Signals Using Hidden Markov Models,"['Simon Ambrozak', 'Ulysse McConnell', 'Bhargav Srinivasan', 'Burak Ozkan', 'Can Firtina']",q-bio.QM,qbio,79
+Assessing 3D tree model quality and species classification using imbalance indices,"['Sophie J. Kersting', 'Mareike Fischer']",q-bio.QM,qbio,80
+Mathematical Modeling of Cancer-Bacterial Therapy: Analysis and Numerical Simulation via Physics-Informed Neural Networks,"['Ayoub Farkane', 'David Lassounon']",q-bio.QM,qbio,81
+Conditioning Protein Generation via Hopfield Pattern Multiplicity,['Jeffrey D. Varner'],q-bio.QM,qbio,82
+Multimodal branched transport infers anatomically aligned brain reaction maps,['Cristian Mendico'],q-bio.QM,qbio,83
+Branched Optimal Transport for Stimulus to Reaction Brain Mapping,['Cristian Mendico'],q-bio.QM,qbio,84
+Stochastic Averaging and Statistical Inference of Glycolytic Pathway,"['Arnab Ganguly', 'Hye-Won Kang']",q-bio.QM,qbio,85
+"Interfacial Permeability, Reflectivity and Preferential Internal Mixing of Phase-Separated Condensates","['Oihan Joyot', 'Zoé Ferrand', 'Fernando Muzzopappa', 'Pierre Weiss', 'Fabian Erdel']",q-bio.SC,qbio,86
+Thickness effects in the electromechanical stability of charged biological membranes,"['Sirui Ning', 'Yannick A. D. Omar', 'Karthik Shekhar', 'Kranthi K. Mandadapu']",q-bio.SC,qbio,87
+Mechanical stress induced by the polymerisation of an active gel near a surface,"['Kristiana Mihali', 'Dennis Wörthmüller', 'Pierre Sens']",q-bio.SC,qbio,88
+GOLDMARK: Governed Outcome-Linked Diagnostic Model Assessment Reference Kit,"['Chad Vanderbilt', 'Gabriele Campanella', 'Siddharth Singi', 'Swaraj Nanda', 'Jie-Fu Chen', 'Ali Kamali', 'Amir Momeni Boroujeni', 'David Kim', 'Mohamed Yakoub', 'Jamal Benhamida', 'Meera Hameed', 'Neeraj Kumar', 'Gregory Goldgof']",q-bio.TO,qbio,89
+Modelling the passive and active response of skeletal muscles within the adapted Voigt representation framework,"['Sara Galasso', 'Giulio G. Giusteri']",q-bio.TO,qbio,90

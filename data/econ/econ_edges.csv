@@ -1,0 +1,243 @@
+source,target
+Haoge Chang,Zeyang Yu
+Bulat Gafarov,Takuya Ura
+Anish Agarwal,Jungjun Choi
+Anish Agarwal,Ming Yuan
+Jungjun Choi,Ming Yuan
+Easton Huch,Michael Keane
+Victor H. Aguiar,Nail Kashaev
+Roberto Fuentes-Martínez,Irene Crimaldi
+Lars Winkelmann,Wenying Yao
+Jieun Lee,Anil K. Bera
+Jia-Han Shih,Simon M.S. Lo
+Jia-Han Shih,Ralf A. Wilke
+Simon M.S. Lo,Ralf A. Wilke
+Guillaume Bied,Philippe Caillou
+Guillaume Bied,Bruno Crépon
+Guillaume Bied,Christophe Gaillac
+Guillaume Bied,Elia Pérennes
+Guillaume Bied,Michèle Sebag
+Philippe Caillou,Bruno Crépon
+Philippe Caillou,Christophe Gaillac
+Philippe Caillou,Elia Pérennes
+Philippe Caillou,Michèle Sebag
+Bruno Crépon,Christophe Gaillac
+Bruno Crépon,Elia Pérennes
+Bruno Crépon,Michèle Sebag
+Christophe Gaillac,Elia Pérennes
+Christophe Gaillac,Michèle Sebag
+Elia Pérennes,Michèle Sebag
+Marcelo J. Moreira,Geert Ridder
+Marcelo J. Moreira,Mahrad Sharifvaghefi
+Geert Ridder,Mahrad Sharifvaghefi
+Anna Baiardi,Paul S. Clarke
+Anna Baiardi,Andrea A. Naghi
+Anna Baiardi,Annalivia Polselli
+Paul S. Clarke,Andrea A. Naghi
+Paul S. Clarke,Annalivia Polselli
+Andrea A. Naghi,Annalivia Polselli
+Jacob Carlson,Neil Shephard
+Niklas Bengtsson,Per Engström
+Karun Adusumilli,Maximilian Kasy
+Karun Adusumilli,Ashia Wilson
+Maximilian Kasy,Ashia Wilson
+Denis Chetverikov,Jesper R.-V. Sørensen
+Denis Chetverikov,Aleh Tsyvinski
+Jesper R.-V. Sørensen,Aleh Tsyvinski
+Vaishnavi,Lokesha
+Vaishnavi,Vedamurthy
+Vaishnavi,K.B.
+Vaishnavi,Manojkumar Patil
+Lokesha,Vedamurthy
+Lokesha,K.B.
+Lokesha,Manojkumar Patil
+Vedamurthy,K.B.
+Vedamurthy,Manojkumar Patil
+K.B.,Manojkumar Patil
+Chihiro Inoue,Yusuke Ishihata
+Chihiro Inoue,Suguru Otani
+Yusuke Ishihata,Suguru Otani
+Mikhail Freer,Thilo Klein
+Mikhail Freer,Josué Ortega
+Thilo Klein,Josué Ortega
+Mohamed Bouka,Moulaye Abdel Kader Ould Moulaye Ismail
+Se Yan,Han Zhong
+Se Yan,Zemin
+Se Yan,Zhong
+Se Yan,Wenyu Zhou
+Han Zhong,Zemin
+Han Zhong,Zhong
+Han Zhong,Wenyu Zhou
+Zemin,Zhong
+Zemin,Wenyu Zhou
+Zhong,Wenyu Zhou
+Klaus M. Frahm,Dima L. Shepelyansky
+K. B. Vedamurthy,Manojkumar Patil
+K. B. Vedamurthy,Vaishnavi
+K. B. Vedamurthy,Priyanka V
+K. B. Vedamurthy,Suman L
+K. B. Vedamurthy,Ajayakumar
+K. B. Vedamurthy,Sagar
+Manojkumar Patil,Vaishnavi
+Manojkumar Patil,Priyanka V
+Manojkumar Patil,Suman L
+Manojkumar Patil,Ajayakumar
+Manojkumar Patil,Sagar
+Vaishnavi,Priyanka V
+Vaishnavi,Suman L
+Vaishnavi,Ajayakumar
+Vaishnavi,Sagar
+Priyanka V,Suman L
+Priyanka V,Ajayakumar
+Priyanka V,Sagar
+Suman L,Ajayakumar
+Suman L,Sagar
+Ajayakumar,Sagar
+Moslem Rashidi,Luke B. Connelly
+Moslem Rashidi,Gianluca Fiorentini
+Luke B. Connelly,Gianluca Fiorentini
+Ekaterina Bakhmeteva,Alexey Ponomarenko
+Sidney Xiang,Nicholas David
+Sidney Xiang,Dallas Card
+Sidney Xiang,Wenhao Sun
+Sidney Xiang,Daniel M Romero
+Sidney Xiang,Misha Teplitskiy
+Nicholas David,Dallas Card
+Nicholas David,Wenhao Sun
+Nicholas David,Daniel M Romero
+Nicholas David,Misha Teplitskiy
+Dallas Card,Wenhao Sun
+Dallas Card,Daniel M Romero
+Dallas Card,Misha Teplitskiy
+Wenhao Sun,Daniel M Romero
+Wenhao Sun,Misha Teplitskiy
+Daniel M Romero,Misha Teplitskiy
+Ranvir Rana,Viraj Nadkarni
+Ranvir Rana,Niusha Moshrefi
+Ranvir Rana,Pramod Viswanath
+Viraj Nadkarni,Niusha Moshrefi
+Viraj Nadkarni,Pramod Viswanath
+Niusha Moshrefi,Pramod Viswanath
+Ian Crawford,Carl-Emil Pless
+Peter J. Dolton,Richard S.J. Tol
+Priyanka V,Geetha Charan
+Priyanka V,Rohit P Suresh
+Priyanka V,Thandava Sunkara
+Priyanka V,Manojkumar Patil
+Priyanka V,Kartik Sagar
+Priyanka V,Aashman Trivedi
+Priyanka V,Soumya K
+Priyanka V,Subir Paul
+Priyanka V,Parashuram Hadimani
+Priyanka V,Ganesh Babu
+Priyanka V,Ravi Trivedi
+Priyanka V,Y. Narahari
+Geetha Charan,Rohit P Suresh
+Geetha Charan,Thandava Sunkara
+Geetha Charan,Manojkumar Patil
+Geetha Charan,Kartik Sagar
+Geetha Charan,Aashman Trivedi
+Geetha Charan,Soumya K
+Geetha Charan,Subir Paul
+Geetha Charan,Parashuram Hadimani
+Geetha Charan,Ganesh Babu
+Geetha Charan,Ravi Trivedi
+Geetha Charan,Y. Narahari
+Rohit P Suresh,Thandava Sunkara
+Rohit P Suresh,Manojkumar Patil
+Rohit P Suresh,Kartik Sagar
+Rohit P Suresh,Aashman Trivedi
+Rohit P Suresh,Soumya K
+Rohit P Suresh,Subir Paul
+Rohit P Suresh,Parashuram Hadimani
+Rohit P Suresh,Ganesh Babu
+Rohit P Suresh,Ravi Trivedi
+Rohit P Suresh,Y. Narahari
+Thandava Sunkara,Manojkumar Patil
+Thandava Sunkara,Kartik Sagar
+Thandava Sunkara,Aashman Trivedi
+Thandava Sunkara,Soumya K
+Thandava Sunkara,Subir Paul
+Thandava Sunkara,Parashuram Hadimani
+Thandava Sunkara,Ganesh Babu
+Thandava Sunkara,Ravi Trivedi
+Thandava Sunkara,Y. Narahari
+Manojkumar Patil,Kartik Sagar
+Manojkumar Patil,Aashman Trivedi
+Manojkumar Patil,Soumya K
+Manojkumar Patil,Subir Paul
+Manojkumar Patil,Parashuram Hadimani
+Manojkumar Patil,Ganesh Babu
+Manojkumar Patil,Ravi Trivedi
+Manojkumar Patil,Y. Narahari
+Kartik Sagar,Aashman Trivedi
+Kartik Sagar,Soumya K
+Kartik Sagar,Subir Paul
+Kartik Sagar,Parashuram Hadimani
+Kartik Sagar,Ganesh Babu
+Kartik Sagar,Ravi Trivedi
+Kartik Sagar,Y. Narahari
+Aashman Trivedi,Soumya K
+Aashman Trivedi,Subir Paul
+Aashman Trivedi,Parashuram Hadimani
+Aashman Trivedi,Ganesh Babu
+Aashman Trivedi,Ravi Trivedi
+Aashman Trivedi,Y. Narahari
+Soumya K,Subir Paul
+Soumya K,Parashuram Hadimani
+Soumya K,Ganesh Babu
+Soumya K,Ravi Trivedi
+Soumya K,Y. Narahari
+Subir Paul,Parashuram Hadimani
+Subir Paul,Ganesh Babu
+Subir Paul,Ravi Trivedi
+Subir Paul,Y. Narahari
+Parashuram Hadimani,Ganesh Babu
+Parashuram Hadimani,Ravi Trivedi
+Parashuram Hadimani,Y. Narahari
+Ganesh Babu,Ravi Trivedi
+Ganesh Babu,Y. Narahari
+Ravi Trivedi,Y. Narahari
+Mitja Devetak,Antoine Mandel
+Nicolas Eschenbaum,Nicolas Greber
+Laura Padilla-Angulo,Diego Jorrat
+Laura Padilla-Angulo,José-Ignacio Antón
+Laura Padilla-Angulo,Javier Sierra
+Diego Jorrat,José-Ignacio Antón
+Diego Jorrat,Javier Sierra
+José-Ignacio Antón,Javier Sierra
+Alma Cohen,Alon Klement
+Alma Cohen,Zvika Neeman
+Alma Cohen,Eilon Solan
+Alon Klement,Zvika Neeman
+Alon Klement,Eilon Solan
+Zvika Neeman,Eilon Solan
+Mikhail Freer,Thilo Klein
+Mikhail Freer,Josué Ortega
+Thilo Klein,Josué Ortega
+Josué Ortega,Gabriel Ziegler
+Josué Ortega,R. Pablo Arribillaga
+Josué Ortega,Geng Zhao
+Gabriel Ziegler,R. Pablo Arribillaga
+Gabriel Ziegler,Geng Zhao
+R. Pablo Arribillaga,Geng Zhao
+Varun Bansal,Mihir Bhattacharya
+Varun Bansal,Ojasvi Khare
+Mihir Bhattacharya,Ojasvi Khare
+S. Viswanathan,Hao Xing
+Murat Erkurt,Emre Ozdenoren
+Brett Hemenway Falk,Gerry Tsoukalas
+Zhonghong Kuang,Sanxi Li
+Zhonghong Kuang,Yi Liu
+Zhonghong Kuang,Yang Yu
+Sanxi Li,Yi Liu
+Sanxi Li,Yang Yu
+Yi Liu,Yang Yu
+Yurong Chen,Zhiyi Huang
+Yurong Chen,Michael I. Jordan
+Yurong Chen,Haipeng Luo
+Zhiyi Huang,Michael I. Jordan
+Zhiyi Huang,Haipeng Luo
+Michael I. Jordan,Haipeng Luo
+Dylan Possamaï,Mateo Rodriguez Polo
+Shengyu Cao,Ming Hu

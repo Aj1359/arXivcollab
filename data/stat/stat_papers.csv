@@ -1,0 +1,429 @@
+paper_title,authors,category,subject,paper_id
+A Bayesian Gamma-power-mixture survival regression model: predicting the recurrence of prostate cancer post-prostatectomy,"['Tommy Walker Mackay', 'Mingtong Xu', 'Shahrokh F. Shariat', 'Roger Sewell']",stat.AP,stat,0
+Bayesian Inference for Epidemic Final Size Datasets with Hidden Underlying Household Structure,"['Joseph Brooks', 'Thomas House', 'Lorenzo Pellis', 'Joe Hilton']",stat.AP,stat,1
+Efficient Detection of Bad Benchmark Items with Novel Scalability Coefficients,"['Michael Hardy', 'Joshua Gilbert', 'Benjamin Domingue']",stat.AP,stat,2
+Multiple-group (Controlled) Interrupted Time Series Analysis with Higher-Order Autoregressive Errors: A Simulation Study Comparing Newey-West and Prais-Winsten Methods,['Ariel Linden'],stat.AP,stat,3
+A capture-recapture hidden Markov model framework for register-based inference of population size and dynamics,"['Lucy Y Brown', 'Eleni Matechou', 'Bruno Santos', 'Eleonora Mussino']",stat.AP,stat,4
+Concentration And Distribution of Container Flows In Mauritania's Maritime System (2019-2022),"['Mohamed Bouka', 'Moulaye Abdel Kader Ould Moulaye Ismail']",stat.AP,stat,5
+Conformal Prediction for Nonparametric Instrumental Regression,['Masahiro Kato'],stat.AP,stat,6
+Calibrating Resident Surveys with Operational Data in Community Planning,['Irene S. Gabashvili'],stat.AP,stat,7
+Causal Discovery on Dependent Mixed Data with Applications to Gene Regulatory Network Inference,"['Alex Chen', 'Qing Zhou']",stat.AP,stat,8
+A scalable Bayesian framework for galaxy emission line detection and redshift estimation,"['Alexander Kuhn', 'Bonnabelle Zabelle', 'Sara Algeri', 'Galin L. Jones', 'Claudia Scarlata']",stat.AP,stat,9
+Conformal Selective Prediction with General Risk Control,"['Tian Bai', 'Ying Jin']",stat.AP,stat,10
+Leveraging Synthetic and Genetic Data to Improve Epidemic Forecasting,"['Dave Osthus', 'Alexander C. Murph', 'Emma E. Goldberg', 'Lauren J. Beesley', 'William M. Fischer', 'Nidhi K. Parikh', 'Lauren A. Castro']",stat.AP,stat,11
+Analyzing animal movement using deep learning,"['Thibault Fronville', 'Maximilian Pichler', 'Johannes Signer', 'Marius Grabow', 'Stephanie Kramer-Schadt', 'Viktoriia Radchuk', 'Florian Hartig']",stat.AP,stat,12
+The Long Shadow of Pandemic: Understanding the lingering effects of cause-specific mortality shocks,"['Yanxin Liu', 'Kenneth Q. Zhou']",stat.AP,stat,13
+Dynamical behaviors of a stochastic SIS epidemic model with mean-reverting inhomogeneous geometric brownian motion,"['Lahcen Khammich', 'Driss Kiouach']",stat.AP,stat,14
+Wafer-Level Etch Spatial Profiling for Process Monitoring from Time-Series with Time-LLM,"['Hyunwoo Kim', 'Munyoung Lee', 'Seung Hyub Jeon', 'Kyu Sung Lee']",stat.AP,stat,15
+Adapting Altman's bankruptcy prediction model to the compositional data methodology,"['Fatemeh Keivani', 'Germà Coenders', 'Geòrgia Escaramís']",stat.AP,stat,16
+STAMP: A shot-type-aware areal multilevel Poisson model for league-wide comparison of basketball shot charts,"['Kazuhiro Yamada', 'Keisuke Fujii']",stat.AP,stat,17
+An Exponential-Polynomial Divergence-based Robust Information Criterion for Linear Panel Data Models and Neural Networks,"['Udita Goswami', 'Shuvashree Mondal']",stat.AP,stat,18
+Age-Specific Logistic Regression with Complex Event Time Data,"['Haoxuan', 'Zhou', 'X. Joan Hu', 'Yi Xiong', 'Yan Yuan']",stat.AP,stat,19
+Inverse Probability Weighting of Count Exposures in the Presence of Missing Data: A Simulation Study,"['Martin N. Danka', 'Jessica K. Bone', 'George B. Ploubidis', 'Richard J. Silverwood']",stat.AP,stat,20
+Adaptive Gaussian Process Search for Simulation-Based Sample Size Estimation in Clinical Prediction Models: Validation of the pmsims R Package,"['Oyebayo Ridwan Olaniran', 'Diana Shamsutdinova', 'Sarah Markham', 'Felix Zimmer', 'Daniel Stahl', 'Gordon Forbes', 'Ewan Carr']",stat.AP,stat,21
+Leveraging LLMs and Social Media to Understand User Perception of Smartphone-Based Earthquake Early Warnings,"['Hanjing Wang', 'S. Mostafa Mousavi', 'Patrick Robertson', 'Richard M. Allen', 'Alexie Barski', 'Robert Bosch', 'Nivetha Thiruverahan', 'Youngmin Cho', 'Tajinder Gadh', 'Steve Malkos', 'Boone Spooner', 'Greg Wimpey', 'Marc Stogaitis']",stat.AP,stat,22
+Higher-Order Multivariate Environmental Influences in Structural Health Monitoring,"['Lizzie Neumann', 'Philipp Wittenberg', 'Jan Gertheiss']",stat.AP,stat,23
+DROP: Distributionally Robust Optimization for Multi-task Learning in Graphical Models,"['Canruo Shen', 'Xintong Ji', 'Qiong Li', 'Wenzhi Yang', 'Xiaoping Shi']",stat.AP,stat,24
+Should the Olympic sprint skaters run the 500 meter twice?,['Nils Lid Hjort'],stat.AP,stat,25
+ImplicitRM: Unbiased Reward Modeling from Implicit Preference Data for LLM alignment,"['Hao Wang', 'Haocheng Yang', 'Licheng Pan', 'Lei Shen', 'Xiaoxi Li', 'Yinuo Wang', 'Zhichao Chen', 'Yuan Lu', 'Haoxuan Li', 'Zhouchen Lin']",stat.AP,stat,26
+A Bayesian Learning Approach for Drone Coverage Network: A Case Study on Cardiac Arrest in Scotland,"['Tathagata Basu', 'Edoardo Patelli', 'Gianluca Filippi', 'Ben Parsonage', 'Christy Maddock', 'Massimiliano Vasile', 'Marco Fossati', 'Adam Loyd', 'Shaun Marshall', 'Paul Gowens']",stat.AP,stat,27
+Errors in AI-Assisted Retrieval of Medical Literature: A Comparative Study,"['Jenny Gao', 'Yongfeng Zhang', 'Mary L Disis', 'Lanjing Zhang']",stat.AP,stat,28
+Bridging the Gap Between Climate Science and Machine Learning in Climate Model Emulation,"['Luca Schmidt', 'Nina Effenberger']",stat.AP,stat,29
+Research on Individual Trait Clustering and Development Pathway Adaptation Based on the K-means Algorithm,"['Qianru Wei', 'Jihaoyu Yang', 'Cheng Zhang', 'Jinming Yang']",stat.AP,stat,30
+Identification of physiological shock in intensive care units via Bayesian regime switching models,"['Emmett B. Kendall', 'Jonathan P. Williams', 'Curtis B. Storlie', 'Misty A. Radosevich', 'Erica D. Wittwer', 'Matthew A. Warner']",stat.AP,stat,31
+Generalized Sequential Monte Carlo Sampling for Redistricting Simulation,"[""Philip O'Sullivan"", 'Kosuke Imai', 'Cory McCartan']",stat.AP,stat,32
+Data Curation for Machine Learning Interatomic Potentials by Determinantal Point Processes,"['Joanna Zou', 'Youssef Marzouk']",stat.AP,stat,33
+Identifiability and amortized inference limitations in Kuramoto models,"['Emma Hannula', 'Jana de Wiljes', 'Matthew T. Moores', 'Heikki Haario', 'Lassi Roininen']",stat.AP,stat,34
+VA-Calibration: Correcting for Algorithmic Misclassification in Estimating Cause Distributions,"['Sandipan Pramanik', 'Emily B. Wilson', 'Henry D. Kalter', 'Agbessi Amouzou', 'Robert E. Black', 'Li Liu', 'Jamie Perin', 'Abhirup Datta']",stat.AP,stat,35
+Simultaneous Estimation of Ballpark Effects and Team Defense Using Total Bases Residuals,"['Jhe-Jia Wu', 'Tian-Li Yan', 'Ting-Li Chen']",stat.AP,stat,36
+Integrative Predictor-Dependent Learning of Network Data and Spatially Correlated Nodal Attributes for Multimodal Brain Imaging in Aging,"['Jose Rodriguez-Acosta', 'Sharmistha Guha', 'Jessica Bernard', 'Thamires Magalhaes', 'Kaitlin McOwen']",stat.AP,stat,37
+Integrative Learning of Dynamically Evolving Multiplex Graphs and Nodal Attributes Using Neural Network Gaussian Processes with an Application to Dynamic Terrorism Graphs,"['Jose Rodriguez-Acosta', 'Sharmistha Guha', 'Lekha Patel', 'Kurtis Shuler']",stat.AP,stat,38
+On the Limits of Prediction: Forecastability Profiles and Information Decay in Time Series,['Peter Maurice Catt'],stat.AP,stat,39
+Multiview Graph Fusion with Covariates,"['Sharmistha Guha', 'Jose Rodriguez-Acosta', 'Ivo Dinov']",stat.AP,stat,40
+The Geometry of Heterogeneous Extremes: Optimal Transport and Entropic Design,['I. Sebastian Buhai'],stat.AP,stat,41
+From Causal Discovery to Dynamic Causal Inference in Neural Time Series,"['Valentina Kuskova', 'Dmitry Zaytsev', 'Michael Coppedge']",stat.AP,stat,42
+Refactor Analysis: Predictive Evaluations of Factor Models and Dimensionality,['Michael Hardy'],stat.AP,stat,43
+Correcting for Missing Data When Evaluating Surrogate Markers in a Clinical Trial,"['Sarah C. Lotspeich', 'P.D. Anh. Nguyen', 'Layla Parast']",stat.AP,stat,44
+Compositional regression using principal nested spheres,"['Mymuna Monem', 'Ian L. Dryden', 'Florence George', 'Natalia Soares Quinete']",stat.AP,stat,45
+"Multi-dimensional Mortality (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality Indicators, and Forecasting",['Samuel J. Clark'],stat.AP,stat,46
+Prediction intervals for overdispersed multinomial data with application to historical controls,"['Sören Budig', 'Frank Schaarschmidt', 'Max Menssen']",stat.AP,stat,47
+Towards Improved Short-term Hypoglycemia Prediction and Diabetes Management based on Refined Heart Rate Data,"['Vaibhav Gupta', 'Florian Grensing', 'Beyza Cinar', 'Louisa van den Boom', 'Maria Maleshkova']",stat.AP,stat,48
+A practical introduction to ODE modelling in Stan for biological systems,"['Sara Hamis', 'John Forslund', 'Cici Chen Gu', 'Jodie A. Cochrane']",stat.AP,stat,49
+Two-Factor Hull-White Model Revisited: Correlation Structure for Two-Factor Interest Rate Model in CVA Calculation,['Osamu Tsuchiya'],stat.AP,stat,50
+Probabilistic calibration of crystal plasticity material models with synthetic global and local data,"['Joshua D. Pribe', 'Patrick E. Leser', 'Saikumar R. Yeratapally', 'George Weber']",stat.AP,stat,51
+Probabilistic Estimation of Hidden Migrant Fatalities Along the Central Mediterranean Route,"['Gregor Zens', 'Zoe Sigman']",stat.AP,stat,52
+Extraction of tabulated statistical results with tableParser,['Ingmar Böschen'],stat.AP,stat,53
+Logistic-aided Huber M-estimator for robust GNSS positioning,"['Zhengdao Li', 'Penggao Yan', 'Li-Ta Hsu']",stat.AP,stat,54
+Evaluation of Individual and Trial Level Association Metrics in the Validation of a Binary Surrogate Endpoint for a True Time-to-Event Endpoint,"['Renee Y. Ge', 'Azadeh Shohoudi', 'Malini Iyengar', 'Quefeng Li', 'Judy Li']",stat.AP,stat,55
+Uncertainty in wind and solar projections depends on global and regional climate models,"['Nina Effenberger', 'Reto Knutti']",stat.AP,stat,56
+On the Calibration of Bayesian Success Criteria and Operating Characteristics for Clinical Trials,"['Peng Yang', 'Li Wang', 'Ying Yuan']",stat.AP,stat,57
+Deep Autocorrelation Modeling for Time-Series Forecasting: Progress and Prospects,"['Hao Wang', 'Licheng Pan', 'Qingsong Wen', 'Jialin Yu', 'Zhichao Chen', 'Chunyuan Zheng', 'Xiaoxi Li', 'Zhixuan Chu', 'Chao Xu', 'Mingming Gong', 'Haoxuan Li', 'Yuan Lu', 'Zhouchen Lin', 'Philip Torr', 'Yan Liu']",stat.AP,stat,58
+Plagiarism or Productivity? Students Moral Disengagement and Behavioral Intentions to Use ChatGPT in Academic Writing,"['John Paul P. Miranda', 'Rhiziel P. Manalese', 'Mark Anthony A. Castro', 'Renen Paul M. Viado', 'Vernon Grace M. Maniago', 'Rudante M. Galapon', 'Jovita G. Rivera', 'Amado B. Martinez Jr']",stat.AP,stat,59
+Robust Twoblock Simultaneous Dimension Reduction,['Sven Serneels'],stat.CO,stat,60
+Generalized and Scalable Deep Gaussian Process Emulation,"['Deyu Ming', 'Daniel Williamson']",stat.CO,stat,61
+Uncertainty Quantification of Spline Predictors on Compact Riemannian Manifolds,"['Charlie Sire', 'Mike Pereira']",stat.CO,stat,62
+Adaptive Gaussian Process Search for Simulation-Based Sample Size Estimation in Clinical Prediction Models: Validation of the pmsims R Package,"['Oyebayo Ridwan Olaniran', 'Diana Shamsutdinova', 'Sarah Markham', 'Felix Zimmer', 'Daniel Stahl', 'Gordon Forbes', 'Ewan Carr']",stat.CO,stat,63
+A Bayesian Dynamic Latent Space Model for Weighted Networks,"['Roberto Casarin', 'Matteo Iacopini', 'Antonio Peruzzi']",stat.CO,stat,64
+Microergodicity implies orthogonality of Matérn fields on bounded domains in $\mathbb{R}^4$,['Natesh S. Pillai'],stat.CO,stat,65
+Neural Inference Functions for Margins for Time Series Copula Models,"['Daniel Fynn', 'David Gunawan', 'Andrew Zammit-Mangion']",stat.CO,stat,66
+Surrogate-Guided Adaptive Importance Sampling for Failure Probability Estimation,"['Ashwin Renganathan', 'Annie S. Booth']",stat.CO,stat,67
+A practical introduction to ODE modelling in Stan for biological systems,"['Sara Hamis', 'John Forslund', 'Cici Chen Gu', 'Jodie A. Cochrane']",stat.CO,stat,68
+StreamSampling.jl: Efficient Sampling from Data Streams in Julia,['Adriano Meligrana'],stat.CO,stat,69
+Parsimonious Subset Selection for Generalized Linear Models with Biomedical Applications,"['Anant Mathur', 'Benoit Liquet', 'Samuel Muller', 'Sarat Moka']",stat.CO,stat,70
+Bayesian inference for ordinary differential equations models with heteroscedastic measurement error,"['Selva Salimi', 'David J. Warne', 'Christopher Drovandi']",stat.CO,stat,71
+A Note on the Output of a Coordinate-Exchange Algorithm for Optimal Experimental Design,"['Arno Strouwen', 'Peter Goos']",stat.CO,stat,72
+"ALMAB-DC: Active Learning, Multi-Armed Bandits, and Distributed Computing for Sequential Experimental Design and Black-Box Optimization","['Foo Hui-Mean', 'Yuan-chin I Chang']",stat.CO,stat,73
+Stability of Sequential and Parallel Coordinate Ascent Variational Inference,['Debdeep Pati'],stat.CO,stat,74
+Approximate posterior recalibration,"['Tiffany Cai', 'Philip Greengard', 'Ben Goodrich', 'Andrew Gelman']",stat.CO,stat,75
+Estimation of Multivariate Functional Principal Components from Sparse Functional Data,"['Uche Mbaka', 'Michelle Carey']",stat.CO,stat,76
+Scalable Learning of Multivariate Distributions via Coresets,"['Zeyu Ding', 'Katja Ickstadt', 'Nadja Klein', 'Alexander Munteanu', 'Simon Omlor']",stat.CO,stat,77
+The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks,"['Gabriele Farné', 'Fabrizio Boncoraglio', 'Lenka Zdeborová']",stat.ML,stat,78
+Adaptive Subspace Modeling With Functional Tucker Decomposition,"['Noah Steidle', 'Joppe De Jonghe', 'Mariya Ishteva']",stat.ML,stat,79
+Residual-as-Teacher: Mitigating Bias Propagation in Student--Teacher Estimation,"['Kakei Yamamoto', 'Martin J. Wainwright']",stat.ML,stat,80
+A Distribution-to-Distribution Neural Probabilistic Forecasting Framework for Dynamical Systems,"['Tianlin Yang', 'Hailiang Du', 'Louis Aslett']",stat.ML,stat,81
+Practical Efficient Global Optimization is No-regret,"['Jingyi Wang', 'Haowei Wang', 'Nai-Yuan Chiang', 'Juliane Mueller', 'Tucker Hartland', 'Cosmin G. Petra']",stat.ML,stat,82
+Fair regression under localized demographic parity constraints,"['Arthur Charpentier', 'Christophe Denis', 'Romuald Elie', 'Mohamed Hebiri', 'François HU']",stat.ML,stat,83
+Improving Infinitely Deep Bayesian Neural Networks with Nesterov's Accelerated Gradient Method,"['Chenxu Yu', 'Wenqi Fang']",stat.ML,stat,84
+Instance-optimal stochastic convex optimization: Can we improve upon sample-average and robust stochastic approximation?,"['Liwei Jiang', 'Ashwin Pananjady']",stat.ML,stat,85
+The Geometry of Efficient Nonconvex Sampling,"['Santosh S. Vempala', 'Andre Wibisono']",stat.ML,stat,86
+Conformal Prediction for Nonparametric Instrumental Regression,['Masahiro Kato'],stat.ML,stat,87
+A Causal Framework for Evaluating ICU Discharge Strategies,"['Sagar Nagaraj Simha', 'Juliette Ortholand', 'Dave Dongelmans', 'Jessica D. Workum', 'Olivier W.M. Thijssens', 'Ameen Abu-Hanna', 'Giovanni Cinà']",stat.ML,stat,88
+Vision Hopfield Memory Networks,"['Jianfeng Wang', ""Amine M'Charrak"", 'Luk Koska', 'Xiangtao Wang', 'Daniel Petriceanu', 'Mykyta Smyrnov', 'Ruizhi Wang', 'Michael Bumbar', 'Luca Pinchetti', 'Thomas Lukasiewicz']",stat.ML,stat,89
+The Order Is The Message,['Jordan LeDoux'],stat.ML,stat,90
+Discrete Causal Representation Learning,"['Wenjin Zhang', 'Yixin Wang', 'Yuqi Gu']",stat.ML,stat,91
+The Value of Information in Resource-Constrained Pricing,"['Ruicheng Ao', 'Jiashuo Jiang', 'David Simchi-Levi']",stat.ML,stat,92
+Once-for-All Channel Mixers (HYPERTINYPW): Generative Compression for TinyML,['Yassien Shaalan'],stat.ML,stat,93
+Robust Matrix Estimation with Side Information,"['Anish Agarwal', 'Jungjun Choi', 'Ming Yuan']",stat.ML,stat,94
+Identifiable Deep Latent Variable Models for MNAR Data,"['Huiming Xie', 'Fei Xue', 'Xiao Wang']",stat.ML,stat,95
+Enhancing Online Support Group Formation Using Topic Modeling Techniques,"['Pronob Kumar Barman', 'Tera L. Reynolds', 'James Foulds']",stat.ML,stat,96
+Binary Expansion Group Intersection Network,"['Sicheng Zhou', 'Kai Zhang']",stat.ML,stat,97
+Conformal Selective Prediction with General Risk Control,"['Tian Bai', 'Ying Jin']",stat.ML,stat,98
+"Spectral methods: crucial for machine learning, natural for quantum computers?","['Vasilis Belis', 'Joseph Bowles', 'Rishabh Gupta', 'Evan Peters', 'Maria Schuld']",stat.ML,stat,99
+Can LLMs Beat Classical Hyperparameter Optimization Algorithms? A Study on autoresearch,"['Fabio Ferreira', 'Lucca Wobbe', 'Arjun Krishnakumar', 'Frank Hutter', 'Arber Zela']",stat.ML,stat,100
+How unconstrained machine-learning models learn physical symmetries,"['Michelangelo Domina', 'Joseph William Abbott', 'Paolo Pegolo', 'Filippo Bigi', 'Michele Ceriotti']",stat.ML,stat,101
+A Large-Scale Comparative Analysis of Imputation Methods for Single-Cell RNA Sequencing Data,"['Yuichiro Iwashita', 'Ahtisham Fazeel Abbasi', 'Muhammad Nabeel Asim', 'Andreas Dengel']",stat.ML,stat,102
+Persistence-based topological optimization: a survey,"['Mathieu Carriere', 'Yuichi Ike', 'Théo Lacombe', 'Naoki Nishikawa']",stat.ML,stat,103
+Trust Region Constrained Bayesian Optimization with Penalized Constraint Handling,"['Raju Chowdhury', 'Tanmay Sen', 'Prajamitra Bhuyan', 'Biswabrata Pradhan']",stat.ML,stat,104
+Continuous-Time Learning of Probability Distributions: A Case Study in a Digital Trial of Young Children with Type 1 Diabetes,"['Antonio Álvarez-López', 'Marcos Matabuena']",stat.ML,stat,105
+Neural Network Models for Contextual Regression,"['Seksan Kiatsupaibul', 'Pakawan Chansiripas']",stat.ML,stat,106
+Federated fairness-aware classification under differential privacy,"['Gengyu Xue', 'Yi Yu']",stat.ML,stat,107
+CGRL: Causal-Guided Representation Learning for Graph Out-of-Distribution Generalization,"['Bowen Lu', 'Liangqiang Yang', 'Teng Li']",stat.ML,stat,108
+Beyond Consistency: Inference for the Relative risk functional in Deep Nonparametric Cox Models,"['Sattwik Ghosal', 'Xuran Meng', 'Yi Li']",stat.ML,stat,109
+Wasserstein Parallel Transport for Predicting the Dynamics of Statistical Systems,"['Tristan Luca Saidi', 'Gonzalo Mena', 'Larry Wasserman', 'Florian Gunsilius']",stat.ML,stat,110
+The Mass Agreement Score: A Point-centric Measure of Cluster Size Consistency,['Randolph Wiredu-Aidoo'],stat.ML,stat,111
+PDGMM-VAE: A Variational Autoencoder with Adaptive Per-Dimension Gaussian Mixture Model Priors for Nonlinear ICA,"['Yuan-Hao Wei', 'Yan-Jie Sun']",stat.ML,stat,112
+Polynomial Speedup in Diffusion Models with the Multilevel Euler-Maruyama Method,['Arthur Jacot'],stat.ML,stat,113
+Detection of local geometry in random graphs: information-theoretic and computational limits,"['Jinho Bok', 'Shuangping Li', 'Sophie H. Yu']",stat.ML,stat,114
+Reflected diffusion models adapt to low-dimensional data,"['Asbjørn Holk', 'Claudia Strauch', 'Lukas Trottner']",stat.ML,stat,115
+On the Use of Bagging for Local Intrinsic Dimensionality Estimation,"['Kristóf Péter', 'Ricardo J. G. B. Campello', 'James Bailey', 'Michael E. Houle']",stat.ML,stat,116
+Notes on Forré's Notion of Conditional Independence and Causal Calculus for Continuous Variables,['Leihao Chen'],stat.ML,stat,117
+Optimal Variance-Dependent Regret Bounds for Infinite-Horizon MDPs,"['Guy Zamir', 'Matthew Zurek', 'Yudong Chen']",stat.ML,stat,118
+Elements of Conformal Prediction for Statisticians,"['Matteo Sesia', 'Stefano Favaro']",stat.ML,stat,119
+Unveiling Hidden Convexity in Deep Learning: a Sparse Signal Processing Perspective,"['Emi Zeger', 'Mert Pilanci']",stat.ML,stat,120
+Deep Neural Regression Collapse,"['Akshay Rangamani', 'Altay Unal']",stat.ML,stat,121
+Manifold Generalization Provably Proceeds Memorization in Diffusion Models,"['Zebang Shen', 'Ya-Ping Hsieh', 'Niao He']",stat.ML,stat,122
+Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models,"['Aueaphum Aueawatthanaphisut', 'Kuepon Auewattanapisut']",stat.ML,stat,123
+Adaptive Gaussian Process Search for Simulation-Based Sample Size Estimation in Clinical Prediction Models: Validation of the pmsims R Package,"['Oyebayo Ridwan Olaniran', 'Diana Shamsutdinova', 'Sarah Markham', 'Felix Zimmer', 'Daniel Stahl', 'Gordon Forbes', 'Ewan Carr']",stat.ML,stat,124
+Causal Reconstruction of Sentiment Signals from Sparse News Data,"['Stefania Stan', 'Marzio Lunghi', 'Vito Vargetto', 'Claudio Ricci', 'Rolands Repetto', 'Brayden Leo', 'Shao-Hong Gan']",stat.ML,stat,125
+Contextual Graph Matching with Correlated Gaussian Features,"['Mohammad Hassan Ahmad Yarandi', 'Luca Ganassali']",stat.ML,stat,126
+Between Resolution Collapse and Variance Inflation: Weighted Conformal Anomaly Detection in Low-Data Regimes,"['Oliver Hennhöfer', 'Christine Preisach']",stat.ML,stat,127
+High-Resolution Tensor-Network Fourier Methods for Exponentially Compressed Non-Gaussian Aggregate Distributions,"['Juan José Rodríguez-Aldavero', 'Juan José García-Ripoll']",stat.ML,stat,128
+Post-Selection Distributional Model Evaluation,"['Amirmohammad Farzaneh', 'Osvaldo Simeone']",stat.ML,stat,129
+Stepwise Variational Inference with Vine Copulas,"['Elisabeth Griesbauer', 'Leiv Rønneberg', 'Arnoldo Frigessi', 'Claudia Czado', 'Ingrid Hobæk Haff']",stat.ML,stat,130
+REALITrees: Rashomon Ensemble Active Learning for Interpretable Trees,"['Simon D. Nguyen', 'Hayden McTavish', 'Kentaro Hoffman', 'Cynthia Rudin', 'Tyler H. McCormick']",stat.ML,stat,131
+Overfitting and Generalizing with (PAC) Bayesian Prediction in Noisy Binary Classification,"['Xiaohan Zhu', 'Mesrob I. Ohannessian', 'Nathan Srebro']",stat.ML,stat,132
+Privacy-Preserving Reinforcement Learning from Human Feedback via Decoupled Reward Modeling,"['Young Hyun Cho', 'Will Wei Sun']",stat.ML,stat,133
+SPDE Methods for Nonparametric Bayesian Posterior Contraction and Laplace Approximation,"['Enric Alberola-Boloix', 'Ioar Casado-Telletxea']",stat.ML,stat,134
+"Demystifying Low-Rank Knowledge Distillation in Large Language Models: Convergence, Generalization, and Information-Theoretic Guarantees","['Alberlucia Rafael Soarez', 'Daniel Kim', 'Mariana Costa', 'Alejandro Torre']",stat.ML,stat,135
+Graph Energy Matching: Transport-Aligned Energy-Based Modeling for Graph Generation,"['Michal Balcerak', 'Suprosana Shit', 'Chinmay Prabhakar', 'Sebastian Kaltenbach', 'Michael S. Albergo', 'Yilun Du', 'Bjoern Menze']",stat.ML,stat,136
+Kinetic Langevin Splitting Schemes for Constrained Sampling,"['Neil K. Chada', 'Lu Yu']",stat.ML,stat,137
+Shape-Adaptive Conditional Calibration for Conformal Prediction via Minimax Optimization,"['Yajie Bao', 'Chuchen Zhang', 'Zhaojun Wang', 'Haojie Ren', 'Changliang Zou']",stat.ML,stat,138
+Robustness Quantification for Discriminative Models: a New Robustness Metric and its Application to Dynamic Classifier Selection,"['Rodrigo F. L. Lassance', 'Jasper De Bock']",stat.ML,stat,139
+A Theory of Nonparametric Covariance Function Estimation for Discretely Observed Data,"['Yoshikazu Terada', 'Atsutomo Yara']",stat.ML,stat,140
+General Machine Learning: Theory for Learning Under Variable Regimes,['Aomar Osmani'],stat.ML,stat,141
+Gaussian mixtures and non-parametric likelihoods through the lens of statistical mechanics,"['Subhroshekhar Ghosh', 'Adityanand Guntuboyina', 'Satyaki Mukherjee', 'Hoang-Son Tran']",stat.ML,stat,142
+A PAC-Bayesian approach to generalization for quantum models,"['Pablo Rodriguez-Grasa', 'Matthias C. Caro', 'Jens Eisert', 'Elies Gil-Fuster', 'Franz J. Schreiber', 'Carlos Bravo-Prieto']",stat.ML,stat,143
+Asymptotic Learning Curves for Diffusion Models with Random Features Score and Manifold Data,"['Anand Jerry George', 'Nicolas Macris']",stat.ML,stat,144
+Off-Policy Evaluation and Learning for Survival Outcomes under Censoring,"['Kohsuke Kubota', 'Mitsuhiro Takahashi', 'Yuta Saito']",stat.ML,stat,145
+Towards The Implicit Bias on Multiclass Separable Data Under Norm Constraints,"['Shengping Xie', 'Zekun Wu', 'Quan Chen', 'Kaixu Tang']",stat.ML,stat,146
+Algorithmic warm starts for Hamiltonian Monte Carlo,"['Matthew S. Zhang', 'Jason M. Altschuler', 'Sinho Chewi']",stat.ML,stat,147
+A Theoretical Framework for Energy-Aware Gradient Pruning in Federated Learning,['Emmanouil M. Athanasakos'],stat.ML,stat,148
+Problems with Chinchilla Approach 2: Systematic Biases in IsoFLOP Parabola Fits,"['Eric Czech', 'Zhiwei Xu', 'Yael Elmatad', 'Yixin Wang', 'William Held']",stat.ML,stat,149
+Beyond the Mean: Distribution-Aware Loss Functions for Bimodal Regression,"['Abolfazl Mohammadi-Seif', 'Carlos Soares', 'Rita P. Ribeiro', 'Ricardo Baeza-Yates']",stat.ML,stat,150
+Bridging the Gap Between Climate Science and Machine Learning in Climate Model Emulation,"['Luca Schmidt', 'Nina Effenberger']",stat.ML,stat,151
+MAGPI: Multifidelity-Augmented Gaussian Process Inputs for Surrogate Modeling from Scarce Data,"['Atticus Rex', 'Elizabeth Qian', 'David Peterson']",stat.ML,stat,152
+Structural Concentration in Weighted Networks: A Class of Topology-Aware Indices,"['L. Riso', 'M.G. Zoia']",stat.ML,stat,153
+CoNBONet: Conformalized Neuroscience-inspired Bayesian Operator Network for Reliability Analysis,"['Shailesh Garg', 'Souvik Chakraborty']",stat.ML,stat,154
+Generalized Discrete Diffusion from Snapshots,"['Oussama Zekri', 'Théo Uscidda', 'Nicolas Boullé', 'Anna Korba']",stat.ML,stat,155
+Closed-form conditional diffusion models for data assimilation,"['Brianna Binder', 'Assad Oberai']",stat.ML,stat,156
+Accelerate Vector Diffusion Maps by Landmarks,"['Sing-Yuan Yeh', 'Yi-An Wu', 'Hau-Tieng Wu', 'Mao-Pei Tsui']",stat.ML,stat,157
+Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data,"['Osamu Hirose', 'Emanuele Rodola']",stat.ML,stat,158
+Time-adaptive functional Gaussian Process regression,"['MD Ruiz-Medina', 'AE Madrid', 'A Torres-Signes', 'JM Angulo']",stat.ML,stat,159
+Stochastic approximation in non-markovian environments revisited,['Vivek Shripad Borkar'],stat.ML,stat,160
+Gradient Descent with Projection Finds Over-Parameterized Neural Networks for Learning Low-Degree Polynomials with Nearly Minimax Optimal Rate,"['Yingzhen Yang', 'Ping Li']",stat.ML,stat,161
+Hard labels sampled from sparse targets mislead rotation invariant algorithms,"['Avrajit Ghosh', 'Bin Yu', 'Manfred Warmuth', 'Peter Bartlett']",stat.ML,stat,162
+Stability of Sequential and Parallel Coordinate Ascent Variational Inference,['Debdeep Pati'],stat.ML,stat,163
+Active Inference for Physical AI Agents -- An Engineering Perspective,['Bert de Vries'],stat.ML,stat,164
+"Auto-differentiable data assimilation: Co-learning of states, dynamics, and filtering algorithms","['Melissa Adrian', 'Daniel Sanz-Alonso', 'Rebecca Willett']",stat.ML,stat,165
+"High-dimensional online learning via asynchronous decomposition: Non-divergent results, dynamic regularization, and beyond","['Shixiang Liu', 'Zhifan Li', 'Hanming Yang', 'Jianxin Yin']",stat.ML,stat,166
+Sinkhorn Based Associative Memory Retrieval Using Spherical Hellinger Kantorovich Dynamics,"['Aratrika Mustafi', 'Soumya Mukherjee']",stat.ML,stat,167
+LassoFlexNet: Flexible Neural Architecture for Tabular Data,"['Kry Yik Chau Lui', 'Cheng Chi', 'Kishore Basu', 'Yanshuai Cao']",stat.ML,stat,168
+Interpretable Operator Learning for Inverse Problems via Adaptive Spectral Filtering: Convergence and Discretization Invariance,"['Hang-Cheng Dong', 'Pengcheng Cheng', 'Shuhuan Li']",stat.ML,stat,169
+CogFormer: Learn All Your Models Once,"['Jerry M. Huang', 'Lukas Schumacher', 'Niek Stevenson', 'Stefan T. Radev']",stat.ML,stat,170
+Comprehensive Description of Uncertainty in Measurement for Representation and Propagation with Scalable Precision,"['Ali Darijani', 'Jürgen Beyerer', 'Zahra Sadat Hajseyed Nasrollah', 'Luisa Hoffmann', 'Michael Heizmann']",stat.ML,stat,171
+Operator Learning for Smoothing and Forecasting,"['Edoardo Calvello', 'Elizabeth Carlson', 'Nikola Kovachki', 'Michael N. Manta', 'Andrew M. Stuart']",stat.ML,stat,172
+Forward and inverse problems for measure flows in Bayes Hilbert spaces,"['S. David Mis', 'Maarten V. de Hoop']",stat.ML,stat,173
+"Decorrelation, Diversity, and Emergent Intelligence: The Isomorphism Between Social Insect Colonies and Ensemble Machine Learning","['Ernest Fokoué', 'Gregory Babbitt', 'Yuval Levental']",stat.ML,stat,174
+Scaling DoRA: High-Rank Adaptation via Factored Norms and Fused Kernels,"['Alexandra Zelenin', 'Alexandra Zhuravlyova']",stat.ML,stat,175
+Confidence-Based Decoding is Provably Efficient for Diffusion Language Models,"['Changxiao Cai', 'Gen Li']",stat.ML,stat,176
+Noise Titration: Exact Distributional Benchmarking for Probabilistic Time Series Forecasting,['Qilin Wang'],stat.ML,stat,177
+Identification of physiological shock in intensive care units via Bayesian regime switching models,"['Emmett B. Kendall', 'Jonathan P. Williams', 'Curtis B. Storlie', 'Misty A. Radosevich', 'Erica D. Wittwer', 'Matthew A. Warner']",stat.ML,stat,178
+Computationally lightweight classifiers with frequentist bounds on predictions,"['Shreeram Murali', 'Cristian R. Rojas', 'Dominik Baumann']",stat.ML,stat,179
+On the Interplay of Priors and Overparametrization in Bayesian Neural Network Posteriors,"['Julius Kobialka', 'Emanuel Sommer', 'Chris Kolb', 'Juntae Kwon', 'Daniel Dold', 'David Rügamer']",stat.ML,stat,180
+CRPS-Optimal Binning for Conformal Regression,['Paolo Toccaceli'],stat.ML,stat,181
+On the Number of Conditional Independence Tests in Constraint-based Causal Discovery,"['Marc Franquesa Monés', 'Jiaqi Zhang', 'Caroline Uhler']",stat.ML,stat,182
+A Job I Like or a Job I Can Get: Designing Job Recommender Systems Using Field Experiments,"['Guillaume Bied', 'Philippe Caillou', 'Bruno Crépon', 'Christophe Gaillac', 'Elia Pérennes', 'Michèle Sebag']",stat.ML,stat,183
+Learning operators on labelled conditional distributions with applications to mean field control of non exchangeable systems,"['Samy Mekkaoui', 'Huyên Pham', 'Xavier Warin']",stat.ML,stat,184
+Neyman-Pearson multiclass classification under label noise via empirical likelihood,"['Qiong Zhang', 'Qinglong Tian', 'Pengfei Li']",stat.ML,stat,185
+Rule-State Inference (RSI): A Bayesian Framework for Compliance Monitoring in Rule-Governed Domains,['Abdou-Raouf Atarmla'],stat.ML,stat,186
+A Generalised Exponentiated Gradient Approach to Enhance Fairness in Binary and Multi-class Classification Tasks,"['Maryam Boubekraoui', ""Giordano d'Aloisio"", 'Antinisca Di Marco']",stat.ML,stat,187
+Constrained Online Convex Optimization with Memory and Predictions,"['Mohammed Abdullah', 'George Iosifidis', 'Salah Eddine Elayoubi', 'Tijani Chahed']",stat.ML,stat,188
+On the Role of Batch Size in Stochastic Conditional Gradient Methods,"['Rustem Islamov', 'Roman Machacek', 'Aurelien Lucchi', 'Antonio Silveti-Falls', 'Eduard Gorbunov', 'Volkan Cevher']",stat.ML,stat,189
+"ALMAB-DC: Active Learning, Multi-Armed Bandits, and Distributed Computing for Sequential Experimental Design and Black-Box Optimization","['Foo Hui-Mean', 'Yuan-chin I Chang']",stat.ML,stat,190
+From Causal Discovery to Dynamic Causal Inference in Neural Time Series,"['Valentina Kuskova', 'Dmitry Zaytsev', 'Michael Coppedge']",stat.ML,stat,191
+Integrative Learning of Dynamically Evolving Multiplex Graphs and Nodal Attributes Using Neural Network Gaussian Processes with an Application to Dynamic Terrorism Graphs,"['Jose Rodriguez-Acosta', 'Sharmistha Guha', 'Lekha Patel', 'Kurtis Shuler']",stat.ML,stat,192
+User Preference Modeling for Conversational LLM Agents: Weak Rewards from Retrieval-Augmented Interaction,"['Yuren Hao', 'Shuhaib Mehri', 'ChengXiang Zhai', 'Dilek Hakkani-Tür']",stat.ML,stat,193
+Two Approaches to Direct Estimation of Riesz Representers,['David Bruns-Smith'],stat.ML,stat,194
+Bayesian Scattering: A Principled Baseline for Uncertainty on Image Data,"['Bernardo Fichera', 'Zarko Ivkovic', 'Kjell Jorner', 'Philipp Hennig', 'Viacheslav Borovitskiy']",stat.ML,stat,195
+Sparse Weak-Form Discovery of Stochastic Generators,"['Eshwar R A', 'Gajanan V. Honnavar']",stat.ML,stat,196
+Unfolding with a Wasserstein Loss,"['Katy Craig', 'Benjamin Faktor', 'Benjamin Nachman']",stat.ML,stat,197
+Achieving $\widetilde{O}(1/ε)$ Sample Complexity for Bilinear Systems Identification under Bounded Noises,"['Hongyu Yi', 'Chenbei Lu', 'Jing Yu']",stat.ML,stat,198
+Breaking the $O(\sqrt{T})$ Cumulative Constraint Violation Barrier while Achieving $O(\sqrt{T})$ Static Regret in Constrained Online Convex Optimization,"['Haricharan Balasundaram', 'Karthick Krishna Mahendran', 'Rahul Vaze']",stat.ML,stat,199
+Exponential Family Discriminant Analysis: Generalizing LDA-Style Generative Classification to Non-Gaussian Models,['Anish Lakkapragada'],stat.ML,stat,200
+RECLAIM: Cyclic Causal Discovery Amid Measurement Noise,"['Muralikrishnna G. Sethuraman', 'Faramarz Fekri']",stat.ML,stat,201
+Generative Diffusion Model for Risk-Neutral Derivative Pricing,['Nilay Tiwari'],stat.ML,stat,202
+Understanding Behavior Cloning with Action Quantization,"['Haoqun Cao', 'Tengyang Xie']",stat.ML,stat,203
+Does This Gradient Spark Joy?,['Ian Osband'],stat.ML,stat,204
+Delightful Distributed Policy Gradient,['Ian Osband'],stat.ML,stat,205
+Distributed Gradient Clustering: Convergence and the Effect of Initialization,"['Aleksandar Armacki', 'Himkant Sharma', 'Dragana Bajović', 'Dušan Jakovetić', 'Mrityunjoy Chakraborty', 'Soummya Kar']",stat.ML,stat,206
+Double Machine Learning for Static Panel Data with Instrumental Variables: New Method and Applications,"['Anna Baiardi', 'Paul S. Clarke', 'Andrea A. Naghi', 'Annalivia Polselli']",stat.ML,stat,207
+SymCircuit: Bayesian Structure Inference for Tractable Probabilistic Circuits via Entropy-Regularized Reinforcement Learning,['Y. Sungtaek Ju'],stat.ML,stat,208
+From Cross-Validation to SURE: Asymptotic Risk of Tuned Regularized Estimators,"['Karun Adusumilli', 'Maximilian Kasy', 'Ashia Wilson']",stat.ML,stat,209
+Graph-Informed Adversarial Modeling: Infimal Subadditivity of Interpolative Divergences,"['Panagiota Birmpa', 'Eric Joseph Hall']",stat.ML,stat,210
+Deep Autocorrelation Modeling for Time-Series Forecasting: Progress and Prospects,"['Hao Wang', 'Licheng Pan', 'Qingsong Wen', 'Jialin Yu', 'Zhichao Chen', 'Chunyuan Zheng', 'Xiaoxi Li', 'Zhixuan Chu', 'Chao Xu', 'Mingming Gong', 'Haoxuan Li', 'Yuan Lu', 'Zhouchen Lin', 'Philip Torr', 'Yan Liu']",stat.ML,stat,211
+Minimax Generalized Cross-Entropy,"['Kartheek Bondugula', 'Santiago Mazuelas', 'Aritz Pérez', 'Anqi Liu']",stat.ML,stat,212
+Explainable cluster analysis: a bagging approach,"['Federico Maria Quetti', 'Elena Ballante', 'Silvia Figini', 'Paolo Giudici']",stat.ML,stat,213
+A two-step sequential approach for hyperparameter selection in finite context models,"['José Contente', 'Ana Martins', 'Armando J. Pinho', 'Sónia Gouveia']",stat.ML,stat,214
+Model Selection and Parameter Estimation of Multi-dimensional Gaussian Mixture Model,"['Xinyu Liu', 'Hai Zhang']",stat.ML,stat,215
+On the role of memorization in learned priors for geophysical inverse problems,"['Ali Siahkoohi', 'Davide Sabeddu']",stat.ML,stat,216
+Near-Equivalent Q-learning Policies for Dynamic Treatment Regimes,"['Sophia Yazzourh', 'Erica E.M. Moodie']",stat.ML,stat,217
+Subspace Projection Methods for Fast Spectral Embeddings of Evolving Graphs,"['Mohammad Eini', 'Abdullah Karaaslanli', 'Vassilis Kalantzis', 'Panagiotis A. Traganitis']",stat.ML,stat,218
+Pseudo-Labeling for Unsupervised Domain Adaptation with Kernel GLMs,"['Nathan Weill', 'Kaizheng Wang']",stat.ML,stat,219
+Kolmogorov-Arnold causal generative models,"['Alejandro Almodóvar', 'Mar Elizo', 'Patricia A. Apellániz', 'Santiago Zazo', 'Juan Parras']",stat.ML,stat,220
+Beyond Single Tokens: Distilling Discrete Diffusion Models via Discrete MMD,"['Emiel Hoogeboom', 'David Ruhe', 'Jonathan Heek', 'Thomas Mensink', 'Tim Salimans']",stat.ML,stat,221
+The monotonicity of the Franz-Parisi potential is equivalent with Low-degree MMSE lower bounds,"['Konstantinos Tsirkas', 'Leda Wang', 'Ilias Zadik']",stat.ML,stat,222
+A Federated Many-to-One Hopfield model for associative Neural Networks,"['Andrea Alessandrelli', 'Fabrizio Durante', 'Andrea Ladiana', 'Andrea Lepre']",stat.ML,stat,223
+Two-Time-Scale Learning Dynamics: A Population View of Neural Network Training,"['Giacomo Borghi', 'Hyesung Im', 'Lorenzo Pareschi']",stat.ML,stat,224
+Uncertainty Quantification Via the Posterior Predictive Variance,"['Sanjay Chaudhuri', 'Dean Dustin', 'Bertrand Clarke']",stat.ML,stat,225
+Scalable Learning of Multivariate Distributions via Coresets,"['Zeyu Ding', 'Katja Ickstadt', 'Nadja Klein', 'Alexander Munteanu', 'Simon Omlor']",stat.ML,stat,226
+Regularity of Solutions to Beckmann's Parametric Optimal Transport,"['Hanno Gottschalk', 'Tobias J. Riedlinger']",stat.ML,stat,227
+Heavy-Tailed and Long-Range Dependent Noise in Stochastic Approximation: A Finite-Time Analysis,"['Siddharth Chandak', 'Anuj Yadav', 'Ayfer Ozgur', 'Nicholas Bambos']",stat.ML,stat,228
+Alternating Diffusion for Proximal Sampling with Zeroth Order Queries,"['Hirohane Takagi', 'Atsushi Nitanda']",stat.ML,stat,229
+FalconBC: Flow matching for Amortized inference of Latent-CONditioned physiologic Boundary Conditions,"['Chloe H. Choi', 'Alison L. Marsden', 'Daniele E. Schiavazzi']",stat.ML,stat,230
+A Visualization for Comparative Analysis of Regression Models,"['Nassime Mountasir', 'Baptiste Lafabregue', 'Bruno Albert', 'Nicolas Lachiche']",stat.ML,stat,231
+Approximate Bayesian Inference for Structural Equation Models using Integrated Nested Laplace Approximations,"['Haziq Jamil', 'Håvard Rue']",stat.ME,stat,232
+A generalized Bayesian approach to multiple changepoint analysis,"['Yuhui Wang', 'Andrew M. Thomas', 'Michael Jauch']",stat.ME,stat,233
+A Causal Framework for Evaluating ICU Discharge Strategies,"['Sagar Nagaraj Simha', 'Juliette Ortholand', 'Dave Dongelmans', 'Jessica D. Workum', 'Olivier W.M. Thijssens', 'Ameen Abu-Hanna', 'Giovanni Cinà']",stat.ME,stat,234
+Discrete Causal Representation Learning,"['Wenjin Zhang', 'Yixin Wang', 'Yuqi Gu']",stat.ME,stat,235
+Bayesian Propensity Score-Augmented Latent Factor Models for Causal Inference with Time-Series Cross-Sectional Data,['Licheng Liu'],stat.ME,stat,236
+Post-selection inference in generalized linear models via parametric programming,"['Qinyan Shen', 'Karl Gregory', 'Xianzheng Huang']",stat.ME,stat,237
+Interpretable Causal Graphical Models for Equilibrium Systems with Confounding,"['Kai Z. Teh', 'Kayvan Sadeghi', 'Terry Soo']",stat.ME,stat,238
+Robust Matrix Estimation with Side Information,"['Anish Agarwal', 'Jungjun Choi', 'Ming Yuan']",stat.ME,stat,239
+Robust Twoblock Simultaneous Dimension Reduction,['Sven Serneels'],stat.ME,stat,240
+Improving online FDR procedures via online analogs of e-closure and compound e-values,"['Ziyu Xu', 'Lasse Fischer', 'Aaditya Ramdas']",stat.ME,stat,241
+Causal Discovery on Dependent Mixed Data with Applications to Gene Regulatory Network Inference,"['Alex Chen', 'Qing Zhou']",stat.ME,stat,242
+Identifiable Deep Latent Variable Models for MNAR Data,"['Huiming Xie', 'Fei Xue', 'Xiao Wang']",stat.ME,stat,243
+Wavelet-based estimation in aggregated functional data with positive and correlated errors,"['Alex Rodrigo dos Santos Sousa', 'João Victor Siqueira Rodrigues', 'Vitor Ribas Perrone', 'Raul Gomes Rocha']",stat.ME,stat,244
+Amortized Inference for Correlated Discrete Choice Models via Equivariant Neural Networks,"['Easton Huch', 'Michael Keane']",stat.ME,stat,245
+Conformal Selective Prediction with General Risk Control,"['Tian Bai', 'Ying Jin']",stat.ME,stat,246
+Estimation in moderately misspecified models,['Nils Lid Hjort'],stat.ME,stat,247
+Sensitivity Analysis for Instrumental Variables Under Joint Relaxations of Monotonicity and Independence,['Pedro Picchetti'],stat.ME,stat,248
+Conformal Prediction for Nonparametric Instrumental Regression,['Masahiro Kato'],stat.ME,stat,249
+Randomization Inference For the Always-Reporter Treatment Effect,"['Haoge Chang', 'Zeyang Yu']",stat.ME,stat,250
+Distributionally balanced sampling designs via minimum tactical configurations,"['Anton Grafström', 'Wilmer Prentius']",stat.ME,stat,251
+"E-values as statistical evidence: A comparison to Bayes factors, likelihoods, and p-values","['Ben Chugg', 'Aaditya Ramdas', 'Peter Grünwald']",stat.ME,stat,252
+Mortality Forecasting as a Flow Field in Tucker Decomposition Space,['Samuel J. Clark'],stat.ME,stat,253
+Rethinking Individual Risk and Aggregation in Survival Analysis: A Latent Mechanism Framework,['Xijia Liu'],stat.ME,stat,254
+XT-REM: A Two-Component Model for Meta-Analysis of Extreme Event Proportions,"['Jovana Dedeić', 'Jelena Ivetić', 'Srđan Milićević', 'Katarina Vidojević', 'Marija Delić']",stat.ME,stat,255
+A Bayesian Dynamic Latent Space Model for Weighted Networks,"['Roberto Casarin', 'Matteo Iacopini', 'Antonio Peruzzi']",stat.ME,stat,256
+Scoring Rules with Normalized Upper Order Statistics for Tail Inference,"['Martin Bladt', 'Christoffer Øhlenschlæger']",stat.ME,stat,257
+Aitchison Geometry on the Simplex for Uncertainty Quantification in Bayesian Hyperspectral Image Unmixing,"['Hector Blondel', 'Lucas Drumetz', 'Thierry Chonavel']",stat.ME,stat,258
+Minimal Sufficient Representations for Self-interpretable Deep Neural Networks,"['Zhiyao Tan', 'Liu Li', 'Huazhen Lin']",stat.ME,stat,259
+STAMP: A shot-type-aware areal multilevel Poisson model for league-wide comparison of basketball shot charts,"['Kazuhiro Yamada', 'Keisuke Fujii']",stat.ME,stat,260
+An Exponential-Polynomial Divergence-based Robust Information Criterion for Linear Panel Data Models and Neural Networks,"['Udita Goswami', 'Shuvashree Mondal']",stat.ME,stat,261
+Elements of Conformal Prediction for Statisticians,"['Matteo Sesia', 'Stefano Favaro']",stat.ME,stat,262
+Root Finding and Metamodeling for Rapid and Robust Computer Model Calibration,"['Yongseok Jeon', 'Sara Shashaani']",stat.ME,stat,263
+Age-Specific Logistic Regression with Complex Event Time Data,"['Haoxuan', 'Zhou', 'X. Joan Hu', 'Yi Xiong', 'Yan Yuan']",stat.ME,stat,264
+Inverse Probability Weighting of Count Exposures in the Presence of Missing Data: A Simulation Study,"['Martin N. Danka', 'Jessica K. Bone', 'George B. Ploubidis', 'Richard J. Silverwood']",stat.ME,stat,265
+Federated fairness-aware classification under differential privacy,"['Gengyu Xue', 'Yi Yu']",stat.ME,stat,266
+Notes on Forré's Notion of Conditional Independence and Causal Calculus for Continuous Variables,['Leihao Chen'],stat.ME,stat,267
+Identification of NMF by choosing maximum-volume basis vectors,"['Qianqian Qi', 'Zhongming Chen', 'Peter G. M. van der Heijden']",stat.ME,stat,268
+i-IF-Learn: Iterative Feature Selection and Unsupervised Learning for High-Dimensional Complex Data,"['Chen Ma', 'Wanjie Wang', 'Shuhao Fan']",stat.ME,stat,269
+Microergodicity implies orthogonality of Matérn fields on bounded domains in $\mathbb{R}^4$,['Natesh S. Pillai'],stat.ME,stat,270
+Adaptive Gaussian Process Search for Simulation-Based Sample Size Estimation in Clinical Prediction Models: Validation of the pmsims R Package,"['Oyebayo Ridwan Olaniran', 'Diana Shamsutdinova', 'Sarah Markham', 'Felix Zimmer', 'Daniel Stahl', 'Gordon Forbes', 'Ewan Carr']",stat.ME,stat,271
+Kinetic Langevin Splitting Schemes for Constrained Sampling,"['Neil K. Chada', 'Lu Yu']",stat.ME,stat,272
+Shape-Adaptive Conditional Calibration for Conformal Prediction via Minimax Optimization,"['Yajie Bao', 'Chuchen Zhang', 'Zhaojun Wang', 'Haojie Ren', 'Changliang Zou']",stat.ME,stat,273
+Tail-Calibrated Estimation of Extreme Quantile Treatment Effects,"['Mengran Li', 'Daniela Castro-Camilo']",stat.ME,stat,274
+A reduced rank model for spatial categorical data with many classes,"['Paul B May', 'Andrew Simpson', 'Semhar Michael']",stat.ME,stat,275
+A Top-Down Scale Approach for Multiscale Geographically and Temporally Weighted Regression,"['Ghislain Geniaux', 'César Martinez', 'Samuel Soubeyrand']",stat.ME,stat,276
+Nonparametric regression with dependent censoring or competing risks,"['Jia-Han Shih', 'Simon M.S. Lo', 'Ralf A. Wilke']",stat.ME,stat,277
+Off-Policy Evaluation and Learning for Survival Outcomes under Censoring,"['Kohsuke Kubota', 'Mitsuhiro Takahashi', 'Yuta Saito']",stat.ME,stat,278
+Community Detection on Inhomogeneous Multilayer Networks with Extreme Sparsity,"['Tao Shen', 'Wanjie Wang']",stat.ME,stat,279
+A Frequency-Domain Approach for Integrating Multiple Functional Time Series,"['Zerui Guo', 'Jianbin Tan', 'Hui Huang']",stat.ME,stat,280
+When lookout sees crackle: Anomaly detection via kernel density estimation,"['Rob J Hyndman', 'Sevvandi Kandanaarachchi', 'Katharine Turner']",stat.ME,stat,281
+Making Effective Statistical Inferences: From Significance Testing to the Open Science Inference Ecosystem (2016-2026),['Aswini Kumar Patra'],stat.ME,stat,282
+A Scalable MCMC Algorithm for Bayesian Inference on Binary Model Spaces,"['Lucas Vogels', 'Reza Mohammadi', 'Marit Schoonhoven', 'Sinan Yildirim', 'Ilker Birbil']",stat.ME,stat,283
+Variable Selection in Functional Linear Quantile Regression for Identifying Associations between Daily Patterns of Physical Activity and Cognitive Function,"['Yuanzhen Yue', 'Stella Self', 'Yichao Wu', 'Jiajia Zhang', 'Rahul Ghosal']",stat.ME,stat,284
+Spline Quantile Regression with Cubic and Linear Smoothing Splines,['Ta-Hsin Li'],stat.ME,stat,285
+On inference in parametric survival data models,['Nils Lid Hjort'],stat.ME,stat,286
+Normalised Local Hazard Plots,"['Nils Lid Hjort', 'Thomas Lumley']",stat.ME,stat,287
+Granger Causality in Expectiles: an M-vine copula test,"['Roberto Fuentes-Martínez', 'Irene Crimaldi']",stat.ME,stat,288
+Between Resolution Collapse and Variance Inflation: Weighted Conformal Anomaly Detection in Low-Data Regimes,"['Oliver Hennhöfer', 'Christine Preisach']",stat.ME,stat,289
+DROP: Distributionally Robust Optimization for Multi-task Learning in Graphical Models,"['Canruo Shen', 'Xintong Ji', 'Qiong Li', 'Wenzhi Yang', 'Xiaoping Shi']",stat.ME,stat,290
+Behavioral Heterogeneity as Quantum-Inspired Representation,"['Mohammad Elayan', 'Wissam Kontar']",stat.ME,stat,291
+Fixed-level calibration of the Cauchy combination test,['Hirofumi Ota'],stat.ME,stat,292
+Proxy-Reliance Control in Conformal Recalibration of One-Sided Value-at-Risk,['Tenghan Zhong'],stat.ME,stat,293
+Errors in AI-Assisted Retrieval of Medical Literature: A Comparative Study,"['Jenny Gao', 'Yongfeng Zhang', 'Mary L Disis', 'Lanjing Zhang']",stat.ME,stat,294
+Multiview Graph Fusion with Covariates,"['Sharmistha Guha', 'Jose Rodriguez-Acosta', 'Ivo Dinov']",stat.ME,stat,295
+Detecting change regions on spheres,"['Di Su', 'Yining Chen', 'Tengyao Wang']",stat.ME,stat,296
+Cost-Aware Optimized Front-Door Experimental Design,"['Leopold Mareis', 'Mathias Drton']",stat.ME,stat,297
+Pair-based estimators of infection and removal rates for stochastic epidemic models,"['Seth D. Temple', 'Jonathan Terhorst']",stat.ME,stat,298
+Unified implementation and comparison of Bayesian shrinkage methods for treatment effect estimation in subgroups,"['Marcel Wolbers', 'Miriam Pedrera Gómez', 'Alex Ocampo', 'Isaac Gravestock']",stat.ME,stat,299
+Parsimonious Subset Selection for Generalized Linear Models with Biomedical Applications,"['Anant Mathur', 'Benoit Liquet', 'Samuel Muller', 'Sarat Moka']",stat.ME,stat,300
+The Cascade Identity: 2SLS as a Policy Parameter in Capacity-Constrained Settings,"['Niklas Bengtsson', 'Per Engström']",stat.ME,stat,301
+Fixed Rank co-Kriging: a model for multivariate spatial prediction,"['Gaia Caringi', 'Piercesare Secchi']",stat.ME,stat,302
+Neyman-Pearson multiclass classification under label noise via empirical likelihood,"['Qiong Zhang', 'Qinglong Tian', 'Pengfei Li']",stat.ME,stat,303
+Bayesian inference for ordinary differential equations models with heteroscedastic measurement error,"['Selva Salimi', 'David J. Warne', 'Christopher Drovandi']",stat.ME,stat,304
+Tiny but uniform improvements of adaptive BH procedures via compound e-values,"['Nikolaos Ignatiadis', 'Ruodu Wang', 'Aaditya Ramdas']",stat.ME,stat,305
+Adaptive and robust experimental design for linear dynamical models using Kalman filter,"['Arno Strouwen', 'Bart M. Nicolaï', 'Peter Goos']",stat.ME,stat,306
+A Note on the Output of a Coordinate-Exchange Algorithm for Optimal Experimental Design,"['Arno Strouwen', 'Peter Goos']",stat.ME,stat,307
+An information criterion for detecting periodicities in functional time series,"['Rinka Sagawa', 'Yan Liu', 'Valentin Patilea']",stat.ME,stat,308
+A Bayesian Framework for Quantifying Association Between Functional and Structural Data in Neuroimaging,"['Sakul Mahat', 'Sharmistha Guha', 'Jessica Bernard']",stat.ME,stat,309
+Statistical Learning for Latent Embedding Alignment with Application to Brain Encoding and Decoding,"['Shuoxun Xu', 'Zhanhao Yan', 'Lexin Li']",stat.ME,stat,310
+Functional Estimation of Manifold-Valued Diffusion Processes,"['Jacob McErlean', 'Hau-Tieng Wu']",stat.ME,stat,311
+Fast and Scalable Cellwise-Robust Ensembles for High-Dimensional Data,"['Anthony Christidis', 'Jeyshinee Pyneeandee', 'Gabriela Cohen-Freue']",stat.ME,stat,312
+Refactor Analysis: Predictive Evaluations of Factor Models and Dimensionality,['Michael Hardy'],stat.ME,stat,313
+Sparse Weak-Form Discovery of Stochastic Generators,"['Eshwar R A', 'Gajanan V. Honnavar']",stat.ME,stat,314
+Correcting for Missing Data When Evaluating Surrogate Markers in a Clinical Trial,"['Sarah C. Lotspeich', 'P.D. Anh. Nguyen', 'Layla Parast']",stat.ME,stat,315
+A scalable Bayesian functional factor model for high-dimensional longitudinal molecular data,"['Salima Jaoua', 'Daniel Temko', 'Hélène Ruffieux']",stat.ME,stat,316
+Ordinal Patterns Based Testing of Spatial Independence in Irregular Spatial Structures,"['Giorgio Micali', 'David Garnés-Galindo', 'Mariano Matilla-García', 'Manuel Ruiz-Marín']",stat.ME,stat,317
+Bregman projection for calibration estimation,"['Jae Kwang Kim', 'Yonghyun Kwon', 'Yumou Qiu']",stat.ME,stat,318
+Compositional regression using principal nested spheres,"['Mymuna Monem', 'Ian L. Dryden', 'Florence George', 'Natalia Soares Quinete']",stat.ME,stat,319
+Testing for cross-quantilogram change,"['Chia-Min Chang', 'Yu-Hsiang Cheng', 'Tzee-Ming Huang']",stat.ME,stat,320
+Continuity of the Solution of a Non-Parametric Bayesian Statistical Calibration Procedure,"['Akshay Prasadan', 'Donald Estep', 'Derek Bingham']",stat.ME,stat,321
+"Multi-dimensional Mortality (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality Indicators, and Forecasting",['Samuel J. Clark'],stat.ME,stat,322
+Goal-oriented learning of stochastic dynamical systems using error bounds on path-space observables,"['Joanna Zou', 'Han Cheng Lie', 'Youssef Marzouk']",stat.ME,stat,323
+Prediction intervals for overdispersed multinomial data with application to historical controls,"['Sören Budig', 'Frank Schaarschmidt', 'Max Menssen']",stat.ME,stat,324
+Beyond Pairwise: Nonparametric Kernel Estimators for a Generalized Weitzman Coefficient Across k Distributions,"['Omar Eidous', 'Noura Almasri']",stat.ME,stat,325
+Identification of physiological shock in intensive care units via Bayesian regime switching models,"['Emmett B. Kendall', 'Jonathan P. Williams', 'Curtis B. Storlie', 'Misty A. Radosevich', 'Erica D. Wittwer', 'Matthew A. Warner']",stat.ME,stat,326
+A plug-and-play approach with fast uncertainty quantification for weak lensing mass mapping,"['Hubert Leterme', 'Andreas Tersenov', 'Jalal Fadili', 'Jean-Luc Starck']",stat.ME,stat,327
+On the Number of Conditional Independence Tests in Constraint-based Causal Discovery,"['Marc Franquesa Monés', 'Jiaqi Zhang', 'Caroline Uhler']",stat.ME,stat,328
+"ALMAB-DC: Active Learning, Multi-Armed Bandits, and Distributed Computing for Sequential Experimental Design and Black-Box Optimization","['Foo Hui-Mean', 'Yuan-chin I Chang']",stat.ME,stat,329
+Simultaneous Estimation of Ballpark Effects and Team Defense Using Total Bases Residuals,"['Jhe-Jia Wu', 'Tian-Li Yan', 'Ting-Li Chen']",stat.ME,stat,330
+Integrative Predictor-Dependent Learning of Network Data and Spatially Correlated Nodal Attributes for Multimodal Brain Imaging in Aging,"['Jose Rodriguez-Acosta', 'Sharmistha Guha', 'Jessica Bernard', 'Thamires Magalhaes', 'Kaitlin McOwen']",stat.ME,stat,331
+Integrative Learning of Dynamically Evolving Multiplex Graphs and Nodal Attributes Using Neural Network Gaussian Processes with an Application to Dynamic Terrorism Graphs,"['Jose Rodriguez-Acosta', 'Sharmistha Guha', 'Lekha Patel', 'Kurtis Shuler']",stat.ME,stat,332
+Global Dataset of Solar Power Plants: Multidimensional Integration and Analysis,"['Anibal Mantilla-Guerra', 'Christian Mejia-Escobar', 'Jorge Azorin-Lopez', 'Jose Garcia-Rodriguez', 'Byron Fernando Tarco', 'Karen Santamaria']",stat.ME,stat,333
+Double Machine Learning for Static Panel Data with Instrumental Variables: New Method and Applications,"['Anna Baiardi', 'Paul S. Clarke', 'Andrea A. Naghi', 'Annalivia Polselli']",stat.ME,stat,334
+When are time series predictions causal? The potential system and dynamic causal effects,"['Jacob Carlson', 'Neil Shephard']",stat.ME,stat,335
+Posterior inference via Hill's prediction model,"['Pier Giovanni Bissiri', 'Chris Holmes', 'Stephen G. Walker']",stat.ME,stat,336
+Approximate posterior recalibration,"['Tiffany Cai', 'Philip Greengard', 'Ben Goodrich', 'Andrew Gelman']",stat.ME,stat,337
+Q-approximation of operating characteristics of clinical trial designs,"['Susanna Gentile', 'Daniel E. Schwartz', 'Riddhiman Saha', 'Lorenzo Trippa']",stat.ME,stat,338
+On the Calibration of Bayesian Success Criteria and Operating Characteristics for Clinical Trials,"['Peng Yang', 'Li Wang', 'Ying Yuan']",stat.ME,stat,339
+Scalable and Robust Spatial Prediction via Multi-Resolution Ensembles of Predictive Processes,"['Nicolas Bianco', 'Nadja Klein']",stat.ME,stat,340
+Cancer Survival Rates Are Misleading,['Allen B. Downey'],stat.ME,stat,341
+Estimation of Multivariate Functional Principal Components from Sparse Functional Data,"['Uche Mbaka', 'Michelle Carey']",stat.ME,stat,342
+Invariant quantile regression for heterogeneous environments,"['Bo Fu', 'Dandan Jiang']",stat.ME,stat,343
+Objective Model Prior Probabilities in Variable Selection,"['James Berger', 'Gonzalo García-Donato', 'Elías Moreno', 'Luis Pericchi']",stat.ME,stat,344
+Estimating within-cluster and between-cluster spillover effects in randomized saturation designs,"['Sizhu Lu', 'Lei Shi', 'Peng Ding']",stat.ME,stat,345
+Heterogeneous readmission prediction with hierarchical effect decomposition and regularization,"['Ziren Jiang', 'Lingfeng Huo', 'Jue Hou', 'Mary Vaughan-Sarrazin', 'Maureen A. Smith', 'Jared D. Huling']",stat.ME,stat,346
+Learning to Bet for Horizon-Aware Anytime-Valid Testing,"['Ege Onur Taga', 'Samet Oymak', 'Shubhanshu Shekhar']",stat.ME,stat,347
+Regression Adjustments for Double Randomization in Two-Sided Marketplaces,"['Timothy Sudijono', 'Lihua Lei', 'Lorenzo Masoero', 'Suhas Vijaykumar', 'Guido Imbens', 'James McQueen']",stat.ME,stat,348
+Coordinate Descent Algorithm for Least Absolute Deviations Regression,"['Zehaan Naik', 'Debasis Kundu']",stat.ME,stat,349
+Inference in high-dimensional logistic regression under tensor network dependence,"['Josh Miles', 'Sohom Bhattacharya']",stat.ME,stat,350
+Scalable Learning of Multivariate Distributions via Coresets,"['Zeyu Ding', 'Katja Ickstadt', 'Nadja Klein', 'Alexander Munteanu', 'Simon Omlor']",stat.ME,stat,351
+Stochastic Averaging and Statistical Inference of Glycolytic Pathway,"['Arnab Ganguly', 'Hye-Won Kang']",stat.ME,stat,352
+Doubly-Unlinked Regression for Dependent Data,"['Anik Burman', 'Sayantan Choudhury', 'Debangan Dey']",stat.ME,stat,353
+Adversarial Selection,"['Alma Cohen', 'Alon Klement', 'Zvika Neeman', 'Eilon Solan']",stat.OT,stat,354
+Tackling the 6/49 Lottery and Debunking Common Myths with Probabilistic Methods and Combinatorial Designs,['Ralph Stömmer'],stat.OT,stat,355
+"E-values as statistical evidence: A comparison to Bayes factors, likelihoods, and p-values","['Ben Chugg', 'Aaditya Ramdas', 'Peter Grünwald']",stat.OT,stat,356
+Identification of physiological shock in intensive care units via Bayesian regime switching models,"['Emmett B. Kendall', 'Jonathan P. Williams', 'Curtis B. Storlie', 'Misty A. Radosevich', 'Erica D. Wittwer', 'Matthew A. Warner']",stat.OT,stat,357
+Mislearning of Factor Risk Premia under Structural Breaks: A Misspecified Bayesian Learning Framework,['Yimeng Qiu'],stat.OT,stat,358
+AI Detectors Fail Diverse Student Populations: A Mathematical Framing of Structural Detection Limits,['Nathan Garland'],stat.OT,stat,359
+"Quantitative analysis of non-exchangeability in bivariate copulas: Sharp bounds, statistical tests and mixing constructions",['Manuel Úbeda-Flores'],stat.TH,stat,360
+Kendall Correlation Coefficient for non-Identically Distributed Variables,['Alexei Stepanov'],stat.TH,stat,361
+Treatment effect estimation under convergent network interference,"['Bryan Park', 'Stefan Wager']",stat.TH,stat,362
+Binary Expansion Group Intersection Network,"['Sicheng Zhou', 'Kai Zhang']",stat.TH,stat,363
+The Geometry of Efficient Nonconvex Sampling,"['Santosh S. Vempala', 'Andre Wibisono']",stat.TH,stat,364
+Retraining as Approximate Bayesian Inference,['Harrison Katz'],stat.TH,stat,365
+Residual-as-Teacher: Mitigating Bias Propagation in Student--Teacher Estimation,"['Kakei Yamamoto', 'Martin J. Wainwright']",stat.TH,stat,366
+List Estimation,"['Nikola Zlatanov', 'Amin Gohari', 'Farzad Shahrivari', 'Mikhail Rudakov']",stat.TH,stat,367
+Cone-Induced Geometry and Sampling for Determinantal PSD-Weighted Graph Models,['Papri Dey'],stat.TH,stat,368
+Interpretable Causal Graphical Models for Equilibrium Systems with Confounding,"['Kai Z. Teh', 'Kayvan Sadeghi', 'Terry Soo']",stat.TH,stat,369
+Improving online FDR procedures via online analogs of e-closure and compound e-values,"['Ziyu Xu', 'Lasse Fischer', 'Aaditya Ramdas']",stat.TH,stat,370
+Refined Cluster Robust Inference,"['Bulat Gafarov', 'Takuya Ura']",stat.TH,stat,371
+Ordering results for extreme claim amounts based on random number of claims,['Sangita Das'],stat.TH,stat,372
+Detection of local geometry in random graphs: information-theoretic and computational limits,"['Jinho Bok', 'Shuangping Li', 'Sophie H. Yu']",stat.TH,stat,373
+Reflected diffusion models adapt to low-dimensional data,"['Asbjørn Holk', 'Claudia Strauch', 'Lukas Trottner']",stat.TH,stat,374
+Notes on Forré's Notion of Conditional Independence and Causal Calculus for Continuous Variables,['Leihao Chen'],stat.TH,stat,375
+Penalized estimation of GEV parameters for extreme quantile regression,"['Lucien M. Vidagbandji', 'Alexandre Berred', 'Cyrille Bertelle', 'Laurent Amanton']",stat.TH,stat,376
+Microergodicity implies orthogonality of Matérn fields on bounded domains in $\mathbb{R}^4$,['Natesh S. Pillai'],stat.TH,stat,377
+The Bernstein-von Mises theorem and efficiency for semiparametric inference in multivariate Hawkes processes,"['Mael Duverger', 'Judith Rousseau']",stat.TH,stat,378
+Uniform Laws of Large Numbers in Product Spaces,"['Ron Holzman', 'Shay Moran', 'Alexander Shlimovich']",stat.TH,stat,379
+"E-values as statistical evidence: A comparison to Bayes factors, likelihoods, and p-values","['Ben Chugg', 'Aaditya Ramdas', 'Peter Grünwald']",stat.TH,stat,380
+Rethinking Individual Risk and Aggregation in Survival Analysis: A Latent Mechanism Framework,['Xijia Liu'],stat.TH,stat,381
+XT-REM: A Two-Component Model for Meta-Analysis of Extreme Event Proportions,"['Jovana Dedeić', 'Jelena Ivetić', 'Srđan Milićević', 'Katarina Vidojević', 'Marija Delić']",stat.TH,stat,382
+Rigorous Formulation of Finite-Sample and Finite-Window Effects in Galaxy Clustering,"['Tsutomu T. Takeuchi', 'Satoshi Kuriki', 'Keisuke Yano']",stat.TH,stat,383
+Beyond Consistency: Inference for the Relative risk functional in Deep Nonparametric Cox Models,"['Sattwik Ghosal', 'Xuran Meng', 'Yi Li']",stat.TH,stat,384
+Wasserstein Parallel Transport for Predicting the Dynamics of Statistical Systems,"['Tristan Luca Saidi', 'Gonzalo Mena', 'Larry Wasserman', 'Florian Gunsilius']",stat.TH,stat,385
+Asymptotics of Nonparametric Estimation under general non-monotone MAR missingness: A Bayesian Approach,"['Badr-Eddine Chérief-Abdellatif', 'Jeffrey Näf']",stat.TH,stat,386
+A Theory of Nonparametric Covariance Function Estimation for Discretely Observed Data,"['Yoshikazu Terada', 'Atsutomo Yara']",stat.TH,stat,387
+Gaussian mixtures and non-parametric likelihoods through the lens of statistical mechanics,"['Subhroshekhar Ghosh', 'Adityanand Guntuboyina', 'Satyaki Mukherjee', 'Hoang-Son Tran']",stat.TH,stat,388
+Critical LAN and Score Tests for Mixed Fractional Models under High-Frequency Observation at H=3/4,"['Chunhao Cai', 'Yiwu Shang', 'Cong Zhang']",stat.TH,stat,389
+Efficient partially replicated block designs with each replication number one or two,"['R.A. Bailey', 'Rahul Mukerjee']",stat.TH,stat,390
+Fixed-level calibration of the Cauchy combination test,['Hirofumi Ota'],stat.TH,stat,391
+A Martingale Approach To Fluctuations of Rank Estimators in Sensitivity Analysis,"['Reda Chhaibi', 'Fabrice Gamboa', 'Clément Pellegrini']",stat.TH,stat,392
+On the Golomb-Dickman constant under Ewens sampling,"['José Ricardo G. Mendonça', 'Luis Jehiel Negret']",stat.TH,stat,393
+Algorithmic warm starts for Hamiltonian Monte Carlo,"['Matthew S. Zhang', 'Jason M. Altschuler', 'Sinho Chewi']",stat.TH,stat,394
+SPDE Methods for Nonparametric Bayesian Posterior Contraction and Laplace Approximation,"['Enric Alberola-Boloix', 'Ioar Casado-Telletxea']",stat.TH,stat,395
+Stable Algorithms Lower Bounds for Estimation,"['Xifan Yu', 'Ilias Zadik']",stat.TH,stat,396
+On the identifiability of Dirichlet mixture models,"['Hien Duy Nguyen', 'Mayetri Gupta']",stat.TH,stat,397
+Feature Incremental Clustering with Generalization Bounds,"['Jing Zhang', 'Chenping Hou']",stat.TH,stat,398
+Support of Continuous Smeary Measures on Spheres,['Susovan Pal'],stat.TH,stat,399
+Asymptotic statistical theory of irreducible quantum Markov chains,"['Federico Girotti', 'Jukka Kiukas', 'Mădălin Guţă']",stat.TH,stat,400
+Cross-Correlation Periodograms with Decaying Noise Floor for Power Spectral Density Estimation,['Mark Magsino'],stat.TH,stat,401
+From Cross-Validation to SURE: Asymptotic Risk of Tuned Regularized Estimators,"['Karun Adusumilli', 'Maximilian Kasy', 'Ashia Wilson']",stat.TH,stat,402
+Detecting change regions on spheres,"['Di Su', 'Yining Chen', 'Tengyao Wang']",stat.TH,stat,403
+Cost-Aware Optimized Front-Door Experimental Design,"['Leopold Mareis', 'Mathias Drton']",stat.TH,stat,404
+Sinkhorn algorithms for entropic vector quantile regression,"['Kengo Kato', 'Boyu Wang']",stat.TH,stat,405
+Tiny but uniform improvements of adaptive BH procedures via compound e-values,"['Nikolaos Ignatiadis', 'Ruodu Wang', 'Aaditya Ramdas']",stat.TH,stat,406
+Gradient Descent with Projection Finds Over-Parameterized Neural Networks for Learning Low-Degree Polynomials with Nearly Minimax Optimal Rate,"['Yingzhen Yang', 'Ping Li']",stat.TH,stat,407
+Dual Representation of Minimum Divergence Under Integral Constraints,"['Shubhanshu Shekhar', 'Shubhada Agrawal']",stat.TH,stat,408
+Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression,"['Marcelo J. Moreira', 'Geert Ridder', 'Mahrad Sharifvaghefi']",stat.TH,stat,409
+Composition Theorems for Multiple Differential Privacy Constraints,"['Cemre Cadir', 'Salim Najib', 'Yanina Y. Shkel']",stat.TH,stat,410
+Hard labels sampled from sparse targets mislead rotation invariant algorithms,"['Avrajit Ghosh', 'Bin Yu', 'Manfred Warmuth', 'Peter Bartlett']",stat.TH,stat,411
+Stability of Sequential and Parallel Coordinate Ascent Variational Inference,['Debdeep Pati'],stat.TH,stat,412
+Ordinal Patterns Based Testing of Spatial Independence in Irregular Spatial Structures,"['Giorgio Micali', 'David Garnés-Galindo', 'Mariano Matilla-García', 'Manuel Ruiz-Marín']",stat.TH,stat,413
+Continuity of the Solution of a Non-Parametric Bayesian Statistical Calibration Procedure,"['Akshay Prasadan', 'Donald Estep', 'Derek Bingham']",stat.TH,stat,414
+Sinkhorn Based Associative Memory Retrieval Using Spherical Hellinger Kantorovich Dynamics,"['Aratrika Mustafi', 'Soumya Mukherjee']",stat.TH,stat,415
+Classifier-Based Nonparametric Sequential Hypothesis Testing,"['Chia-Yu Hsu', 'Shubhanshu Shekhar']",stat.TH,stat,416
+Inference in high-dimensional logistic regression under tensor network dependence,"['Josh Miles', 'Sohom Bhattacharya']",stat.TH,stat,417
+The monotonicity of the Franz-Parisi potential is equivalent with Low-degree MMSE lower bounds,"['Konstantinos Tsirkas', 'Leda Wang', 'Ilias Zadik']",stat.TH,stat,418
+Uncertainty Quantification Via the Posterior Predictive Variance,"['Sanjay Chaudhuri', 'Dean Dustin', 'Bertrand Clarke']",stat.TH,stat,419
+Minimax and Adaptive Covariance Matrix Estimation under Differential Privacy,"['T. Tony Cai', 'Yicheng Li']",stat.TH,stat,420
+Doubly-Unlinked Regression for Dependent Data,"['Anik Burman', 'Sayantan Choudhury', 'Debangan Dey']",stat.TH,stat,421
+Triple/Double-Debiased Lasso,"['Denis Chetverikov', 'Jesper R.-V. Sørensen', 'Aleh Tsyvinski']",stat.TH,stat,422
+Posterior inference via Hill's prediction model,"['Pier Giovanni Bissiri', 'Chris Holmes', 'Stephen G. Walker']",stat.TH,stat,423
+Graph-Informed Adversarial Modeling: Infimal Subadditivity of Interpolative Divergences,"['Panagiota Birmpa', 'Eric Joseph Hall']",stat.TH,stat,424
+Uniform Maximum Projection Designs for Computer Experiments,"['Miroslav Vořechovský', 'Jan Mašek']",stat.TH,stat,425
+Regression Adjustments for Double Randomization in Two-Sided Marketplaces,"['Timothy Sudijono', 'Lihua Lei', 'Lorenzo Masoero', 'Suhas Vijaykumar', 'Guido Imbens', 'James McQueen']",stat.TH,stat,426
+Pseudo-Labeling for Unsupervised Domain Adaptation with Kernel GLMs,"['Nathan Weill', 'Kaizheng Wang']",stat.TH,stat,427

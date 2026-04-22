@@ -1,0 +1,71 @@
+paper_title,authors,category,subject,paper_id
+The Econometrics of Utility Transferability in Dyadic Network Formation Models,['Joseph Marshall'],econ.EM,econ,0
+Sensitivity Analysis for Instrumental Variables Under Joint Relaxations of Monotonicity and Independence,['Pedro Picchetti'],econ.EM,econ,1
+Conformal Prediction for Nonparametric Instrumental Regression,['Masahiro Kato'],econ.EM,econ,2
+Randomization Inference For the Always-Reporter Treatment Effect,"['Haoge Chang', 'Zeyang Yu']",econ.EM,econ,3
+Calibrating Resident Surveys with Operational Data in Community Planning,['Irene S. Gabashvili'],econ.EM,econ,4
+Refined Cluster Robust Inference,"['Bulat Gafarov', 'Takuya Ura']",econ.EM,econ,5
+Robust Matrix Estimation with Side Information,"['Anish Agarwal', 'Jungjun Choi', 'Ming Yuan']",econ.EM,econ,6
+Amortized Inference for Correlated Discrete Choice Models via Equivariant Neural Networks,"['Easton Huch', 'Michael Keane']",econ.EM,econ,7
+GARP-EFM: Improving Foundation Models with Revealed Preference Structure,"['Victor H. Aguiar', 'Nail Kashaev']",econ.EM,econ,8
+Granger Causality in Expectiles: an M-vine copula test,"['Roberto Fuentes-Martínez', 'Irene Crimaldi']",econ.EM,econ,9
+Breaking news,"['Lars Winkelmann', 'Wenying Yao']",econ.EM,econ,10
+Cressie Read Power Divergence for Moment-Based Estimation: Hyperparameter and Finite Sample Behavior,"['Jieun Lee', 'Anil K. Bera']",econ.EM,econ,11
+"Animal Welfare and Policy Risk Index (AWPRI): Constructing and Validating a Cross-National Governance Risk Measure, 25 Countries, 2004-2022",['Jason Hung'],econ.EM,econ,12
+Nonparametric regression with dependent censoring or competing risks,"['Jia-Han Shih', 'Simon M.S. Lo', 'Ralf A. Wilke']",econ.EM,econ,13
+A Job I Like or a Job I Can Get: Designing Job Recommender Systems Using Field Experiments,"['Guillaume Bied', 'Philippe Caillou', 'Bruno Crépon', 'Christophe Gaillac', 'Elia Pérennes', 'Michèle Sebag']",econ.EM,econ,14
+Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression,"['Marcelo J. Moreira', 'Geert Ridder', 'Mahrad Sharifvaghefi']",econ.EM,econ,15
+Two Approaches to Direct Estimation of Riesz Representers,['David Bruns-Smith'],econ.EM,econ,16
+The Structural Bite: A Methodological Framework for Minimum Wage Studies using Spanish Administrative Data,['Marcos Lacasa-Cazcarra'],econ.EM,econ,17
+Double Machine Learning for Static Panel Data with Instrumental Variables: New Method and Applications,"['Anna Baiardi', 'Paul S. Clarke', 'Andrea A. Naghi', 'Annalivia Polselli']",econ.EM,econ,18
+When are time series predictions causal? The potential system and dynamic causal effects,"['Jacob Carlson', 'Neil Shephard']",econ.EM,econ,19
+The Cascade Identity: 2SLS as a Policy Parameter in Capacity-Constrained Settings,"['Niklas Bengtsson', 'Per Engström']",econ.EM,econ,20
+From Cross-Validation to SURE: Asymptotic Risk of Tuned Regularized Estimators,"['Karun Adusumilli', 'Maximilian Kasy', 'Ashia Wilson']",econ.EM,econ,21
+Triple/Double-Debiased Lasso,"['Denis Chetverikov', 'Jesper R.-V. Sørensen', 'Aleh Tsyvinski']",econ.EM,econ,22
+Input-Output Price Parity and Farm Profitability: A Strategic Perspective for Karnataka,"['Vaishnavi', 'Lokesha', 'Vedamurthy', 'K.B.', 'Manojkumar Patil']",econ.GN,econ,23
+Marital Sorting on Pre-Marital Preferences for Household Behavior,"['Chihiro Inoue', 'Yusuke Ishihata', 'Suguru Otani']",econ.GN,econ,24
+GENIUS Effects on the Stablecoin Economy,['Shrey Lingampalli'],econ.GN,econ,25
+Experimental School Choice with Parents,"['Mikhail Freer', 'Thilo Klein', 'Josué Ortega']",econ.GN,econ,26
+Concentration And Distribution of Container Flows In Mauritania's Maritime System (2019-2022),"['Mohamed Bouka', 'Moulaye Abdel Kader Ould Moulaye Ismail']",econ.GN,econ,27
+Uncovering Functional Blocks in Interregional Production Networks: Evidence from Input-Output Linkages in Japan,['Shota Fujishima'],econ.GN,econ,28
+"Shopping with a Platform AI Assistant: Who Adopts, When in the Journey, and What For","['Se Yan', 'Han Zhong', 'Zemin', 'Zhong', 'Wenyu Zhou']",econ.GN,econ,29
+"Trade Liberalization, Export and Product Innovation",['Sizhong Sun'],econ.GN,econ,30
+The Effect of Age at Arrival on the Alignment Between Immigrant and Native-Born Gender Norms: A Distributional Approach,['Nadav Kunievsky'],econ.GN,econ,31
+Dynamical thermalization and turbulence in social stratification models,"['Klaus M. Frahm', 'Dima L. Shepelyansky']",econ.GN,econ,32
+The Economics of Builder Saturation in Digital Markets,['Armin Catovic'],econ.GN,econ,33
+Unlocking AI's Potential in Agriculture: The Critical Role of Data,"['K. B. Vedamurthy', 'Manojkumar Patil', 'Vaishnavi', 'Priyanka V', 'Suman L', 'Ajayakumar', 'Sagar']",econ.GN,econ,34
+Heart Failure's First Shock and Nurse-Led Chronic Care,"['Moslem Rashidi', 'Luke B. Connelly', 'Gianluca Fiorentini']",econ.GN,econ,35
+Sovereign risk mitigation mechanism in emerging markets,"['Ekaterina Bakhmeteva', 'Alexey Ponomarenko']",econ.GN,econ,36
+The Costs of Early-career Disciplinary Pivots: Evidence from Ph.D. Admissions,"['Sidney Xiang', 'Nicholas David', 'Dallas Card', 'Wenhao Sun', 'Daniel M Romero', 'Misha Teplitskiy']",econ.GN,econ,37
+ParlayMarket: Automated Market Making for Parlay-style Joint Contracts,"['Ranvir Rana', 'Viraj Nadkarni', 'Niusha Moshrefi', 'Pramod Viswanath']",econ.GN,econ,38
+Does Anxiety Improve Economic Decision-Making?,"['Ian Crawford', 'Carl-Emil Pless']",econ.GN,econ,39
+Can Renewable Energy Mitigate Inflationary Pressures from Energy Imports? Evidence from Türkiye,['Emre Akusta'],econ.GN,econ,40
+Barriers to Gender Convergence: The Interactive Effects of Job Inflexibility and Social Norms,['Kazuharu Yanagimoto'],econ.GN,econ,41
+"The Process and Dynamics of the Nobel Memorial Prize in Economics, 1969-2025","['Peter J. Dolton', 'Richard S.J. Tol']",econ.GN,econ,42
+"Carbon Farming: An Expository, Inter-Disciplinary Survey","['Priyanka V', 'Geetha Charan', 'Rohit P Suresh', 'Thandava Sunkara', 'Manojkumar Patil', 'Kartik Sagar', 'Aashman Trivedi', 'Soumya K', 'Subir Paul', 'Parashuram Hadimani', 'Ganesh Babu', 'Ravi Trivedi', 'Y. Narahari']",econ.GN,econ,43
+Industry Aware Firm Level Network Reconstruction,"['Mitja Devetak', 'Antoine Mandel']",econ.GN,econ,44
+AI Token Futures Market: Commoditization of Compute and Derivatives Contract Design,['Yicai Xing'],econ.GN,econ,45
+Behavioural feasible set: Value alignment constraints on AI decision support,['Taejin Park'],econ.GN,econ,46
+AI-Driven Multi-Agent Simulation of Stratified Polyamory Systems: A Computational Framework for Optimizing Social Reproductive Efficiency,['Yicai Xing'],econ.GN,econ,47
+Market Power and Platform Design in Decentralized Electricity Trading,"['Nicolas Eschenbaum', 'Nicolas Greber']",econ.GN,econ,48
+A Discovery Plan for Pharmacy Benefit Managers Collusion,['Lawrence W. Abrams'],econ.GN,econ,49
+Did you know that Economics is not only about money? The effect of popularisation talks on high school students' interest in the discipline,"['Laura Padilla-Angulo', 'Diego Jorrat', 'José-Ignacio Antón', 'Javier Sierra']",econ.GN,econ,50
+The Quantum Structure of Markets: Linking Hamiltonian-Jacobi-Bellman Dynamics to Schrodinger Equation through Feynman Action,['Paramahansa Pramanik'],econ.TH,econ,51
+Adversarial Selection,"['Alma Cohen', 'Alon Klement', 'Zvika Neeman', 'Eilon Solan']",econ.TH,econ,52
+Experimental School Choice with Parents,"['Mikhail Freer', 'Thilo Klein', 'Josué Ortega']",econ.TH,econ,53
+Random Matching Markets with Correlated Preferences,['Bill Wang'],econ.TH,econ,54
+The Economics of War: Militarization and Growth in an AK Economy,['Arpan Chakraborty'],econ.TH,econ,55
+The Economics of Builder Saturation in Digital Markets,['Armin Catovic'],econ.TH,econ,56
+The Distribution of Envy in Matching Markets,"['Josué Ortega', 'Gabriel Ziegler', 'R. Pablo Arribillaga', 'Geng Zhao']",econ.TH,econ,57
+Stable Matchings with Choice Correspondences Under Acyclicity,"['Varun Bansal', 'Mihir Bhattacharya', 'Ojasvi Khare']",econ.TH,econ,58
+Multilateral Market Power in Input-Output Networks,['Matteo Bizzarri'],econ.TH,econ,59
+Flexible Information Acquisition in the Kyle Model,"['S. Viswanathan', 'Hao Xing']",econ.TH,econ,60
+The Geometry of Heterogeneous Extremes: Optimal Transport and Entropic Design,['I. Sebastian Buhai'],econ.TH,econ,61
+Risk Capacity and Optimal Monetary Policy,['Rui Sun'],econ.TH,econ,62
+Distribution-Free Equilibrium in Search Contests,"['Murat Erkurt', 'Emre Ozdenoren']",econ.TH,econ,63
+The AI Layoff Trap,"['Brett Hemenway Falk', 'Gerry Tsoukalas']",econ.TH,econ,64
+Strategy-proof Market Segmentation against Price Discrimination,"['Zhonghong Kuang', 'Sanxi Li', 'Yi Liu', 'Yang Yu']",econ.TH,econ,65
+Calibeating Made Simple,"['Yurong Chen', 'Zhiyi Huang', 'Michael I. Jordan', 'Haipeng Luo']",econ.TH,econ,66
+"Here, there and everywhere: state-dependent time-inconsistent stochastic control","['Dylan Possamaï', 'Mateo Rodriguez Polo']",econ.TH,econ,67
+A Solicit-Then-Suggest Model of Agentic Purchasing,"['Shengyu Cao', 'Ming Hu']",econ.TH,econ,68
+A Mathematical Theory of Understanding,['Bahar Taşkesen'],econ.TH,econ,69

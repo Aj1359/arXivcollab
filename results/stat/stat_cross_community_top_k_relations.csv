@@ -1,0 +1,4 @@
+community_A,community_B,top_k_size,direct_edges,avg_hops,reachable_fraction
+218,19,5,0,inf,0.0
+218,23,5,0,inf,0.0
+19,23,5,0,inf,0.0

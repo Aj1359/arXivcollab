@@ -1,0 +1,372 @@
+paper_title,authors,category,subject,paper_id
+AdaLTM: Adaptive Layer-wise Task Vector Merging for Categorical Speech Emotion Recognition with ASR Knowledge Integration,"['Chia-Yu Lee', 'Huang-Cheng Chou', 'Tzu-Quan Lin', 'Yuanchao Li', 'Ya-Tse Wu', 'Shrikanth Narayanan', 'Chi-Chun Lee']",eess.AS,eess,0
+Unified Diffusion Refinement for Multi-Channel Speech Enhancement and Separation,"['Zhongweiyang Xu', 'Ashutosh Pandey', 'Juan Azcarreta', 'Zhaoheng Ni', 'Sanjeel Parekh', 'Buye Xu', 'Romit Roy Choudhury']",eess.AS,eess,1
+X-OPD: Cross-Modal On-Policy Distillation for Capability Alignment in Speech LLMs,"['Di Cao', 'Dongjie Fu', 'Hai Yu', 'Siqi Zheng', 'Xu Tan', 'Tao Jin']",eess.AS,eess,2
+When Consistency Becomes Bias: Interviewer Effects in Semi-Structured Clinical Interviews,"['Hasindri Watawana', 'Sergio Burdisso', 'Diego A. Moreno-Galván', 'Fernando Sánchez-Vega', 'A. Pastor López-Monroy', 'Petr Motlicek', 'Esaú Villatoro-Tello']",eess.AS,eess,3
+Adapting Self-Supervised Speech Representations for Cross-lingual Dysarthria Detection in Parkinson's Disease,"['Abner Hernandez', 'Eunjung Yeo', 'Kwanghee Choi', 'Chin-Jou Li', 'Zhengjun Yue', 'Rohan Kumar Das', 'Jan Rusz', 'Mathew Magimai Doss', 'Juan Rafael Orozco-Arroyave', 'Tomás Arias-Vergara', 'Andreas Maier', 'Elmar Nöth', 'David R. Mortensen', 'David Harwath', 'Paula Andrea Perez-Toro']",eess.AS,eess,4
+YingMusic-Singer: Controllable Singing Voice Synthesis with Flexible Lyric Manipulation and Annotation-free Melody Guidance,"['Chunbo Hao', 'Junjie Zheng', 'Guobin Ma', 'Yuepeng Jiang', 'Huakang Chen', 'Wenjie Tian', 'Gongyu Chen', 'Zihao Chen', 'Lei Xie']",eess.AS,eess,5
+ArrayDPS-Refine: Generative Refinement of Discriminative Multi-Channel Speech Enhancement,"['Zhongweiyang Xu', 'Ashutosh Pandey', 'Juan Azcarreta', 'Zhaoheng Ni', 'Sanjeel Parekh', 'Buye Xu']",eess.AS,eess,6
+How Open is Open TTS? A Practical Evaluation of Open Source TTS Tools for Romanian,"['Teodora Răgman', 'Adrian Bogdan Stânea', 'Horia Cucu', 'Adriana Stan']",eess.AS,eess,7
+Photogrammetry-Reconstructed 3D Head Meshes for Accessible Individual Head-Related Transfer Functions,"['Ludovic Pirard', 'Lorenzo Picinali', 'Katarina C. Poole']",eess.AS,eess,8
+ACAVCaps: Enabling large-scale training for fine-grained and diverse audio understanding,"['Yadong Niu', 'Tianzi Wang', 'Heinrich Dinkel', 'Xingwei Sun', 'Jiahao Zhou', 'Gang Li', 'Jizhong Liu', 'Junbo Zhang', 'Jian Luan']",eess.AS,eess,9
+Rethinking Masking Strategies for Masked Prediction-based Audio Self-supervised Learning,"['Daisuke Niizumi', 'Daiki Takeuchi', 'Masahiro Yasuda', 'Binh Thien Nguyen', 'Noboru Harada', 'Nobutaka Ono']",eess.AS,eess,10
+Autoregressive Guidance of Deep Spatially Selective Filters using Bayesian Tracking for Efficient Extraction of Moving Speakers,"['Jakob Kienegger', 'Timo Gerkmann']",eess.AS,eess,11
+Crab: Multi Layer Contrastive Supervision to Improve Speech Emotion Recognition Under Both Acted and Natural Speech Condition,"['Lucas H. Ueda', 'João G. T. Lima', 'Paula D. P. Costa']",eess.AS,eess,12
+"Semantic-Aware Interruption Detection in Spoken Dialogue Systems: Benchmark, Metric, and Model","['Kangxiang Xia', 'Bingshen Mu', 'Xian Shi', 'Jin Xu', 'Lei Xie']",eess.AS,eess,13
+Echoes: A semantically-aligned music deepfake detection dataset,"['Octavian Pascu', 'Dan Oneata', 'Horia Cucu', 'Nicolas M. Muller']",eess.AS,eess,14
+Prompt Amplification and Zero-Shot Late Fusion in Audio-Language Models for Speech Emotion Recognition,"['Saurabh Kataria', 'Xiao Hu']",eess.AS,eess,15
+Modelling Emotions is an Elusive Pursuit in Affective Computing,"['Anders Rolighed Larsen', 'Sneha Das', 'Line Clemmensen']",eess.AS,eess,16
+"MSP-Conversation: A Corpus for Naturalistic, Time-Continuous Emotion Recognition","['Luz Martinez-Lucas', 'Pravin Mote', 'Abinay Reddy Naini', 'Mohammed Abdelwahab', 'Carlos Busso']",eess.AS,eess,17
+The Interspeech 2026 Audio Encoder Capability Challenge for Large Audio Language Models,"['Heinrich Dinkel', 'Jiahao Zhou', 'Guanbo Wang', 'Yadong Niu', 'Junbo Zhang', 'Yufeng Hao', 'Ying Liu', 'Ke Li', 'Wenwu Wang', 'Zhiyong Wu', 'Jian Luan']",eess.AS,eess,18
+Who Spoke What When? Evaluating Spoken Language Models for Conversational ASR with Semantic and Overlap-Aware Metrics,"['Naohiro Tawara', 'Samuele Cornell', 'Alexander Polok', 'Marc Delcroix', 'Lukáš Burget', 'Shinji Watanabe']",eess.AS,eess,19
+Precision-Varying Prediction (PVP): Robustifying ASR systems against adversarial attacks,"['Matías Pizarro', 'Raghavan Narasimhan', 'Asja Fischer']",eess.AS,eess,20
+Velocity Potential Neural Field for Efficient Ambisonics Impulse Response Modeling,"['Yoshiki Masuyama', 'Francois G. Germain', 'Gordon Wichern', 'Chiori Hori', 'Jonathan Le Roux']",eess.AS,eess,21
+SelfTTS: cross-speaker style transfer through explicit embedding disentanglement and self-refinement using self-augmentation,"['Lucas H. Ueda', 'João G. T. Lima', 'Pedro R. Corrêa', 'Flávio O. Simões', 'Mário U. Neto', 'Paula D. P. Costa']",eess.AS,eess,22
+WiRD-Gest: Gesture Recognition In The Real World Using Range-Doppler Wi-Fi Sensing on COTS Hardware,"['Jessica Sanson', 'Rahul C. Shah', 'Yazhou Zhu', 'Rafael Rosales', 'Valerio Frascolla']",eess.AS,eess,23
+Adaptive Federated Fine-Tuning of Self-Supervised Speech Representations,"['Xin Guo', 'Chunrui Zhao', 'Hong Jia', 'Ting Dang', 'Gongping Huang', 'Xianrui Zheng', 'Yan Gao']",eess.AS,eess,24
+Disentangling Speaker Traits for Deepfake Source Verification via Chebyshev Polynomial and Riemannian Metric Learning,"['Xi Xuan', 'Wenxin Zhang', 'Zhiyu Li', 'Jennifer Williams', 'Ville Hautamäki', 'Tomi H. Kinnunen']",eess.AS,eess,25
+DiT-Flow: Speech Enhancement Robust to Multiple Distortions based on Flow Matching in Latent Space and Diffusion Transformers,"['Tianyu Cao', 'Helin Wang', 'Ari Frummer', 'Yuval Sieradzki', 'Adi Arbel', 'Laureano Moro Velazquez', 'Jesus Villalba', 'Oren Gal', 'Thomas Thebaud', 'Najim Dehak']",eess.AS,eess,26
+SqueezeComposer: Temporal Speed-up is A Simple Trick for Long-form Music Composing,"['Jianyi Chen', 'Rongxiu Zhong', 'Shilei Zhang', 'Kun Qian', 'Jinglei Liu', 'Yike Guo', 'Wei Xue']",eess.AS,eess,27
+OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement,"['Jingbin Hu', 'Haoyu Zhang', 'Dake Guo', 'Qirui Zhan', 'Wenhao Li', 'Huakang Chen', 'Guobin Ma', 'Hanke Xie', 'Chengyou Wang', 'Pengyuan Xie', 'Chuan Xie', 'Qiang Zhang', 'Lei Xie']",eess.AS,eess,28
+End-to-End Multi-Task Learning for Adjustable Joint Noise Reduction and Hearing Loss Compensation,"['Philippe Gonzalez', 'Vera Margrethe Frederiksen', 'Torsten Dau', 'Tobias May']",eess.AS,eess,29
+TiCo: Time-Controllable Training for Spoken Dialogue Models,"['Kai-Wei Chang', 'Wei-Chih Chen', 'En-Pei Hu', 'Hung-yi Lee', 'James Glass']",eess.AS,eess,30
+Semi-Blind Channel Estimation and Hybrid Receiver Beamforming in the Tera-Hertz Multi-User Massive MIMO Uplink,"['Abhisha Garg', 'Suraj Srivastava', 'Varsha Dubey', 'Aditya Jagannatham', 'Lajos Hanzo']",eess.AS,eess,31
+TaigiSpeech: A Low-Resource Real-World Speech Intent Dataset and Preliminary Results with Scalable Data Mining In-the-Wild,"['Kai-Wei Chang', 'Yi-Cheng Lin', 'Huang-Cheng Chou', 'Wenze Ren', 'Yu-Han Huang', 'Yun-Shao Tsai', 'Chien-Cheng Chen', 'Yu Tsao', 'Yuan-Fu Liao', 'Shrikanth Narayanan', 'James Glass', 'Hung-yi Lee']",eess.AS,eess,32
+HELIX: Scaling Raw Audio Understanding with Hybrid Mamba-Attention Beyond the Quadratic Limit,"['Khushiyant', 'Param Thakkar']",eess.AS,eess,33
+ALICE: A Multifaceted Evaluation Framework of Large Audio-Language Models' In-Context Learning Ability,"['Yen-Ting Piao', 'Jay Chiehen Liao', 'Wei-Tang Chien', 'Toshiki Ogimoto', 'Shang-Tse Chen', 'Yun-Nung Chen', 'Chun-Yi Lee', 'Shao-Yuan Lo']",eess.AS,eess,34
+Abjad-Kids: An Arabic Speech Classification Dataset for Primary Education,"['Abdul Aziz Snoubara', 'Baraa Al_Maradni', 'Haya Al_Naal', 'Malek Al_Madrmani', 'Roaa Jdini', 'Seedra Zarzour', 'Khloud Al Jallad']",eess.AS,eess,35
+LL-SDR: Low-Latency Speech enhancement through Discrete Representations,"['Jingyi Li', 'Luca Della Libera', 'Mirco Ravanelli', 'Cem Subakan']",eess.AS,eess,36
+BioDCASE 2026 Challenge Baseline for Cross-Domain Mosquito Species Classification,"['Yuanbo Hou', 'Vanja Zdravkovic', 'Marianne Sinka', 'Yunpeng Li', 'Wenwu Wang', 'Mark D. Plumbley', 'Kathy Willis', 'Stephen Roberts']",eess.AS,eess,37
+Gesture2Speech: How Far Can Hand Movements Shape Expressive Speech?,"['Lokesh Kumar', 'Nirmesh Shah', 'Ashishkumar P. Gudmalwar', 'Pankaj Wasnik']",eess.AS,eess,38
+Plug-and-Steer: Decoupling Separation and Selection in Audio-Visual Target Speaker Extraction,"['Doyeop Kwak', 'Suyeon Lee', 'Joon Son Chung']",eess.AS,eess,39
+Audio Avatar Fingerprinting: An Approach for Authorized Use of Voice Cloning in the Era of Synthetic Audio,['Candice R. Gerstner'],eess.AS,eess,40
+Borderless Long Speech Synthesis,"['Xingchen Song', 'Di Wu', 'Dinghao Zhou', 'Pengyu Cheng', 'Hongwu Ding', 'Yunchao He', 'Jie Wang', 'Shengfan Shen', 'Sixiang Lv', 'Lichun Fan', 'Hang Su', 'Yifeng Wang', 'Shuai Wang', 'Meng Meng', 'Jian Luan']",eess.AS,eess,41
+"Listen First, Then Answer: Timestamp-Grounded Speech Reasoning","['Jihoon Jeong', 'Pooneh Mousavi', 'Mirco Ravanelli', 'Cem Subakan']",eess.AS,eess,42
+Colon-Bench: An Agentic Workflow for Scalable Dense Lesion Annotation in Full-Procedure Colonoscopy Videos,"['Abdullah Hamdi', 'Changchun Yang', 'Xin Gao']",eess.IV,eess,43
+A Mamba-based Perceptual Loss Function for Learning-based UGC Transcoding,"['Zihao Qi', 'Chen Feng', 'Fan Zhang', 'Xiaozhong Xu', 'Shan Liu', 'David Bull']",eess.IV,eess,44
+Language-Free Generative Editing from One Visual Example,"['Omar Elezabi', 'Eduard Zamfir', 'Zongwei Wu', 'Radu Timofte']",eess.IV,eess,45
+Underdetermined Blind Source Separation via Weighted Simplex Shrinkage Regularization and Quantum Deep Image Prior,"['Chia-Hsiang Lin', 'Si-Sheng Young']",eess.IV,eess,46
+Subject-Specific Low-Field MRI Synthesis via a Neural Operator,"['Ziqi Gao', 'Nicha Dvornek', 'Xiaoran Zhang', 'Gigi Galiana', 'Hemant Tagare', 'Todd Constable']",eess.IV,eess,47
+Coronary artery calcification assessment in National Lung Screening Trial CT images (DeepCAC2),"['Leonard Nürnberg', 'Simon Bernatz', 'Borek Foldyna', 'Michael T. Lu', 'Andrey Fedorov', 'Hugo JWL Aerts']",eess.IV,eess,48
+Challenges in Hyperspectral Imaging for Autonomous Driving: The HSI-Drive Case,"['Koldo Basterretxea', 'Jon Gutiérrez-Zaballa', 'Javier Echanobe']",eess.IV,eess,49
+Image Rotation Angle Estimation: Comparing Circular-Aware Methods,['Maximilian Woehrer'],eess.IV,eess,50
+OpenCap Monocular: 3D Human Kinematics and Musculoskeletal Dynamics from a Single Smartphone Video,"['Selim Gilon', 'Emily Y. Miller', 'Scott D. Uhlrich']",eess.IV,eess,51
+Modeling Spatiotemporal Neural Frames for High Resolution Brain Dynamic,"['Wanying Qu', 'Jianxiong Gao', 'Wei Wang', 'Yanwei Fu']",eess.IV,eess,52
+Comparative analysis of dual-form networks for live land monitoring using multi-modal satellite image time series,"['Iris Dumeur', 'Jérémy Anger', 'Gabriele Facciolo']",eess.IV,eess,53
+Blind Quality Enhancement for G-PCC Compressed Dynamic Point Clouds,"['Tian Guo', 'Hui Yuan', 'Chang Sun', 'Wei Zhang', 'Raouf Hamzaoui', 'Sam Kwong']",eess.IV,eess,54
+Joint Source-Channel-Check Coding with HARQ for Reliable Semantic Communications,"['Boyuan Li', 'Shuoyao Wang', 'Suzhi Bi', 'Liping Qian', 'Yunlong Cai']",eess.IV,eess,55
+Sentinel-2 for Crop Yield Estimation: A Systematic Review,"['Mohammadreza Narimani', 'Alireza Pourreza', 'Ali Moghimi', 'Parastoo Farajpoor']",eess.IV,eess,56
+Vision-Language Models vs Human: Perceptual Image Quality Assessment,"['Imran Mehmood', 'Imad Ali Shah', 'Ming Ronnier Luo', 'Brian Deegan']",eess.IV,eess,57
+MonoSIM: An open source SIL framework for Ackermann Vehicular Systems with Monocular Vision,"['Shantanu Rahman', 'Nayeb Hasin', 'Mainul Islam', 'Md. Zubair Alom Rony', 'Golam Sarowar']",eess.IV,eess,58
+Rigid Motion Estimation using Accelerated Iterative Coordinate Descent (REACT) for MR Imaging,"['Kwang Eun Jang', 'Dwight G. Nishimura']",eess.IV,eess,59
+Retrieval-Guided Photovoltaic Inventory Estimation from Satellite Imagery for Distribution Grid Planning,"['Muhao Guo', 'Lihao Mai', 'Erik Blasch', 'Jafarali Parol', 'Turki Rakan', 'Yang Weng']",eess.IV,eess,60
+L-UNet: An LSTM Network for Remote Sensing Image Change Detection,"['Shuting Sun', 'Lin Mu', 'Lizhe Wang', 'Peng Liu']",eess.IV,eess,61
+Viewport-based Neural 360° Image Compression,"['Jingwei Liao', 'Bo Chen', 'Klara Nahrstedt', 'Zhisheng Yan']",eess.IV,eess,62
+Single-Subject Multi-View MRI Super-Resolution via Implicit Neural Representations,"['Heejong Kim', 'Abhishek Thanki', 'Roel van Herten', 'Daniel Margolis', 'Mert R Sabuncu']",eess.IV,eess,63
+Abnormalities and Disease Detection in Gastro-Intestinal Tract Images,"['Zeshan Khan', 'Muhammad Atif Tahir']",eess.IV,eess,64
+Multimodal Fusion of Skeleton Dynamics and Clinical Gait Features for Video-Based Cerebral Palsy Severity Assessment,"['Kaiyuan Yang', 'Xupeng Chen', 'Jiangpeng He']",eess.IV,eess,65
+Harnessing Lightweight Transformer with Contextual Synergic Enhancement for Efficient 3D Medical Image Segmentation,"['Xinyu Liu', 'Zhen Chen', 'Wuyang Li', 'Chenxin Li', 'Yixuan Yuan']",eess.IV,eess,66
+Drop-In Perceptual Optimization for 3D Gaussian Splatting,"['Ezgi Ozyilkan', 'Zhiqi Chen', 'Oren Rippel', 'Jona Ballé', 'Kedar Tatwawadi']",eess.IV,eess,67
+Far-field compressive ultrasound beamforming,"['Nikunj Khetan', 'Jerome Mertz']",eess.IV,eess,68
+HMS-VesselNet: Hierarchical Multi-Scale Attention Network with Topology-Preserving Loss for Retinal Vessel Segmentation,['Amarnath R'],eess.IV,eess,69
+Cycle Inverse-Consistent TransMorph: A Balanced Deep Learning Framework for Brain MRI Registration,"['Jiaqi Shang', 'Haojin Wu', 'Yinyi Lai', 'Zongyu Li', 'Chenghao Zhang', 'Jia Guo']",eess.IV,eess,70
+"Unregistered Spectral Image Fusion: Unmixing, Adversarial Learning, and Recoverability","['Jiahui Song', 'Sagar Shrestha', 'Xiao Fu']",eess.IV,eess,71
+Underwater imaging without color distortions requires RAW capture,"['Derya Akkaynak', 'Michael S. Brown']",eess.IV,eess,72
+mmWave-Diffusion:A Novel Framework for Respiration Sensing Using Observation-Anchored Conditional Diffusion Model,"['Yong Wang', 'Qifan Shen', 'Bao Zhang', 'Zijun Huang', 'Chengbo Zhu', 'Shuai Yao', 'Qisong Wu']",eess.IV,eess,73
+CaroTo: A Tool for Fast Comprehensive Analysis of Carotid Artery Stenosis in 4D PC- and 3D BB-MRI Data,"['Hinrich Rahlfs', 'Markus Hüllebrand', 'Sebastian Schmitter', 'Jonathan Andrae', 'Christoph Strecker', 'Andreas Harloff', 'Anja Hennemuth']",eess.IV,eess,74
+MiSiSUn: Minimum Simplex Semisupervised Unmixing,"['Behnood Rasti', 'Bikram Koirala', 'Paul Scheunders']",eess.IV,eess,75
+A Latent Representation Learning Framework for Hyperspectral Image Emulation in Remote Sensing,"['Chedly Ben Azizi', 'Claire Guilloteau', 'Gilles Roussel', 'Matthieu Puigt']",eess.IV,eess,76
+The Universal Normal Embedding,"['Chen Tasker', 'Roy Betser', 'Eyal Gofer', 'Meir Yossef Levi', 'Guy Gilboa']",eess.IV,eess,77
+OrbitStream: Training-Free Adaptive 360-degree Video Streaming via Semantic Potential Fields,"['Aizierjiang Aiersilan', 'Zhangfei Yang']",eess.IV,eess,78
+Thermal is Always Wild: Characterizing and Addressing Challenges in Thermal-Only Novel View Synthesis,"['M. Kerem Aydin', 'Vishwanath Saragadam', 'Emma Alexander']",eess.IV,eess,79
+Scene Representation using 360° Saliency Graph and its Application in Vision-based Indoor Navigation,"['Preeti Meena', 'Himanshu Kumar', 'Sandeep Yadav']",eess.IV,eess,80
+Transparent Fragments Contour Estimation via Visual-Tactile Fusion for Autonomous Reassembly,"['Qihao Lin', 'Borui Chen', 'Yuping Zhou', 'Jianing Wu', 'Yulan Guo', 'Weishi Zheng', 'Chongkun Xia']",eess.IV,eess,81
+STAC: Plug-and-Play Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction,"['Runze Wang', 'Yuxuan Song', 'Youcheng Cai', 'Ligang Liu']",eess.IV,eess,82
+Investigating a Policy-Based Formulation for Endoscopic Camera Pose Recovery,"['Jan Emily Mangulabnan', 'Akshat Chauhan', 'Laura Fleig', 'Lalithkumar Seenivasan', 'Roger D. Soberanis-Mukul', 'S. Swaroop Vedula', 'Russell H. Taylor', 'Masaru Ishii', 'Gregory D. Hager', 'Mathias Unberath']",eess.IV,eess,83
+Goal-Oriented Framework for Optical Flow-based Multi-User Multi-Task Video Transmission,"['Yujie Xu', 'Shutong Chen', 'Nan Li', 'Yansha Deng', 'Jinhong Yuan', 'Robert Schober']",eess.IV,eess,84
+ReconMIL: Synergizing Latent Space Reconstruction with Bi-Stream Mamba for Whole Slide Image Analysis,"['Lubin Gan', 'Jing Zhang', 'Heng Zhang', 'Xin Di', 'Zhifeng Wang', 'Wenke Huang', 'Xiaoyan Sun']",eess.IV,eess,85
+"Offshore oil and gas platform dynamics in the North Sea, Gulf of Mexico, and Persian Gulf: Exploiting the Sentinel-1 archive","['Robin Spanier', 'Thorsten Hoeser', 'John Truckenbrodt', 'Felix Bachofer', 'Claudia Kuenzer']",eess.IV,eess,86
+TuLaBM: Tumor-Biased Latent Bridge Matching for Contrast-Enhanced MRI Synthesis,"['Atharva Rege', 'Adinath Madhavrao Dukre', 'Numan Balci', 'Dwarikanath Mahapatra', 'Imran Razzak']",eess.IV,eess,87
+"A Unified Platform and Quality Assurance Framework for 3D Ultrasound Reconstruction with Robotic, Optical, and Electromagnetic Tracking","['Lewis Howell', 'Manisha Waterston', 'Tze Min Wah', 'James H. Chandler', 'James R. McLaughlan']",eess.IV,eess,88
+Evaluating Test-Time Adaptation For Facial Expression Recognition Under Natural Cross-Dataset Distribution Shifts,"['John Turnbull', 'Shivam Grover', 'Amin Jalali', 'Ali Etemad']",eess.IV,eess,89
+A Ray-Based Characterization of Satellite-to-Urban Propagation,"['Nicolò Cenni', 'Marina Barbiroli', 'Vittorio Degli-Esposti', 'Enrico M. Vitucci', 'Carla Amatetti', 'Franco Fuschini']",eess.SP,eess,90
+"Intelligent Reflection as a Service (IRaaS): System Architecture, Enabling Technologies, and Deployment Strategy","['Wei Wang', 'Yutian Shen']",eess.SP,eess,91
+Challenge-Response Authentication for LEO Satellite Channels: Exploiting Orbit-Specific Uniqueness,"['Jinyoung Lee', 'Stefano Tomasin', 'Dong-Hyun Jung']",eess.SP,eess,92
+Multi-User Covert Communication in Spatially Heterogeneous Wireless Networks,"['Jinyoung Lee', 'Hyeonsik Yeom']",eess.SP,eess,93
+Joint Training Scattering Matrix Learning and Channel Estimation for Beyond-Diagonal Reconfigurable Intelligent Surfaces,"['Yiyang Peng', 'Binggui Zhou', 'Yutong Zheng', 'Danilo Mandic', 'Bruno Clerckx']",eess.SP,eess,94
+Rate-Splitting Multiple Access with a SIC-Free Receiver: An Experimental Study,"['Guoqian Sun', 'Xinze Lyu', 'Bruno Clerk']",eess.SP,eess,95
+Efficient compressive sensing for machinery vibration signals,"['Imen Tounsi', 'Fadi Karkafi', 'Mohammed El Badaoui', 'François Guillet']",eess.SP,eess,96
+Near-field Beam Training under Multi-path Channels: A Hybrid Learning-and-Optimization Approach,"['Jiapeng Li', 'Changsheng You', 'Guoliang Cheng', 'Haobin Sun', 'Chao Zhou', 'Linglong Dai']",eess.SP,eess,97
+On Performance of Fluid Antenna Relay (FAR)-Assisted AAV-NOMA Wireless Network,"['Ruopeng Xu', 'Songling Zhang', 'Zhaohui Yang', 'Yixuan Chen', 'Mingzhe Chen', 'Zhaoyang Zhang', 'Kai-Kit Wong']",eess.SP,eess,98
+Analog Computing with Hybrid Couplers and Phase Shifters,"['Matteo Nerini', 'Xuekang Liu', 'Bruno Clerckx']",eess.SP,eess,99
+MuViS: Multimodal Virtual Sensing Benchmark,"['Jens U. Brandt', 'Noah C. Puetz', 'Jobel Jose George', 'Niharika Vinay Kumar', 'Elena Raponi', 'Marc Hilbert', 'Thomas Bäck', 'Thomas Bartz-Beielstein']",eess.SP,eess,100
+FED-HARGPT: A Hybrid Centralized-Federated Approach of a Transformer-based Architecture for Human Context Recognition,"['Wandemberg Gibaut', 'Alexandre Osorio', 'Amparo Munoz', 'Sildolfo F. G. Neto', 'Fabio Grassiotto']",eess.SP,eess,101
+"A Learnable SIM Paradigm: Fundamentals, Training Techniques, and Applications","['Hetong Wang', 'Yashuai Cao', 'Tiejun Lv']",eess.SP,eess,102
+Rotatable Antenna-Empowered Wireless Networks: A Tutorial,"['Beixiong Zheng', 'Qingjie Wu', 'Xue Xiong', 'Yanhua Tan', 'Weihua Zhu', 'Tiantian Ma', 'Changsheng You', 'Xiaodan Shao', 'Lipeng Zhu', 'Jie Tang', 'Robert Schober', 'Kai-Kit Wong', 'Rui Zhang']",eess.SP,eess,103
+CSI-tuples-based 3D Channel Fingerprints Construction Assisted by MultiModal Learning,"['Chenjie Xie', 'Li You', 'Ruirong Chen', 'Gaoning He', 'Xiqi Gao']",eess.SP,eess,104
+A Wireless World Model for AI-Native 6G Networks,"['Ziqi Chen', 'Yi Ren', 'Yixuan Huang', 'Qi Sun', 'Nan Li', 'Yuhong Huang', 'Chih-Lin I', 'Yifan Li', 'Liang Xia']",eess.SP,eess,105
+Scalable Air-to-Ground Wireless Channel Modeling Using Environmental Context and Generative Diffusion,"['Jingyi Tian', 'Lin Cai']",eess.SP,eess,106
+JSSAnet: Theory-Guided Subchannel Partitioning and Joint Spatial Attention for Near-Field Channel Estimation,"['Zhiming Zhu', 'Shu Xu', 'Chunguo Li', 'Yongming Huang', 'Luxi Yang']",eess.SP,eess,107
+Spectral Impact of Mismatches in Interleaved ADCs,"['Jérémy Guichemerre', 'Robert Reutemann', 'Thomas Burger', 'Christoph Studer']",eess.SP,eess,108
+"Towards Semantic-based Agent Communication Networks: Vision, Technologies, and Challenges","['Ping Zhang', 'Rui Meng', 'Xiaodong Xu', 'Yaheng Wang', 'Zixuan Huang', 'Yiming Liu', 'Ruichen Zhang', 'Yinqiu Liu', 'Haonan Tong', 'Huishi Song', 'Gang Wu', 'Zhaoming Lu', 'Jiawen Kang', 'Geng Sun', 'Qinghe Du', 'Zhaohui Yang', 'Jingxuan Zhang', 'Han Meng', 'Lexi Xu', 'Haitao Zhao', 'Zesong Fei', 'Yiqing Zhou', 'Pei Xiao', 'Meixia Tao', 'Qinyu Zhang', 'Shuguang Cui', 'Rahim Tafazolli']",eess.SP,eess,109
+Incremental Learning-Based Open-Set Classification of Unknown UAVs via RF Signal Semantics,"['Julie Liu', 'Irshad A. Meer', 'Cicek Cavdar', 'Mustafa Ozger']",eess.SP,eess,110
+Gaussian Phase Noise Effects on Hybrid Precoding MIMO Systems for Sub-THz Transmission,"['Yaya Bello', 'Yahia Medjahdi', 'Laurent Clavier', 'Arthur Louchart']",eess.SP,eess,111
+Sensing-Assisted Adaptive Beam Probing with Calibrated Multimodal Priors and Uncertainty-Aware Scheduling,"['Abidemi Orimogunje', 'Vukan Ninkovic', 'Ognjen Kundacina', 'Hyunwoo Park', 'Sunwoo Kim', 'Dejan Vukobratovic', 'Evariste Twahirwa', 'Gaspard Gashema']",eess.SP,eess,112
+Linking Dispersive-Medium Uncertainty to Clutter Analysis in Single-Snapshot FDA-MIMO-GPR,"['Yisu Yan', 'Jifeng Guo']",eess.SP,eess,113
+Terahertz Beam Squint Mitigation via Six-Dimensional Movable Antennas,"['Yike Xie', 'Weidong Mei', 'Dong Wang', 'Yingqi Wen', 'Zhi Chen', 'Jun Fang', 'Wei Guo', 'Boyu Ning']",eess.SP,eess,114
+Array Layout Optimization in a 24-Element 38-GHz Active Incoherent Millimeter-Wave Imaging System,"['Jorge R. Colon-Berrios', 'Derek Luzano', 'Daniel Chen', 'Jeffrey A. Nanzer']",eess.SP,eess,115
+End-to-End Optical Propagation Modeling for Water-to-Air Channels under Sea Surface and UAV Effects,"['Mohamed Nennouche', 'Mohammad-Ali Khalighi', 'Alexis Alfredo Dowhuszko', 'Djamal Merad']",eess.SP,eess,116
+Set Transformer-Based Beamforming Design for Cell-Free Integrated Sensing and Communication,"['Ranga Kulathunga', 'Diluka Galappaththige', 'Gayan Aruma Baduge', 'Chintha Tellambura']",eess.SP,eess,117
+RIS-Assisted D-MIMO for Energy-Efficient 6G Indoor Networks,"['Akshay Vayal Parambath', 'Jose Flordelis', 'Venkatesh Tentu', 'Charitha Madapatha', 'Fredrik Rusek', 'Erik Bengtsson', 'Tommy Svensson']",eess.SP,eess,118
+Aitchison Geometry on the Simplex for Uncertainty Quantification in Bayesian Hyperspectral Image Unmixing,"['Hector Blondel', 'Lucas Drumetz', 'Thierry Chonavel']",eess.SP,eess,119
+Robust and Secure Near-Field Communication via Curved Caustic Beams,"['Shicong Liu', 'Xianghao Yu', 'Robert Schober']",eess.SP,eess,120
+6D Movable Antenna for Internet of Vehicles: CSI-Free Dynamic Antenna Configuration,"['Maoxin Ji', 'Qiong Wu', 'Pingyi Fan', 'Kezhi Wang', 'Wen Chen', 'Khaled B. Letaief']",eess.SP,eess,121
+Unveiling Hidden Convexity in Deep Learning: a Sparse Signal Processing Perspective,"['Emi Zeger', 'Mert Pilanci']",eess.SP,eess,122
+DeepOFW: Deep Learning-Driven OFDM-Flexible Waveform Modulation for Peak-to-Average Power Ratio Reduction,"['Ran Greidi', 'Kobi Cohen']",eess.SP,eess,123
+Markov State--Space Modeling and Channel Characterization for DNA-Based Molecular Communication,"['Ruifeng Zheng', 'Zhihan Xu', 'Veronika Volkova', 'Pengjie Zhou', 'Martín Schottlender', 'Juan A. Cabrera', 'Frank H. P. Fitzek', 'Pit Hofmann']",eess.SP,eess,124
+Geometric Direction Finding on Dynamic Manifolds: Unambiguous DOA Estimation for Spatially Undersampled UWB Arrays,"['Kailun Tian', 'Kaili Jiang', 'Dechang Wang', 'Hancong Feng', 'Yuxin Zhao', 'Ying Xiong', 'Bin Tang']",eess.SP,eess,125
+Extended-Target Classification and Localization for Near-Field ISAC,"['Zongyao Zhao', 'Zhaolin Wang', 'Lincong Han', 'Jing Jin', 'Yuanwei Liu', 'Kaibin Huang']",eess.SP,eess,126
+Markov-Enforced Discrete Diffusion Model for Digital Semantic Symbol Error Correction,"['Yoon Huh', 'Jeongho Kang', 'Wan Choi']",eess.SP,eess,127
+"Toward Integrated Sensing, Communications, and Edge Intelligence Networks","['Mattia Merluzzi', 'Miltiadis C. Filippou', 'Paolo Di Lorenzo', 'George C. Alexandropoulos']",eess.SP,eess,128
+Performance Evaluation of Movable Antenna Arrays in Wideband Multi-User MIMO Systems,"['Amna Irshad', 'Emil Björnson', 'Alva Kosasih', 'Vitaly Petrov']",eess.SP,eess,129
+Far-field compressive ultrasound beamforming,"['Nikunj Khetan', 'Jerome Mertz']",eess.SP,eess,130
+Autoencoder-based Optimization of Multi-user Molecule Mixture Communication Systems,"['Bastian Heinlein', 'Nuria Zurita Jiménez', 'Kaikai Zhu', 'Sümeyye Carkit-Yilmaz', 'Robert Schober', 'Vahid Jamali', 'Maximilian Schäfer']",eess.SP,eess,131
+Towards a Unified Coding Scheme for 6G,"['Paul Bezner', 'Erdem Eray Cil', 'Jannis Clausius', 'Oliver Griebel', 'Tim Janz', 'Lucas Johannsen', 'Claus Kestel', 'Felix Krieg', 'Haizheng Li', 'Jonathan Mandelbaum', 'Sisi Miao', 'Marvin Rübenacke', 'Daniel Tandler', 'Andreas Zunker', 'Laurent Schmalen', 'Norbert Wehn', 'Stephan ten Brink']",eess.SP,eess,132
+On the Suboptimality of Rate--Distortion-Optimal Compression: Fundamental Accuracy Limits for Distributed Localization,['Amir Weiss'],eess.SP,eess,133
+Design Guidelines for Nonlinear Kalman Filters via Covariance Compensation,"['Shida Jiang', 'Jaewoong Lee', 'Shengyu Tao', 'Scott Moura']",eess.SP,eess,134
+Spiking Personalized Federated Learning for Brain-Computer Interface-Enabled Immersive Communication,"['Chen Shang', 'Dinh Thai Hoang', 'Diep N. Nguyen', 'Jiadong Yu']",eess.SP,eess,135
+Velocity Potential Neural Field for Efficient Ambisonics Impulse Response Modeling,"['Yoshiki Masuyama', 'Francois G. Germain', 'Gordon Wichern', 'Chiori Hori', 'Jonathan Le Roux']",eess.SP,eess,136
+mmFHE: mmWave Sensing with End-to-End Fully Homomorphic Encryption,"['Tanvir Ahmed', 'Yixuan Gao', 'Adnan Armouti', 'Rajalakshmi Nandakumar']",eess.SP,eess,137
+Semi-Blind Channel Estimation and Hybrid Receiver Beamforming in the Tera-Hertz Multi-User Massive MIMO Uplink,"['Abhisha Garg', 'Suraj Srivastava', 'Varsha Dubey', 'Aditya Jagannatham', 'Lajos Hanzo']",eess.SP,eess,138
+APEG: Adaptive Physical Layer Authentication with Channel Extrapolation and Generative AI,"['Xiqi Cheng', 'Rui Meng', 'Xiaodong Xu', 'Haixiao Gao', 'Ping Zhang', 'Dusit Niyato']",eess.SP,eess,139
+Secure Rate-Splitting and RIS Beamforming with Untrusted Energy Harvesting Receivers,"['Hamid Reza Hashempour', 'Le-Nam Tran', 'Duy H. N. Nguyen', 'Hien Quoc Ngo']",eess.SP,eess,140
+Cluster-Specific Predictive Modeling: A Scalable Solution for Resource-Constrained Wi-Fi Controllers,"['Gianluca Fontanesi', 'Luca Barbieri', 'Lorenzo Galati Giordano', 'Alfonso Fernandez Duran', 'Thorsten Wild']",eess.SP,eess,141
+ANCHOR: Adaptive Network based on Cascaded Harmonic Offset Routing,"['Wangye Jiang', 'Haoming Yang', 'Jingya Zhang']",eess.SP,eess,142
+Near-Field Wideband Channel Estimation for Extremely Large-Scale RIS-Aided Communication Systems,"['Lanqing Zhi', 'Hongwei Wang', 'Lingxiang Li', 'Zhi Chen']",eess.SP,eess,143
+Extreme-MIMO Field Trials in 7 GHz Band: Unlocking the Potential of New Spectrum for 6G,"['Seunghyun Lee', 'Jungmin Yoon', 'Sangwon Jung', 'Young-Han Nam', 'Gary Xu', 'Chan-Byoung Chae', 'Juho Lee', 'Jianzhong', 'Zhang']",eess.SP,eess,144
+Battery health reporting fails independent validation across manufacturers,"['Jeongju Park', 'Kyungkak Kim', 'Seungho Geum', 'Junhyung Lee', 'Hyeongyu Son', 'Sekyung Han']",eess.SP,eess,145
+Digital Self-Interference Cancellation in Full-Duplex Radios: A Fundamental Limit Perspective,"['Limin Liao', 'Jun Sun', 'Junzhi Wang', 'Chao Deng', 'Jizhao Wang', 'Fangsen Li', 'Yingzhuang Liu']",eess.SP,eess,146
+"Rydberg Atomic Receivers for Net-Zero 6G Wireless Communication and Sensing: Progress, Experiments, and Sustainable Prospects","['Yi Tao', 'Zhen Gao', 'Zhiao Zhu', 'De Mi', 'Zhonghuai Wu', 'Zijian Zhang', 'Fusang Zhang', 'Dezhi Zheng', 'Sheng Chen']",eess.SP,eess,147
+Site-Specific Channel Modeling and Optimization of RIS-Assisted Multiuser MISO Systems,"['Ziqi Liu', 'Wei Yu', 'Sean Victor Hum']",eess.SP,eess,148
+CGFormer: A Cross-Attention Based Grid-Free Transformer for Radio Map Estimation,"['Haihan Nan', 'Emmanuel Obeng Frimpong', 'Zhi Tian', 'Yue Wang', 'Lingjia Liu']",eess.SP,eess,149
+Homodyne vs. Heterodyne Architectures in Sub-THz Transceivers: A Phase Noise Perspective,"['Didem Aydoğan', 'Korkut Kaan Tokgöz']",eess.SP,eess,150
+Explore the Capacity of Near Field Channel using Gaussian Beams,['Chenxi Zhu'],eess.SP,eess,151
+On the Robustness of AoA as an Authentication Feature Under Spoofing: Fundamental Limits from Misspecified Cramer Rao Theory,"['Sotiris Skaperas', 'Arsenia Chorti']",eess.SP,eess,152
+Exploiting Self-Sustainable Information-Bearing RIS in Underlay CR-NOMA Networks,"['Zeyang Sun', 'Shuai Han', 'Chenyu Wu', 'Sai Xu', 'Yuanwei Liu']",eess.SP,eess,153
+Terahertz Beamforming and Group Sparse Channel Estimation Relying on Low-Resolution ADCs in MU Hybrid MIMO systems,"['Abhisha Garg', 'Suraj Srivastava', 'Akash Kumar', 'Nimish Yadav', 'Aditya Jagannatham', 'Lajos Hanzo']",eess.SP,eess,154
+Deep Learning-Based Multi-Satellite Massive MIMO Transmission: Centralized or Decentralized?,"['Wenjing Cao', 'Yafei Wang', 'Jinshuo Zhang', 'Xiaofan Xu', 'Wenjin Wang', 'Symeon Chatzinotas', 'Björn Ottersten']",eess.SP,eess,155
+A Gaussian Process Framework for Outage Analysis in Continuous-Aperture Fluid Antenna Systems,"['Tuo Wu', 'Jianchao Zheng']",eess.SP,eess,156
+Karhunen-Loève Expansion for Fluid Antenna Systems: Information-Theoretic Optimal Channel Compression and Outage Analysis,['Tuo Wu'],eess.SP,eess,157
+Enhanced Direction-Sensing Methods and Performance Analysis in Low-Altitude Wireless Network via a Rotation Antenna Array,"['Jinbing Jiang', 'Feng Shu', 'Minghao Chen', 'Jiatong Bai', 'Maolin Li', 'Yan Wang', 'Jiangzhou Wang']",eess.SP,eess,158
+4D Fresnel Space-Time Modulation for Near-Field ELAA: Kinematic Multiplexing and O(N log N) Precoding at Sub-THz Frequencies,['Rahul Gulia'],eess.SP,eess,159
+The Binding Effect: Analyzing How Multi-Dimensional Cues Form Gender Bias in Instruction TTS,"['Kuan-Yu Chen', 'Yi-Cheng Lin', 'Po-Chung Hsieh', 'Huang-Cheng Chou', 'Chih-Fan Hsu', 'Jeng-Lin Li', 'Hung-yi Lee', 'Jian-Jiun Ding']",eess.SP,eess,160
+Agentic Physical-AI for Self-Aware RF Systems,"['Linuka Ratnayake', 'Danidu Dabare', 'Sanuja Rupasinghe', 'Warren Jayakumar', 'Dileepa Marasinghe', 'Chamira U. S. Edussooriya', 'Arjuna Madanayake']",eess.SP,eess,161
+A Channel Knowledge Map-Driven Two-Stage Coordinated User Scheduling in Multi-Cell Massive MIMO Systems,"['Jiayang Wan', 'Hongwei Hou', 'Jiawei Zhuang', 'Wenjin Wang', 'Shi Jin']",eess.SP,eess,162
+Sparse stability diagrams of LSCF method via strategic pole destabilization using orthogonal matching pursuit,"['Shogo Shimada', 'Akira Saito']",eess.SP,eess,163
+Reinforcement Learning-Based Secure Near-field Directional Modulation Enhanced by Rotatable RIS,"['Yongqiang Li', 'Feng Shu', 'Shaofan Chen', 'Yuanyuan Wu', 'Maolin Li', 'Zhen Chen', 'Hao Jiang', 'Jiangzhou Wang']",eess.SP,eess,164
+Realization of a Fully Connected Neural Layer Over-the-Air through Multi-hop Amplify-and-Forward Relays,"['Tolga Girici', 'Meng Hua', 'Deniz Gündüz']",eess.SP,eess,165
+Shift-Invariant Feature Attribution in the Application of Wireless Electrocardiograms,"['Yalemzerf Getnet', 'Abiy Tasissa', 'Waltenegus Dargie']",eess.SP,eess,166
+Cost-Aware Neural Early Stopping for Local Constraint OSD Decoders,"['Talha Akyildiz', 'Hessam Mahdavifar']",eess.SP,eess,167
+Framework for Indoor Wireless Propagation Modeling Through Wireless Insite,"['Arao Zau Macaia', 'Niraj Narayan', 'Rajeev Shukla', 'Aniruddha Chandra', 'Ondrej Zeleny', 'Radek Zavorka', 'Jiri Blumenstein', 'Ales Prokes', 'Jaroslaw Wojtun', 'Jan M. Kelner', 'Cezary Ziolkowski']",eess.SP,eess,168
+The Deep-Match Framework for Event-Related Potential Detection in EEG,"['Marek Zylinski', 'Bartosz Tomasz Smigielski', 'Gerard Cybulski']",eess.SP,eess,169
+Deriving Health Metrics from the Photoplethysmogram: Benchmarks and Insights from MIMIC-III-Ext-PPG,"['Mohammad Moulaeifard', 'Philip J. Aston', 'Peter H. Charlton', 'Nils Strodthoff']",eess.SP,eess,170
+Rateless DeepJSCC for Broadcast Channels: a Rate-Distortion-Complexity Tradeoff,"['Zijun Qin', 'Jingxuan Huang', 'Zesong Fei', 'Haichuan Ding', 'Yulin Shao', 'Xianhao Chen']",eess.SP,eess,171
+B-jet Tagging Using a Hybrid Edge Convolution and Transformer Architecture,"['Diego F. Vasquez Plaza', 'Vidya Manian']",eess.SP,eess,172
+WirelessBench: A Tolerance-Aware LLM Agent Benchmark for Wireless Network Intelligence,"['Jingwen Tong', 'Fang Liu', 'Linkai Xv', 'Shiliang Lu', 'Kangqi Li', 'Yiqian Zhang', 'Yijie Song', 'Zeyang Xue', 'Jun Zhang']",eess.SP,eess,173
+Amortized Variational Inference for Logistic Regression with Missing Covariates,"['M. Cherifi', 'Aude Sportisse', 'Xujia Zhu', 'Mohammed Nabil El Korso', 'A. Mesloub']",eess.SP,eess,174
+Frames and Bases of Translates of Signals on Undirected Graphs,"['Rabeetha Velsamy', 'Radha Ramakrishnan']",eess.SP,eess,175
+On the Bit Error Rate Fluctuation Induced by Multipath Interference in the Coherent Regime for Intra Data Center Applications,"['Wing-Chau Ng', 'Scott Yam']",eess.SP,eess,176
+"Auto-differentiable data assimilation: Co-learning of states, dynamics, and filtering algorithms","['Melissa Adrian', 'Daniel Sanz-Alonso', 'Rebecca Willett']",eess.SP,eess,177
+Cross-Correlation Periodograms with Decaying Noise Floor for Power Spectral Density Estimation,['Mark Magsino'],eess.SP,eess,178
+A Unified Family-optimal Solution to Covariance Intersection Problems with Semidefinite Programming,"['Leonardo Pedroso', 'W. P. M. H. Heemels', 'Pedro Batista']",eess.SP,eess,179
+Scene Representation using 360° Saliency Graph and its Application in Vision-based Indoor Navigation,"['Preeti Meena', 'Himanshu Kumar', 'Sandeep Yadav']",eess.SP,eess,180
+On bayesian estimation and proximity operators,"['Rémi Gribonval', 'Mila Nikolova']",eess.SP,eess,181
+Structured Latent Dynamics in Wireless CSI via Homomorphic World Models,"['Salmane Naoumi', 'Mehdi Bennis', 'Marwa Chafii']",eess.SP,eess,182
+Performance Analysis and Optimization of FAS-ARIS Communications for 6G: System Modeling and Analytical Insights,"['Hong-Bae Jeon', 'Kai-Kit Wong', 'Chan-Byoung Chae']",eess.SP,eess,183
+NCR vs. Passive/Active RIS: How Much NCR Amplification is Required to Beat RIS?,"['Özlem Tuğfe Demir', 'Ozan Alp Topal', 'Cicek Cavdar', 'Emil Björnson']",eess.SP,eess,184
+Reduced-Overhead Channel Estimation and Iterative Detection of FTN Signaling Based on Pilot Superimposition and Spectral Interference Alignment,"['Yuchen Wu', 'Shinya Sugiura']",eess.SP,eess,185
+Supervised Contrastive Learning Framework for Electroencephalography-based Air-writing Recognition,"['Anant Jain', 'Ayush Tripathi']",eess.SP,eess,186
+Outlier-Resistant Fusion for Multi-static Positioning using 5G NR Signals,"['Maximiliano Rivera Figueroa', 'Jannis Held', 'Pradyumna Kumar Bishoyi', 'Marina Petrova']",eess.SP,eess,187
+Codebook-Based Self-Sustainable RIS: Optimal Splitting Schemes and Power Allocation,"['Friedemann Laue', 'Sebastian Lotter', 'Nikita Shani', 'Robert Schober']",eess.SP,eess,188
+LSTM-Based Power Delay Profile Predictions for Intra-Bus Wireless Propagation,"['Rajeev Shukla', 'Atharva Verma', 'Aniruddha Chandra', 'Ondrej Zeleny', 'Radek Zavorka', 'Jiri Blumenstein', 'Ales Prokes', 'Jaroslaw Wojtun', 'Jan M. Kelner', 'Cezary Ziolkowski', 'Domenico Ciuonzo']",eess.SP,eess,189
+A Deep Learning Approach to Multipath Component Detection in Power Delay Profiles,"['Ondrej Zeleny', 'Radek Zavorka', 'Ales Prokes', 'Tomas Fryza', 'Jaroslaw Wojtun', 'Jan M. Kelner', 'Cezary Ziolkowski', 'Aniruddha Chandra']",eess.SP,eess,190
+Multibeam Phased Arrays with Spherical Gold Spatio-temporal Coding for Fading-Resilient and Delay Robust Beam Isolations,"['Yuan Ma', 'Mike Ballou', 'Kyle Richard', 'Hessam Mahdavifar', 'Najme Ebrahimi']",eess.SP,eess,191
+Geometric Performance Analysis of Doppler-Based Positioning with a Single LEO Satellite,"['Qi Liu', 'Marc Fernandez-Temprado', 'Antoni Reus-Bergas', 'Gonzalo Seco-Granados', 'Jose A. Lopez-Salcedo']",eess.SP,eess,192
+Experimental Analysis of Microbubble Propagation for In-Body Data Transmission,"['Annika Tjabben', 'Lea Bergkemper', 'Carolin Conrad', 'Michael Gundall', 'Hans D. Schotten']",eess.SP,eess,193
+Antenna Array Beamforming Based on a Hybrid Quantum Optimization Framework,['Shuai Zeng'],eess.SP,eess,194
+Evaluating Test-Time Adaptation For Facial Expression Recognition Under Natural Cross-Dataset Distribution Shifts,"['John Turnbull', 'Shivam Grover', 'Amin Jalali', 'Ali Etemad']",eess.SP,eess,195
+Repeater-Aided Over-the-Air Phase Synchronization in Distributed MIMO,"['Unnikrishnan Kunnath Ganesan', 'Sai Subramanyam Thoota', 'Erik G. Larsson']",eess.SP,eess,196
+Stochastic Sequential Decision Making over Expanding Networks with Graph Filtering,"['Zhan Gao', 'Bishwadeep Das', 'Elvin Isufi']",eess.SP,eess,197
+Subspace Projection Methods for Fast Spectral Embeddings of Evolving Graphs,"['Mohammad Eini', 'Abdullah Karaaslanli', 'Vassilis Kalantzis', 'Panagiotis A. Traganitis']",eess.SP,eess,198
+TTQ: Activation-Aware Test-Time Quantization to Accelerate LLM Inference On The Fly,"['Toshiaki Koike-Akino', 'Jing Liu', 'Ye Wang']",eess.SP,eess,199
+Parameter-interval estimation for cooperative reactive sputtering processes,"['Fabian Schneider', 'Christian Wölfel']",eess.SY,eess,200
+Physics-informed structured learning of a class of recurrent neural networks with guaranteed properties,"['Daniele Ravasio', 'Claudia Sbardi', 'Marcello Farina', 'Andrea Ballarino']",eess.SY,eess,201
+Four-Transistor Four-Diode (4T4D) Series/Parallel Chopper Module for Auto-Balancing STATCOM and Low Control and Development Complexity,"['Jinshui Zhang', 'Zane Mannings', 'Chris Dittmer', 'Angel V Peterchev', 'Stefan M Goetz']",eess.SY,eess,202
+DRL-Based Spectrum Sharing for RIS-Aided Local High-Quality Wireless Networks,"['Hamid Reza Hashempour', 'Mina Khadem', 'Eduard A. Jorswieck']",eess.SY,eess,203
+Entire Period Transient Stability of Synchronous Generators Considering LVRT Switching of Nearby Renewable Energy Sources,"['Bingfang Li', 'Songhao Yang', 'Guosong Wang', 'Yiwen Hu', 'Xu Zhang', 'Zhiguo Hao', 'Dongxu Chang', 'Baohui Zhang']",eess.SY,eess,204
+Feature Selection for Fault Prediction in Distribution Systems,"['Georg Kordowich', 'Julian Oelhaf', 'Siming Bayer', 'Andreas Maier', 'Matthias Kereit', 'Johann Jaeger']",eess.SY,eess,205
+On Port-Hamiltonian Formulation of HystereticEnergy Storage Elements: The Backlash Case,"['Jurrien Keulen', 'Bayu Jayawardhana', 'Arjan van der Schaft']",eess.SY,eess,206
+Dominant Transient Stability of the Co-located PLL-Based Grid-Following Renewable Plant and Synchronous Condenser Systems,"['Bingfang Li', 'Songhao Yang', 'Qinglan Wang', 'Xu Zhang', 'Huan Xie', 'Chuan Qin', 'Zhiguo Hao']",eess.SY,eess,207
+Multi-Swing Transient Stability of Synchronous Generators and IBR Combined Generation Systems,"['Songhao Yang', 'Bingfang Li', 'Zhiguo Hao', 'Yiwen Hu', 'Huan Xie', 'Tianqi Zhao', 'Baohui Zhang']",eess.SY,eess,208
+Distributed Event-Triggered Consensus Control of Discrete-Time Linear Multi-Agent Systems under LQ Performance Constraints,"['Shumpei Nishida', 'Kunihisa Okano']",eess.SY,eess,209
+From Noisy Data to Hierarchical Control: A Model-Order-Reduction Framework,"['Behrad Samari', 'Henrik Sandberg', 'Karl H. Johansson', 'Abolfazl Lavaei']",eess.SY,eess,210
+From Global to Local: Hierarchical Probabilistic Verification for Reachability Learning,"['Ebonye Smith', 'Sampada Deglurkar', 'Jingqi Li', 'Gechen Qu', 'Claire J. Tomlin']",eess.SY,eess,211
+Active Calibration of Reachable Sets Using Approximate Pick-to-Learn,"['Sampada Deglurkar', 'Ebonye Smith', 'Jingqi Li', 'Claire J. Tomlin']",eess.SY,eess,212
+Cyber-Physical System Design Space Exploration for Affordable Precision Agriculture,"['Pawan Kumar', 'Hokeun Kim']",eess.SY,eess,213
+Real-time control of multiphase processes with learned operators,"['Paolo Guida', 'Didier Barradas-Bautista']",eess.SY,eess,214
+Global Stability Analysis of the Age-Structured Chemostat With Substrate Dynamics,"['Iasson Karafyllis', 'Dionysios Theodosis', 'Miroslav Krstic']",eess.SY,eess,215
+A Minimum-Energy Control Approach for Redundant Mobile Manipulators in Physical Human-Robot Interaction Applications,"['Davide Tebaldi', 'Niccolò Paradisi', 'Fabio Pini', 'Luigi Biagiotti']",eess.SY,eess,216
+Dissimilarity-Based Persistent Coverage Control of Multi-Robot Systems for Improving Solar Irradiance Prediction Accuracy in Solar Thermal Power Plants,"['Haruki Kawase', 'Taiga Sugawara', 'A. Daniel Carnerero']",eess.SY,eess,217
+Wireless bioelectronics for untethered biohybrid robots,"['Hiroyuki Tetsuka', 'Minoru Hirano']",eess.SY,eess,218
+"Structure, Analysis, and Synthesis of First-Order Algorithms","['Jared Miller', 'Carsten Scherer', 'Fabian Jakob', 'Andrea Iannelli']",eess.SY,eess,219
+Can an Actor-Critic Optimization Framework Improve Analog Design Optimization?,"['Sounak Dutta', 'Fin Amin', 'Sushil Panda', 'Jonathan Rabe', 'Yuejiang Wen', 'Paul Franzon']",eess.SY,eess,220
+IndustriConnect: MCP Adapters and Mock-First Evaluation for AI-Assisted Industrial Operations,"['Melwin Xavier', 'Melveena Jolly', 'Vaisakh M A', 'Midhun Xavier']",eess.SY,eess,221
+Sketch2Simulation: Automating Flowsheet Generation via Multi Agent Large Language Models,"['Abdullah Bahamdan', 'Emma Pajak', 'John D. Hedengren', 'Antonio del Rio Chanona']",eess.SY,eess,222
+Period-aware asymptotic gain with application to a periodically forced synchronization circuit,"['Anton Ponomarev', 'Lutz Gröll', 'Veit Hagenmeyer']",eess.SY,eess,223
+Response-Aware Risk-Constrained Control Barrier Function With Application to Vehicles,"['Qijun Liao', 'Jue Yang']",eess.SY,eess,224
+"Integral Control Barrier Functions with Input Delay: Prediction, Feasibility, and Robustness","['Adam K. Kiss', 'Ersin Das', 'Tamas G. Molnar', 'Aaron D. Ames']",eess.SY,eess,225
+A Modular Platooning and Vehicle Coordination Simulator for Research and Education,"['Kevin Jamsahar', 'Adrian Wiltz', 'Maria Charitidou', 'Dimos V. Dimarogonas']",eess.SY,eess,226
+Communication-Aware Dissipative Output Feedback Control,"['Ingyu Jang', 'Leila J. Bridgeman']",eess.SY,eess,227
+Robust Optimal Operation of Virtual Power Plants Under Decision-Dependent Uncertainty of Price Elasticity,"['Tao Tan', 'Rui Xie', 'Meng Yang', 'Yue Chen']",eess.SY,eess,228
+Graph-Theoretic Analysis of Residual Generation Under Computational Constraints,['Jan Åslund'],eess.SY,eess,229
+"Spatial Correlation, Non-Stationarity, and Degrees of Freedom of Holographic Curvature-Reconfigurable Apertures","['Liuxun Xue', 'Shu Sun', 'Ruifeng Gao', 'Xiaoqian Yi']",eess.SY,eess,230
+C-STEP: Continuous Space-Time Empowerment for Physics-informed Safe Reinforcement Learning of Mobile Agents,"['Guihlerme Daubt', 'Adrian Redder']",eess.SY,eess,231
+A Low Cost Discrete Digital Isolator Circuit,['Thomas Conway'],eess.SY,eess,232
+Collaboration in Multi-Robot Systems: Taxonomy and Survey over Frameworks for Collaboration,"['Riwa Karam', 'Alexander A. Nguyen', 'Ruoyu Lin', 'David R. Martin', 'Diana Morales', 'Brooks A. Butler', 'Magnus Egerstedt']",eess.SY,eess,233
+State-space fading memory,"['Gustave Bainier', 'Antoine Chaillet', 'Rodolphe Sepulchre', 'Alessio Franci']",eess.SY,eess,234
+High-Density Automated Valet Parking with Relocation-Free Sequential Operations,"['Bon Choe', 'Minhee Kang', 'Heejin Ahn']",eess.SY,eess,235
+Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems,"['Xinyi Yi', 'Ioannis Lestas']",eess.SY,eess,236
+Engagement-Zone-Aware Input-Constrained Guidance for Safe Target Interception in Contested Environments,"['Praveen Kumar Ranjan', 'Abhinav Sinha', 'Yongcan Cao']",eess.SY,eess,237
+Utilizing Adversarial Training for Robust Voltage Control: An Adaptive Deep Reinforcement Learning Method,"['Sungjoo Chung', 'Ying Zhang']",eess.SY,eess,238
+Towards Safe Learning-Based Non-Linear Model Predictive Control through Recurrent Neural Network Modeling,"['Mihaela-Larisa Clement', 'Mónika Farsang', 'Agnes Poks', 'Johannes Edelmann', 'Manfred Plöchl', 'Radu Grosu', 'Ezio Bartocci']",eess.SY,eess,239
+Model Predictive Path Integral Control as Preconditioned Gradient Descent,"['Mahyar Fazlyab', 'Sina Sharifi', 'Jiarui Wang']",eess.SY,eess,240
+Conformalized Transfer Learning for Li-ion Battery State of Health Forecasting under Manufacturing and Usage Variability,"['Samuel Filgueira da Silva', 'Mehmet Fatih Ozkan', 'Faissal El Idrissi', 'Marcello Canova']",eess.SY,eess,241
+On a Co-evolving Opinion-Leadership Model in Social Networks,"['Martina Alutto', 'Lorenzo Zino', 'Karl H. Johansson', 'Angela Fontan']",eess.SY,eess,242
+Large Language Model Guided Incentive Aware Reward Design for Cooperative Multi-Agent Reinforcement Learning,"['Dogan Urgun', 'Gokhan Gungor']",eess.SY,eess,243
+Efficient Controller Learning from Human Preferences and Numerical Data Via Multi-Modal Surrogate Models,"['Lukas Theiner', 'Maik Pfefferkorn', 'Yongpeng Zhao', 'Sebastian Hirt', 'Rolf Findeisen']",eess.SY,eess,244
+Equivariant Filter Transformations for Consistent and Efficient Visual--Inertial Navigation,"['Chungeng Tian', 'Fenghua He', 'Ning Hao']",eess.SY,eess,245
+The impact of sensor placement on graph-neural-network-based leakage detection,"['J.J.H. van Gemert', 'V. Breschi', 'D.R. Yntema', 'K.J. Keesman', 'M. Lazar']",eess.SY,eess,246
+SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating,"['Hanbyel Cho', 'Sang-Hun Kim', 'Jeonguk Kang', 'Donghan Koo']",eess.SY,eess,247
+Human-in-the-Loop Pareto Optimization: Trade-off Characterization for Assist-as-Needed Training and Performance Evaluation,"['Harun Tolasa', 'Volkan Patoglu']",eess.SY,eess,248
+Bridging the numerical-physical gap in acoustic holography via end-to-end differentiable structural optimization,"['Moon Hwan Lee', 'Mohd. Afzal Khan', 'Akm Ashiquzzaman', 'Eunbin Lee', 'Jonghun Lee', 'Euiheon Chung', 'Hyuk-Sang Kwon', 'Jae Youn Hwang']",eess.SY,eess,249
+Statistical Efficiency of Single- and Multi-step Models for Forecasting and Control,"['Anne Somalwar', 'Bruce D. Lee', 'George J. Pappas', 'Nikolai Matni']",eess.SY,eess,250
+Information-Driven Active Perception for k-step Predictive Safety Monitoring,"['Sumukha Udupa', 'Jie Fu']",eess.SY,eess,251
+Self-Supervised Graph Neural Networks for Optimal Substation Reconfiguration,"['Antoine Martinez', 'Balthazar Donon', 'Louis Wehenkel', 'a Efthymios Karangelos']",eess.SY,eess,252
+WAKE-NET: 3D-Wake-Aware Turbine Layout and Cabling Optimization Framework of Multi-Hub-Height Wind Farms for Grid-Scale and Industrial Power Systems,"['Ann Mary Toms', 'Xingpeng Li']",eess.SY,eess,253
+Robust and Interpretable Graph Neural Networks for Power Systems State Estimation,"['Arbel Yaniv', 'Kilian Golinski', 'Christoph Goebel']",eess.SY,eess,254
+Time-Delay Systems with Discrete and Distributed delays: Discontinuous Initial Conditions and Reachability Sets,"['Hernan Haimovich', 'Jose L. Mancilla-Aguilar']",eess.SY,eess,255
+Underdetermined Library-aided Impedance Estimation with Terminal Smart Meter Data,"['Federico Rosato', 'Lorenzo Nespoli', 'Vasco Medici']",eess.SY,eess,256
+Scalable Impedance Identification of Diverse IBRs via Cluster-Specialized Neural Networks,"['Quang Manh Hoang', 'Guilherme Vieira Hollweg', 'Bang Nguyen', 'Akhtar Hussain', 'Wencong Su', 'Van-Hai Bui']",eess.SY,eess,257
+Feedback Control of a Recirculating Bioreactor with Electrophoretic Removal of Inhibitory Extracellular DNA,"['Antonio Spallone', 'Davide Fiore', 'Fabrizio Cartenì', 'Mario di Bernardo']",eess.SY,eess,258
+Stable Inversion of Discrete-Time Linear Periodically Time-Varying Systems via Cyclic Reformulation,['Hiroshi Okajima'],eess.SY,eess,259
+Optimal Control of Switched Systems Governed by Logical Switching Dynamics,"['Xiao Zhang', 'Min Meng', 'Changxi Li', 'Ka-Fai Cedric Yiu']",eess.SY,eess,260
+Power System Studies Using Open-Access Software,"['Juan A. Martinez-Velasco', 'Pau Casals-Torrens', 'Ricard Bosch-Tous', 'Alexandre Serrano-Fontova']",eess.SY,eess,261
+Rao-Blackwellized Stein Gradient Descent for Joint State-Parameter Estimation,"['Milad Banitalebi Dehkordi', 'Manas Mejari', 'Dario Piga']",eess.SY,eess,262
+JanusBM: A Dual-Fidelity Multi-Zone White-Box Building Modeling Framework,"['Haozhen Cheng', 'Hüseyin K. Çakmak', 'Veit Hagenmeyer']",eess.SY,eess,263
+Design Guidelines for Nonlinear Kalman Filters via Covariance Compensation,"['Shida Jiang', 'Jaewoong Lee', 'Shengyu Tao', 'Scott Moura']",eess.SY,eess,264
+Experimental Characterisation of Distributed Reactive Power Sharing under Communication-Induced Stress in Parallel Grid-Forming Inverters,"['E. D. Gomez Anccas', 'E. A. MacPherson', 'J. Tegeler', 'K. Röbert', 'M. Fischer', 'C. A. Hans', 'D. Schulz']",eess.SY,eess,265
+Cooperative Bandit Learning in Directed Networks with Arm-Access Constraints,"['Evagoras Makridis', 'Themistoklis Charalambous']",eess.SY,eess,266
+Secure Two-Party Matrix Multiplication from Lattices and Its Application to Encrypted Control,['Kaoru Teranishi'],eess.SY,eess,267
+Distributed Hybrid Feedback for Global Pose Synchronization of Multiple Rigid Body Systems on $SE(3)$,"['Fengyu Lin', 'Miaomiao Wang', 'Housheng Su', 'Abdelhamid Tayebi']",eess.SY,eess,268
+Universal Formula Families for Safe Stabilization of Single-Input Nonlinear Systems,"['Bo Wang', 'Miroslav Krstic']",eess.SY,eess,269
+Explicit Model Predictive Control with Quantum Encryption,"['Yingjie Mi', 'Zihao Ren', 'Lei Wang', 'Daniel E. Quevedo', 'Guodong Shi']",eess.SY,eess,270
+A Model Predictive Control Approach to Dual-Axis Agrivoltaic Panel Tracking,"['Anna Stuhlmacher', 'Panupong Srisuthankul', 'Johanna L. Mathieu', 'Peter Seiler']",eess.SY,eess,271
+L2O-CCG: Adversarial Learning with Set Generalization for Adaptive Robust Optimization,"['Zhiyi Zhou', 'Ján Drgoňa', 'Yury Dvorkin']",eess.SY,eess,272
+Stability-Preserving Online Adaptation of Neural Closed-loop Maps,"['Danilo Saccani', 'Luca Furieri', 'Giancarlo Ferrari-Trecate']",eess.SY,eess,273
+Data-Driven Synthesis of Robust Positively Invariant Sets from Noisy Data,"['Chi Wang', 'David Angeli']",eess.SY,eess,274
+Finite-time Convergent Control Barrier Functions with Feasibility Guarantees,"['Anni Li', 'Yingqing Chen', 'Christos G. Cassandras', 'Wei Xiao']",eess.SY,eess,275
+Index-Based Scheduling for a Resource-Constrained Quantum Switch,"['Subhankar Banerjee', 'Stavros Mitrolaris', 'Sennur Ulukus']",eess.SY,eess,276
+Privacy-Aware Smart Cameras: View Coverage via Socially Responsible Coordination,"['Chuhao Qin', 'Lukas Esterle', 'Evangelos Pournaras']",eess.SY,eess,277
+Path Planning and Reinforcement Learning-Driven Control of On-Orbit Free-Flying Multi-Arm Robots,"['Álvaro Belmonte-Baeza', 'José Luis Ramón', 'Leonard Felicetti', 'Miguel Cazorla', 'Jorge Pomares']",eess.SY,eess,278
+Positive Observers Revisited,"['David Ohlin', 'Anders Rantzer', 'Emma Tegling']",eess.SY,eess,279
+Equivalence of Finite- and Fixed-time Stability to Asymptotic Stability,['Kunal Garg'],eess.SY,eess,280
+Fleet-Level Battery-Health-Aware Scheduling for Autonomous Mobile Robots,"['Jiachen Li', 'Shihao Li', 'Jian Chu', 'Wei Li', 'Dongmei Chen']",eess.SY,eess,281
+Optimal filtering for a giant cavity in waveguide QED systems,"['Guangpu Wu', 'Shibei Xue', 'Yuting Zhu', 'Guofeng Zhang', 'Ian R. Petersen']",eess.SY,eess,282
+Parallel OctoMapping: A Scalable Framework for Enhanced Path Planning in Autonomous Navigation,"['Yihui Mao', 'Tian Tan', 'Xuehui Shen', 'Warren E. Dixon', 'Rushikesh Kamalapurkar']",eess.SY,eess,283
+A Portfolio-Level Optimization Framework for Coordinated Market Participation and Operational Scheduling of Hydrogen-Centric Companies,"['Seyed Amir Mansouri', 'Kenneth Bruninx']",eess.SY,eess,284
+Route-Phasing-Split-Encoded Genetic Algorithm for Multi-Satellite On-Orbit Servicing Mission Planning,"['Shridhar Velhal', 'Avijit Banerjee', 'George Nikolakopoulos']",eess.SY,eess,285
+From Singleton Obstacles to Clutter: Translation Invariant Compositional Avoid Sets,"['Prashant Solanki', 'Jasper Van Beers', 'Coen De Visser']",eess.SY,eess,286
+DQN Based Joint UAV Trajectory and Association Planning in NTN Assisted Networks,"['Afsoon Alidadi Shamsabadi', 'Cosmas Mwaba', 'Thomas Nugent', 'Jie Gao', 'Pablo Madoery', 'Halim Yanikomeroglu', 'Subhadeep Pal']",eess.SY,eess,287
+Sample-based detectability and moving horizon state estimation of continuous-time systems,"['Isabelle Krauss', 'Victor G. Lopez', 'Matthias A. Müller']",eess.SY,eess,288
+End-to-End Differentiable Predictive Control with Guaranteed Constraint Satisfaction and feasibility for Building Demand Response,"['Kaipeng Xu', 'Zhuo Zhi', 'Ruixuan Zhao', 'Keyue Jiang']",eess.SY,eess,289
+Input Convex Encoder-Only Transformer for Fast and Gradient-Stable MPC in Building Demand Response,"['Kaipeng Xu', 'Zhuo Zhi', 'Keyue Jiang']",eess.SY,eess,290
+Interaction-Aware Predictive Environmental Control Barrier Function for Emergency Lane Change,"['Ying Shuai Quan', 'Paolo Falcone', 'Jonas Sjöberg']",eess.SY,eess,291
+Performance Analysis of Tri-Sector Reflector Antennas for HAPS-Based Cellular Networks,"['German Svistunov', 'Matteo Bernabe', 'David Lopez-Perez']",eess.SY,eess,292
+Partial Attention in Deep Reinforcement Learning for Safe Multi-Agent Control,"['Turki Bin Mohaya', 'Peter Seiler']",eess.SY,eess,293
+LSAI: A Large Small AI Model Codesign Framework for Agentic Robot Scenarios,"['Longyu Zhou', 'Supeng Leng', 'Tianhao Liang', 'Jianping Yao']",eess.SY,eess,294
+"Simple Trajectory Smoothing for UAV Reference Path Planning Based on Decoupling, Spatial Modeling and Linear Programming",['Mogens Plessen'],eess.SY,eess,295
+Full Timescale Hierarchical MPC-MTIP Framework for Hybrid Energy Storage Management in Low-Carbon Industrial Microgrid,"['Daniyaer Paizulamu', 'Lin Cheng', 'Ning Qi', 'Zhengmao Li', 'Nikos D. Hatziargyriou']",eess.SY,eess,296
+"IF-CPS: Influence Functions for Cyber-Physical Systems -- A Unified Framework for Diagnosis, Curation, and Safety Attribution","['Jiachen Li', 'Shihao Li', 'Soovadeep Bakshi', 'Jiamin Xu', 'Dongmei Chen']",eess.SY,eess,297
+Stochastic Trajectory Influence Functions for LQR: Joint Sensitivity Through Dynamics and Noise Covariance,"['Jiachen Li', 'Shihao Li', 'Soovadeep Bakshi', 'Jiamin Xu', 'Dongmei Chen']",eess.SY,eess,298
+Evaluating Power Flow Manifold from Local Data around a Single Operating Point via Geodesics,"['Qirui Zheng', 'Dan Wu', 'Franz-Erich Wolter', 'Sijia Geng']",eess.SY,eess,299
+Emission reduction potential of freeway stop-and-go wave smoothing,"['Junyi Ji', 'Derek Gloudemans', 'Gergely Zachár', 'William Barbour', 'Jonathan Sprinkle', 'Benedetto Piccoli', 'Daniel B. Work']",eess.SY,eess,300
+Unified Sensitivity-Based Heuristic for Optimal Line Switching and Substation Reconfiguration,"['Zongqi Hu', 'Weiqi Meng', 'Bai Cui']",eess.SY,eess,301
+Active-power control strategies in grid-forming power converters to improve transient stability in power systems with 100% converter-based generation,"['Régulo E. Ávila-Martínez', 'Luis Rouco', 'Javier Renedo', 'Lukas Sigrist', 'Aurelio Garcia-Cerrada']",eess.SY,eess,302
+Design and Development of Low-Cost Datalogger for Indoor and Outdoor Air Quality Monitoring,"['Prasannaa Kumar D.', 'Gulshan Kumar', 'Jay Dhariwal', 'Seshan Srirangarajan']",eess.SY,eess,303
+High-Endurance UCAV Propulsion System: A 1-D CNN-Based Real-Time Fault Classification for Tactical-Grade IPMSM Drive,['Tahmin Mahmud'],eess.SY,eess,304
+Physics-Infused Neural MPC of a DC-DC Boost Converter with Adaptive Transient Recovery and Enhanced Dynamic Stability,['Tahmin Mahmud'],eess.SY,eess,305
+Approximate Dynamic Programming for Degradation-aware Market Participation of Battery Energy Storage Systems: Bridging Market and Degradation Timescales,"['Flemming Holtorf', 'Sungho Shin']",eess.SY,eess,306
+Multidimensional Opinion Dynamics with Confirmation Bias: A Multi-Layer Framework,"['M.Hossein Abedinzadeh', 'Emrah Akyol']",eess.SY,eess,307
+Koopman Meets Discrete-Time Control Barrier Functions: A Linear Model Predictive Control Framework,"['Shuo Liu', 'Liang Wu', 'Dawei Zhang', 'Jan Drgona', 'Calin. A. Belta']",eess.SY,eess,308
+Physics-Informed Graph Neural Jump ODEs for Cascading Failure Prediction in Power Grids,"['Birva Sevak', 'Shrenik Jadhav', 'Van-Hai Bui']",eess.SY,eess,309
+Towards Certified Sim-to-Real Transfer via Stochastic Simulation-Gap Functions,"['P Sangeerth', 'Abolfazl Lavaei', 'Pushpak Jagtap']",eess.SY,eess,310
+Online Feedback Optimization of Energy Storage to Smooth Data Center Grid Impacts,"['Yanyong Mao', 'Johanna L. Mathieu', 'Vladimir Dvorkin']",eess.SY,eess,311
+Sustainable Load Balancing for Wireless Networks With Renewable Energy Sources,"['Mustafa Mohammed Hasan Alkalsh', 'Adam Samorzewski', 'Adrian Kliks']",eess.SY,eess,312
+Performance Guarantees for Data-Driven Sequential Decision-Making,"['Bowen Li', 'Edwin K. P. Chong', 'Ali Pezeshki']",eess.SY,eess,313
+A Control Architecture for Fast Frequency Regulation with Increasing Penetration of Inverter Based Resources,"['Jose A. Solano-Castellanos', 'Hassan Haes Alhelou', 'Ali T. Al- Awami', 'Mohannad Alkhraijah', 'Anuradha M. Annaswamy']",eess.SY,eess,314
+Flow-based Polynomial Chaos Expansion for Uncertainty Quantification in Power System Dynamic Simulation,"['Le Fang', 'Wangkun Xu', 'Fei Teng']",eess.SY,eess,315
+Performance Analysis of LEO-Terrestrial Systems in Presence of Doppler Effect,"['Islam M. Tanash', 'Nuria Gonzalez-Prelcic', 'Risto Wichman']",eess.SY,eess,316
+Verifiable Error Bounds for Physics-Informed Neural KKL Observers,"['Hannah Berin-Costain', 'Harry Wang', 'Kirsten Morris', 'Jun Liu']",eess.SY,eess,317
+Activate the Dual Cones: A Tight Reformulation of Conic ACOPF Constraints,"['Saba Rafiei', 'Samuel Chevalier']",eess.SY,eess,318
+A Unified Family-optimal Solution to Covariance Intersection Problems with Semidefinite Programming,"['Leonardo Pedroso', 'W. P. M. H. Heemels', 'Pedro Batista']",eess.SY,eess,319
+Polynomial Updates for the Unscented Kalman Filter,"['Chiran Cherian', 'Simone Servadio']",eess.SY,eess,320
+Experimental Modal Analysis for engineering structures via time-delay Dynamic Mode Decomposition with Control,"['Yanxin Si', 'Bayu Jayawardhana', 'J. Nathan Kutz', 'Yunpeng Zhu', 'Liangliang Cheng']",eess.SY,eess,321
+"Joint Trajectory, RIS, and Computation Offloading Optimization via Decentralized Model-Based PPO in Urban Multi-UAV Mobile Edge Computing","['Liangshun Wu', 'Jianbo Du', 'Junsuo Qu']",eess.SY,eess,322
+BOOST-RPF: Boosted Sequential Trees for Radial Power Flow,"['Ehimare Okoyomon', 'Christoph Goebel']",eess.SY,eess,323
+Collision-Free Velocity Scheduling for Multi-Agent Systems on Predefined Routes via Inexact-Projection ADMM,"['Seungyeop Lee', 'Jong-Han Kim']",eess.SY,eess,324
+Ctrl-A: Control-Driven Online Data Augmentation,"['Jesper B. Christensen', 'Ciaran Bench', 'Spencer A. Thomas', 'Hüsnü Aslan', 'David Balslev-Harder', 'Nadia A. S. Smith', 'Alessandra Manzin']",eess.SY,eess,325
+"RTD-RAX: Fast, Safe Trajectory Planning for Systems under Unknown Disturbances","['Evanns Morales-Cuadrado', 'Long Kiu Chung', 'Shreyas Kousik', 'Samuel Coogan']",eess.SY,eess,326
+Spatio-Temporal Attention Enhanced Multi-Agent DRL for UAV-Assisted Wireless Networks with Limited Communications,"['Che Chen', 'Lanhua Li', 'Shimin Gong', 'Yu Zhao', 'Yuming Fang', 'Dusit Niyato']",eess.SY,eess,327
+Conformal Koopman for Embedded Nonlinear Control with Statistical Robustness: Theory and Real-World Validation,"['Koki Hirano', 'Hiroyasu Tsukamoto']",eess.SY,eess,328
+Auction-Based Task Allocation with Energy-Conscientious Trajectory Optimization for AMR Fleets,"['Jiachen Li', 'Soovadeep Bakshi', 'Jian Chu', 'Shihao Li', 'Dongmei Chen']",eess.SY,eess,329
+Adaptive and robust experimental design for linear dynamical models using Kalman filter,"['Arno Strouwen', 'Bart M. Nicolaï', 'Peter Goos']",eess.SY,eess,330
+Achieving $\widetilde{O}(1/ε)$ Sample Complexity for Bilinear Systems Identification under Bounded Noises,"['Hongyu Yi', 'Chenbei Lu', 'Jing Yu']",eess.SY,eess,331
+EQISA: Energy-efficient Quantum Instruction Set Architecture using Sparse Dictionary Learning,"['Sibasish Mishra', 'Aritra Sarkar', 'Sebastian Feld']",eess.SY,eess,332
+"High-Speed, All-Terrain Autonomy: Ensuring Safety at the Limits of Mobility","['James R. Baxter', 'Bogdan I. Epureanu', 'Paramsothy Jayakumar', 'Tulga Ersal']",eess.SY,eess,333
+Meta-Learning for Repeated Bayesian Persuasion,"['Ata Poyraz Turna', 'Asrin Efe Yorulmaz', 'Tamer Başar']",eess.SY,eess,334
+Resource Allocation in Electricity Markets with Budget Constrained Customers,"['Lila Perkins', 'Baosen Zhang']",eess.SY,eess,335
+JCAS-MARL: Joint Communication and Sensing UAV Networks via Resource-Constrained Multi-Agent Reinforcement Learning,"['Islam Guven', 'Mehmet Parlak']",eess.SY,eess,336
+SciNav: A General Agent Framework for Scientific Coding Tasks,"['Tianshu Zhang', 'Huan Sun']",eess.SY,eess,337
+Robust Linear Quadratic Optimal Control of Cementitious Material Extrusion,"['Mandana Mohammadi Looey', 'Amrita Basak', 'Satadru Dey']",eess.SY,eess,338
+A Controller Synthesis Framework for Weakly-Hard Control Systems,"['Marc Seidel', 'Martina Maggio', 'Frank Allgöwer']",eess.SY,eess,339
+Distributed State Estimation for Discrete-time LTI Systems: the Design Trilemma and a Novel Framework,"['Ruixuan Zhao', 'Guitao Yang', 'James Fleming', 'Boli Chen']",eess.SY,eess,340
+An Agentic Multi-Agent Architecture for Cybersecurity Risk Management,"['Ravish Gupta', 'Saket Kumar', 'Shreeya Sharma', 'Maulik Dang', 'Abhishek Aggarwal']",eess.SY,eess,341
+Grid-Constrained Smart Charging of Large EV Fleets: Comparative Study of Sequential DP and a Full Fleet Solver,"['Ipek Kuvvetli', 'Christofer Sundström', 'Sogol Kharrazi', 'Erik Frisk']",eess.SY,eess,342
+Predictor-Feedback Stabilization of Linear Switched Systems with State-Dependent Switching and Input Delay,"['Andreas Katsanikakis', 'Nikolaos Bekiaris-Liberis', 'Delphine Bresch-Pietri']",eess.SY,eess,343
+Steady State Distributed Kalman Filter,['Francisco Rego'],eess.SY,eess,344
+On the Capacity of Future Lane-Free Urban Infrastructure,"['Patrick Malcolm', 'Klaus Bogenberger']",eess.SY,eess,345
+Learning Adaptive Parameter Policies for Nonlinear Bayesian Filtering,"['Ondrej Straka', 'Felipe Giraldo-Grueso', 'Renato Zanetti']",eess.SY,eess,346
+Complex Frequency as Generalized Eigenvalue,"['Nikolas Sofos', 'Federico Milano']",eess.SY,eess,347
+A Spectral Perspective on Stochastic Control Barrier Functions,"['Inkyu Jang', 'Chams E. Mballo', 'Claire J. Tomlin', 'H. Jin Kim']",eess.SY,eess,348
+Mixed-Integer vs. Continuous Model Predictive Control for Binary Thrusters: A Comparative Study,"['Franek Stark', 'Jakob Middelberg', 'Shubham Vyas']",eess.SY,eess,349
+Grid-following and Grid-forming Switching Control for Grid-connected Inverters Considering Small-signal Security Region,"['Qiping Lai', 'Yi Shen', 'Chen Shen']",eess.SY,eess,350
+Direct Digital-to-Physical Synthesis: From mmWave Transmitter to Qubit Control,"['Najme Ebrahimi', 'Haoling Li', 'Gun Suer', 'Kin Chung Fong', 'Leonardo Ranzani']",eess.SY,eess,351
+Verifiable Error Bounds for Physics-Informed Neural Network Solutions of Lyapunov and Hamilton-Jacobi-Bellman Equations,['Jun Liu'],eess.SY,eess,352
+Remarks on Lipschitz-Minimal Interpolation: Generalization Bounds and Neural Network Implementation,"['Arthur C. B. de Oliveira', 'Ruigang Wang', 'Ian R. Manchester', 'Eduardo D. Sontag']",eess.SY,eess,353
+Real-Time Regulation of Direct Ink Writing Using Model Reference Adaptive Control,"['Mandana Mohammadi Looey', 'Amrita Basak', 'Satadru Dey']",eess.SY,eess,354
+Exact and Approximate Convex Reformulation of Linear Stochastic Optimal Control with Chance Constraints,"['Tanmay Dokania', 'Yashwanth Kumar Nakka']",eess.SY,eess,355
+Variational Encrypted Model Predictive Control,"['Jihoon Suh', 'Yeongjun Jang', 'Junsoo Kim', 'Takashi Tanaka']",eess.SY,eess,356
+String stable platoons of all-electric aircraft with operating costs and airspace complexity trade-off,"['Lucas Souza e Silva', 'Luis Rodrigues']",eess.SY,eess,357
+Bridging Conformal Prediction and Scenario Optimization: Discarded Constraints and Modular Risk Allocation,['Giuseppe C. Calafiore'],eess.SY,eess,358
+Safety-Aware Performance Boosting for Constrained Nonlinear Systems,"['Danilo Saccani', 'Haoming Shen', 'Luca Furieri', 'Giancarlo Ferrari-Trecate']",eess.SY,eess,359
+MeanFlow Meets Control: Scaling Sampled-Data Control for Swarms,"['Anqi Dong', 'Yongxin Chen', 'Karl H. Johansson', 'Johan Karlsson']",eess.SY,eess,360
+Design-OS: A Specification-Driven Framework for Engineering System Design with a Control-Systems Design Case,"['H. Sinan Bank', 'Daniel R. Herber', 'Thomas H. Bradley']",eess.SY,eess,361
+Computational Complexity Analysis of Interval Methods in Solving Uncertain Nonlinear Systems,"['Rudra Prakash', 'S. Janardhanan', 'Shaunak Sen']",eess.SY,eess,362
+Structural Controllability of Large-Scale Hypergraphs,"['Joshua Pickard', 'Xin Mao', 'Can Chen']",eess.SY,eess,363
+Accurate Open-Loop Control of a Soft Continuum Robot Through Visually Learned Latent Representations,"['Henrik Krauss', 'Johann Licher', 'Naoya Takeishi', 'Annika Raatz', 'Takehisa Yairi']",eess.SY,eess,364
+Heavy-Tailed and Long-Range Dependent Noise in Stochastic Approximation: A Finite-Time Analysis,"['Siddharth Chandak', 'Anuj Yadav', 'Ayfer Ozgur', 'Nicholas Bambos']",eess.SY,eess,365
+On the existence of fair zero-determinant strategies in the periodic prisoner's dilemma game,"['Ken Nakamura', 'Masahiko Ueda']",eess.SY,eess,366
+ContractionPPO: Certified Reinforcement Learning via Differentiable Contraction Layers,"['Vrushabh Zinage', 'Narek Harutyunyan', 'Eric Verheyden', 'Fred Y. Hadaegh', 'Soon-Jo Chung']",eess.SY,eess,367
+PowerLens: Taming LLM Agents for Safe and Personalized Mobile Power Management,"['Xingyu Feng', 'Chang Sun', 'Yuzhu Wang', 'Zhangbing Zhou', 'Chengwen Luo', 'Zhuangzhuang Chen', 'Xiaomin Ouyang', 'Huanqi Yang']",eess.SY,eess,368
+Coordinating Stakeholders in the Consideration of Performance Indicators and Respective Interface Requirements for Automated Vehicles,"['Richard Schubert', 'Marvin Loba', 'Alexander Blödel', 'David Klüner', 'Alexandru Kampmann', 'Steven Peters']",eess.SY,eess,369
+Operational tracking loss in nonautonomous second-order oscillator networks,['Veronica Sanz'],eess.SY,eess,370
